@@ -26,7 +26,7 @@ export function MenuGrid({
   return (
     <ul className={`grid grid-cols-1 sm:grid-cols-2 ${wide} gap-space-md`}>
       {items.map((it) => (
-        <li key={it.name} id={anchors ? itemId(it.name) : undefined} className="scroll-mt-28 bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/50 flex flex-col overflow-hidden">
+        <li key={it.name} id={anchors ? itemId(it.name) : undefined} className="scroll-mt-3 bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/50 flex flex-col overflow-hidden">
           <div className="bg-white border-b border-outline-variant/40">
             {MENU_PHOTOS[it.name] && !illustrated ? (
               // eslint-disable-next-line @next/next/no-img-element

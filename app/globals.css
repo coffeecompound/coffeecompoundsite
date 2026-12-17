@@ -138,3 +138,5 @@ html { scroll-behavior: smooth; }
 
 /* Menu drop-down rows: hide the default disclosure triangle (a custom chevron is shown). */
 .cc-summary::-webkit-details-marker { display: none; }
+/* Menu sections open instantly so the scroll to the first item lands exactly (a sliding height would keep moving it). */
+details[name="menu-section"]::details-content { transition: none; }
