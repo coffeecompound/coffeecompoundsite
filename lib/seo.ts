@@ -20,7 +20,7 @@ export function pageMeta(opts: {
   type?: "website" | "article";
   publishedTime?: string;
 }): Metadata {
-  const image = opts.image ?? IMG.barista;
+  const image = opts.image ?? IMG.storefront;
   return {
     title: { absolute: opts.title },
     description: opts.description,
@@ -54,7 +54,7 @@ export function businessSchema() {
     url: `${SITE.url}/`,
     telephone: "+1-801-317-4880",
     email: SITE.email,
-    image: [`${SITE.url}${IMG.barista}`, `${SITE.url}${IMG.patio}`, `${SITE.url}${IMG.latte}`],
+    image: [IMG.storefront, IMG.archedEntrance, IMG.coffeeBar, IMG.pastryCounter, IMG.driveThruWindow].map((p) => `${SITE.url}${p}`),
     logo: `${SITE.url}${IMG.logo}`,
     priceRange: SITE.priceRange,
     servesCuisine: ["Coffee", "Espresso", "Hot Chocolate", "Breakfast", "Bakery"],

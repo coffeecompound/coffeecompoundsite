@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { CONTAINER, EXT, Html, Icon, JsonLd, PageHero, VisitBand } from "@/components/ui";
 import { POSTS, PUBLISHED } from "@/content/posts";
 import { pageMeta, type Crumb } from "@/lib/seo";
-import { SITE } from "@/lib/site";
+import { SITE, IMG_WIDTH } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -63,7 +63,15 @@ export default async function PostPage({ params }: Props) {
         <div className={CONTAINER}>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
             <article className="lg:col-span-8 bg-surface-container-lowest rounded-xl shadow-md border border-outline-variant/50 overflow-hidden">
-              <Image alt="" className="w-full h-64 md:h-80 object-cover" src={p.img} width={800} height={320} priority />
+              <Image
+                alt=""
+                className="w-full h-64 md:h-80 object-cover mx-auto"
+                style={{ maxWidth: IMG_WIDTH[p.img] ?? undefined }}
+                src={p.img}
+                width={IMG_WIDTH[p.img] ?? 800}
+                height={320}
+                priority
+              />
               <div className="p-space-lg lg:p-space-xl">
                 <p className="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">
                   By The Coffee Compound • <time dateTime={date}>{fmt(date)}</time>

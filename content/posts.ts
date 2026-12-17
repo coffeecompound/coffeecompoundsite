@@ -23,7 +23,7 @@ export const POSTS: Post[] = [
     metaTitle: "Coffee Near Historic 25th Street in Ogden",
     description:
       "Looking for coffee near Historic 25th Street in Ogden? Grab a cup one block away on Grant Ave, plus what to see on 25th Street and at Union Station.",
-    img: IMG.patio,
+    img: IMG.storefront,
     ic: "local_cafe",
     excerpt: "One block north of Ogden's most famous street, with a drive-thru. Here's how to fit great coffee into a 25th Street visit.",
     body: `
@@ -63,7 +63,7 @@ export const POSTS: Post[] = [
     metaTitle: "Best Places to Work Remotely in Downtown Ogden, UT",
     description:
       "Where to work remotely in downtown Ogden: coffee shops with free Wi-Fi, a bookable conference room, the public library, and laptop etiquette tips.",
-    img: IMG.nook,
+    img: IMG.coffeeBar,
     ic: "laptop_mac",
     excerpt: "Free Wi-Fi, a quiet table, and a conference room when you need one. A practical guide for laptop workers downtown.",
     body: `
@@ -107,7 +107,7 @@ export const POSTS: Post[] = [
     metaTitle: "Things to Do in Downtown Ogden in the Morning",
     description:
       "A morning itinerary for downtown Ogden, Utah: coffee on Grant Ave, Historic 25th Street, Union Station museums, the Saturday farmers market, and nearby trails.",
-    img: IMG.barista,
+    img: IMG.storefront,
     ic: "wb_sunny",
     excerpt: "Coffee, historic streets, museums, a Saturday market, and mountain views. How to spend a great morning in Ogden.",
     body: `
@@ -146,7 +146,7 @@ export const POSTS: Post[] = [
     metaTitle: "Gluten-Free Bagels & Muffins in Ogden, UT",
     description:
       "Gluten-free bagels and muffins in downtown Ogden: plain and whole grain bagels plus blueberry or chocolate muffins at The Coffee Compound on Grant Ave.",
-    img: IMG.pastries,
+    img: IMG.pastryCounter,
     ic: "bakery_dining",
     published: "2026-12-11",
     excerpt: "Gluten-free plain and whole grain bagels, blueberry and chocolate muffins, and a drive-thru, one block from 25th Street.",
@@ -178,7 +178,7 @@ export const POSTS: Post[] = [
     metaTitle: "Breakfast in Downtown Ogden: Sandwiches, Bagels & Coffee",
     description:
       "Breakfast in downtown Ogden: bagel breakfast sandwiches, ten bagel flavors, danishes and muffins at The Coffee Compound on Grant Ave, with a drive-thru.",
-    img: IMG.bagel,
+    img: IMG.pastryCounter,
     ic: "wb_sunny",
     published: "2026-12-11",
     excerpt: "Hot bagel sandwiches made to order, ten bagel flavors, danishes and muffins, plus a drive-thru for busy mornings.",
@@ -207,7 +207,7 @@ export const POSTS: Post[] = [
     metaTitle: "Kid-Friendly Drinks & Treats in Downtown Ogden",
     description:
       "Kid-friendly drinks in downtown Ogden: frozen hot chocolate, steamers, chocolate milk, Italian sodas and smoothies at The Coffee Compound on Grant Ave.",
-    img: IMG.nook,
+    img: IMG.coffeeBar,
     ic: "icecream",
     published: "2026-12-11",
     excerpt: "Frozen hot chocolate, steamers, Italian sodas and smoothies for the kids while the grown-ups get their coffee.",

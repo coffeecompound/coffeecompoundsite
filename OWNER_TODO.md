@@ -46,25 +46,30 @@ Both appear on the Frozen Hot Chocolate page, the page we most want to rank, so 
 
 ## Photos needed
 
-Every photo on the site today is generated or a screenshot, not a real photo of the shop, staff or food. Replace them with
-real photos (same filename and roughly the same shape keeps the layout unchanged).
+- [ ] **Where did the shop photos come from?** Several look saved from Google Maps or Yelp. Photos the owners took
+  (or uploaded as the owner) are fine; customer photos need the customer's permission. Replace any you're unsure of
+  after a photo shoot.
+- [ ] **Photo shoot.** The current photos are small (450–600px wide, except the storefront) and a little soft. Shoot
+  the storefront, entrance, drive-thru window, coffee bar, pastry case, frozen hot chocolate and the owners. Faces of
+  customers and staff are blurred in `coffee-bar.webp` and `pastry-counter.webp`; anyone shown unblurred must agree.
 
-| File (in `public/`) | What it shows | Real or generated | Used on | Replace with |
-| --- | --- | --- | --- | --- |
-| `assets/img/logo.png` | The Coffee Compound logo | **Real** (shop logo) | Header, footer, favicon, About link preview | Keep |
-| `assets/img/map.png` | Google Maps screenshot of Ogden | Screenshot (Google's map) | Map tile on most pages | Keep for now, or a map tile you're licensed to use |
-| `assets/img/barista.jpg` | Barista pouring a latte, shop sign in background | **Generated** | Home mosaic, Non-Coffee menu tile, default link preview | Yvette or a barista at the bar |
-| `assets/img/pastries.jpg` | Muffins and a danish, fake website screenshot behind | **Generated** | Home mosaic, blog | The real pastry case |
-| `assets/img/latte.jpg` | Latte art with "Coffee Compound" stickers | **Generated** | Home mosaic, Coffee menu tile, blog | A real latte from the bar |
-| `assets/img/patio.jpg` | Customers outside a storefront with the shop's sign | **Generated** | Home mosaic, blog | The real storefront / outside seating |
-| `assets/img/nook.jpg` | Person reading in a cafe nook | **Generated** | Home mosaic, Frozen menu tile, blog, conference room preview | The real seating area or conference room |
-| `assets/img/bagel.jpg` | Bagel sandwich, fake website screenshot behind | **Generated** | Home mosaic, Food menu tile, blog | The real bagel breakfast sandwich |
-| `assets/img/beans.jpg` | Coffee sacks and roaster | **Generated** | Home and About "Sourced with Purpose" | Beans or bags from the real roaster |
-| `assets/menu/*.webp` (51 files) | White-background product shots of every menu item in a branded cup | **Generated** | Menu cards, Frozen Hot Chocolate page, menu schema | Real photos of each item, starting with the signatures |
+| File (in `public/`) | What it shows | Source | Used on |
+| --- | --- | --- | --- |
+| `assets/img/logo.png` | The Coffee Compound logo | Real (shop logo) | Header, footer, favicon, About link preview |
+| `assets/img/storefront.webp` (1200px) | Brick storefront and pink cup sign | Real; source to confirm | Home hero (preloaded), default link preview, business schema, blog |
+| `assets/img/arched-entrance.webp` (518px) | Arched front entrance with Drive Thru lettering | Real; source to confirm | Home card, Visit & Parking page and preview |
+| `assets/img/drive-thru-window.webp` (450px) | Drive-thru window on the side of the building | Real; source to confirm | Home card, Drive-Thru page and preview |
+| `assets/img/coffee-bar.webp` (924px) | Coffee bar and seating, faces blurred | Real; source to confirm | Home card, "Sourced with Purpose" panels, link previews, blog |
+| `assets/img/pastry-counter.webp` (518px) | Counter, pastry case, chalkboard, face blurred | Real; source to confirm | Menu Food & Pastries tile and preview, blog |
+| `assets/img/map.png` | Google Maps screenshot of Ogden | Screenshot (Google's map) | Map tile on most pages |
+| `assets/menu/*.webp` (51 files) | White-background product shots of each menu item | **Generated** | Menu cards and drink category tiles, Frozen Hot Chocolate page, menu schema |
+
+Left out on purpose: the drive-thru banner photo (low resolution, photographer's shadow in frame) and the taller
+copy of the coffee bar shot.
 
 Also wanted:
 
-- [ ] The drive-thru window (for the Drive-Thru page).
+- [x] The drive-thru window (now on the Drive-Thru page).
 - [ ] A couple of real photos of the frozen hot chocolate: being made, the whipped cream, handed out the window.
 - [ ] A real photo of Yvette and Tony.
 

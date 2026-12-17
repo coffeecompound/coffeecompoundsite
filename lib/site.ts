@@ -67,15 +67,24 @@ export const SPECIAL_HOURS: SpecialHours[] = [
 
 export const IMG = {
   logo: "/assets/img/logo.png",
-  barista: "/assets/img/barista.jpg",
-  pastries: "/assets/img/pastries.jpg",
-  latte: "/assets/img/latte.jpg",
-  patio: "/assets/img/patio.jpg",
-  nook: "/assets/img/nook.jpg",
-  bagel: "/assets/img/bagel.jpg",
-  beans: "/assets/img/beans.jpg",
+  // Real photos of the shop (December 2026). All but the storefront are small: use them at card or half width.
+  // Product shots for menu items live in public/assets/menu/.
+  storefront: "/assets/img/storefront.webp", // 1200x801, the only one sharp enough for a hero
+  archedEntrance: "/assets/img/arched-entrance.webp", // 518x388
+  driveThruWindow: "/assets/img/drive-thru-window.webp", // 450x450
+  coffeeBar: "/assets/img/coffee-bar.webp", // 924x688, faces blurred
+  pastryCounter: "/assets/img/pastry-counter.webp", // 518x390, face blurred
   map: "/assets/img/map.png",
 } as const;
+
+/** Natural widths, so full-width layouts can avoid stretching small photos. */
+export const IMG_WIDTH: Record<string, number> = {
+  [IMG.storefront]: 1200,
+  [IMG.archedEntrance]: 518,
+  [IMG.driveThruWindow]: 450,
+  [IMG.coffeeBar]: 924,
+  [IMG.pastryCounter]: 518,
+};
 
 export const NAV = [
   { path: "/", label: "Home" },

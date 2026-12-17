@@ -14,7 +14,7 @@ export const metadata = pageMeta({
   title: "Conference Room & Meeting Space in Downtown Ogden | The Coffee Compound",
   description:
     "Need a small meeting room in downtown Ogden? The Coffee Compound at 2417 Grant Ave has a conference room and free Wi-Fi. Call (801) 317-4880 to reserve it.",
-  image: IMG.nook,
+  image: IMG.coffeeBar,
 });
 
 const hoursText = SITE.hours.map((h) => `${h.label} ${h.text}`).join(", ");

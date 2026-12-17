@@ -12,6 +12,7 @@ export const metadata = pageMeta({
   ogTitle: "The Coffee Compound — Downtown Ogden Coffee & Drive-Thru",
   description:
     "Coffee shop and drive-thru at 2417 Grant Ave in downtown Ogden, near Historic 25th Street. Fair trade espresso, frozen hot chocolate and free Wi-Fi.",
+  image: IMG.storefront,
 });
 
 const TILE = "relative group overflow-hidden rounded-lg shadow-sm bg-surface-container-high border border-outline-variant/40";
@@ -59,30 +60,33 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Tactile Mercantile Photo Mosaic */}
-          <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-3 p-3 bg-surface-container rounded-xl shadow-md border border-outline-variant/60">
+          {/* Photo mosaic: real photos only. Small photos stay at card size; only the storefront is hero-sized. */}
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-3 p-3 bg-surface-container rounded-xl shadow-md border border-outline-variant/60">
             <div className={`col-span-2 row-span-2 ${TILE}`}>
-              <Image className={`${IMGCLS} aspect-square`} alt="Barista pouring steamed milk into a latte at The Coffee Compound in downtown Ogden" src={IMG.barista} width={600} height={600} priority />
+              <Image
+                className={`${IMGCLS} aspect-square object-[45%_50%]`}
+                alt="The Coffee Compound's brick storefront and pink cup sign on Grant Avenue in Ogden"
+                src={IMG.storefront}
+                width={1200}
+                height={801}
+                priority
+                fetchPriority="high"
+              />
               <div className="absolute bottom-2 left-2 bg-secondary/85 backdrop-blur-sm text-surface-container-lowest font-label-sm text-label-sm px-2.5 py-1 rounded border-l-2 border-banner-gold">
-                Our Baristas Are Family
+                2417 Grant Ave, Downtown Ogden
               </div>
             </div>
             <div className={`col-span-1 row-span-1 ${TILE}`}>
-              <Image className={`${IMGCLS} aspect-square`} alt="Fresh-baked muffins and pastries" src={IMG.pastries} width={300} height={300} />
-              <div className={TAG}>Fresh Bakes</div>
+              <Image className={`${IMGCLS} aspect-square object-left`} alt="Arched front entrance of The Coffee Compound with Drive Thru lettering on the glass" src={IMG.archedEntrance} width={518} height={388} />
+              <div className={TAG}>Front Entrance</div>
             </div>
             <div className={`col-span-1 row-span-1 ${TILE}`}>
-              <Image className={`${IMGCLS} aspect-square`} alt="Latte art in a ceramic cappuccino cup" src={IMG.latte} width={300} height={300} />
+              <Image className={`${IMGCLS} aspect-square`} alt="The Coffee Compound drive-thru window on the side of the brick building" src={IMG.driveThruWindow} width={450} height={450} />
+              <div className={TAG}>Drive-Thru Window</div>
             </div>
             <div className={`col-span-2 row-span-1 ${TILE}`}>
-              <Image className={`${IMGCLS} aspect-video`} alt="Friends enjoying coffee on a downtown Ogden patio" src={IMG.patio} width={600} height={338} />
-              <div className={TAG}>Patio Gatherings</div>
-            </div>
-            <div className={`col-span-1 row-span-1 ${TILE}`}>
-              <Image className={`${IMGCLS} aspect-square`} alt="Iced latte and a book in a sunny cafe nook" src={IMG.nook} width={300} height={300} />
-            </div>
-            <div className={`col-span-1 row-span-1 ${TILE}`}>
-              <Image className={`${IMGCLS} aspect-square`} alt="Toasted bagel breakfast sandwich" src={IMG.bagel} width={300} height={300} />
+              <Image className={`${IMGCLS} aspect-[2/1] object-[50%_60%]`} alt="Inside The Coffee Compound, looking toward the coffee bar and seating area" src={IMG.coffeeBar} width={924} height={688} />
+              <div className={TAG}>Inside the Shop</div>
             </div>
           </div>
 
@@ -183,7 +187,7 @@ export default function Home() {
             </div>
             <div className="lg:col-span-5 flex flex-col gap-space-md">
               <div className="relative rounded-xl overflow-hidden shadow-md group border-2 border-secondary/20">
-                <Image className="w-full h-72 object-cover transition-transform duration-500 group-hover:scale-105" alt="Fair trade Arabica coffee beans" src={IMG.beans} width={600} height={288} />
+                <Image className="w-full h-72 object-cover object-bottom transition-transform duration-500 group-hover:scale-105" alt="Inside The Coffee Compound, looking toward the coffee bar and seating area" src={IMG.coffeeBar} width={924} height={688} />
                 <div className="absolute inset-0 bg-gradient-to-t from-secondary-dark/90 via-secondary-dark/30 to-transparent flex flex-col justify-end p-space-md">
                   <span className="text-banner-gold font-label-sm text-label-sm uppercase tracking-widest font-bold">Sourced with Purpose</span>{" "}
                   <span className="text-surface-container-lowest font-headline-sm text-headline-sm font-bold">100% Arabica Fair Trade Beans</span>

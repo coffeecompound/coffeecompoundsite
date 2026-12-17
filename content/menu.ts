@@ -51,7 +51,7 @@ export const MENU: MenuSection[] = [
     name: "Coffee & Espresso",
     short: "Coffee & Espresso",
     icon: "coffee",
-    img: IMG.latte,
+    img: "/assets/menu/latte-the-coffee-compound.webp",
     intro:
       "Every shot is pulled from fair trade Arabica beans roasted by a 4th-generation Salt Lake City roaster. Drinks come in 16, 20 and 24 oz, and any of them can be made decaf.",
     items: [
@@ -165,7 +165,7 @@ export const MENU: MenuSection[] = [
     name: "Chai, Tea & Non-Coffee Drinks",
     short: "Non-Coffee",
     icon: "local_cafe",
-    img: IMG.barista,
+    img: "/assets/menu/chai-tea-latte-the-coffee-compound.webp",
     intro:
       "Chai lattes, steamers, hot chocolate milk, Italian sodas and iced tea for guests who skip the coffee, or just want something different today.",
     items: [
@@ -238,7 +238,7 @@ export const MENU: MenuSection[] = [
     name: "Frozen Hot Chocolate & Frozen Drinks",
     short: "Frozen Drinks",
     icon: "icecream",
-    img: IMG.nook,
+    img: "/assets/menu/frozen-hot-chocolate-the-coffee-compound.webp",
     intro:
       "Our signature frozen hot chocolate is made in house and topped with whipped cream we whip from scratch. No canned cream, ever. Plus blended chai, coffee, smoothies and Italian sodas.",
     items: [
@@ -308,7 +308,7 @@ export const MENU: MenuSection[] = [
     name: "Breakfast, Bagels & Muffins",
     short: "Food & Pastries",
     icon: "bakery_dining",
-    img: IMG.bagel,
+    img: IMG.pastryCounter,
     intro:
       "Hot bagel breakfast sandwiches made to order, ten bagel flavors, danishes and fresh muffins, plus gluten-free bagels and muffins. Ask about our seasonal muffins.",
     items: [

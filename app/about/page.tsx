@@ -94,7 +94,7 @@ export default function AboutPage() {
               </Link>
             </div>
             <div className="lg:col-span-5 relative rounded-xl overflow-hidden shadow-md border-2 border-secondary/20">
-              <Image alt="Fair trade Arabica coffee beans" className="w-full h-80 object-cover" src={IMG.beans} width={600} height={320} />
+              <Image alt="Inside The Coffee Compound, looking toward the coffee bar and seating area" className="w-full h-80 object-cover object-[50%_60%]" src={IMG.coffeeBar} width={924} height={688} />
               <div className="absolute inset-0 bg-gradient-to-t from-secondary-dark/90 via-secondary-dark/30 to-transparent flex flex-col justify-end p-space-md">
                 <span className="text-banner-gold font-label-sm text-label-sm uppercase tracking-widest font-bold">Sourced with Purpose</span>{" "}
                 <span className="text-surface-container-lowest font-headline-sm text-headline-sm font-bold">100% Arabica Fair Trade Beans</span>

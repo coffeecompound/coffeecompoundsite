@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Card, CONTAINER, EXT, FaqBlock, HoursList, Icon, PageHero, PrimaryButton, SectionHeader } from "@/components/ui";
 import { pageMeta, type Crumb, type Faq } from "@/lib/seo";
 import { IMG, SITE } from "@/lib/site";
@@ -12,7 +13,7 @@ export const metadata = pageMeta({
   title: "Hours, Parking & Directions | The Coffee Compound, Downtown Ogden",
   description:
     "Visit The Coffee Compound at 2417 Grant Ave, Ogden, near Historic 25th Street and Union Station: hours, parking tips, map, drive-thru and free Wi-Fi.",
-  image: IMG.patio,
+  image: IMG.archedEntrance,
 });
 
 const FAQS: Faq[] = [
@@ -51,6 +52,16 @@ export default function VisitPage() {
         <div className={CONTAINER}>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
             <div className="lg:col-span-5 flex flex-col gap-space-md">
+              <figure className="rounded-xl overflow-hidden shadow-md border-2 border-secondary/20 bg-surface-container-high">
+                <Image
+                  alt="Arched front entrance of The Coffee Compound with Drive Thru lettering on the glass"
+                  className="w-full h-auto aspect-[4/3] object-cover"
+                  src={IMG.archedEntrance}
+                  width={518}
+                  height={388}
+                />
+                <figcaption className="px-space-md py-2 font-label-md text-label-md text-on-surface-variant">Look for the arched entrance and the pink cup sign.</figcaption>
+              </figure>
               <div className="bg-surface-container-lowest p-space-lg rounded-xl shadow-md border border-outline-variant/50 flex flex-col gap-space-sm">
                 <div className="flex items-center gap-space-sm text-primary">
                   <Icon name="schedule" className="text-headline-sm" />
