@@ -50,7 +50,6 @@ html { scroll-behavior: smooth; }
 .animate-in > :nth-child(n + 6) { animation-delay: 0.35s; }
 
 @supports (animation-timeline: view()) {
-  .reveal,
   main .rounded-xl:is(.shadow-sm, .shadow-md, .shadow-lg, .shadow-xl):not(.rounded-xl .rounded-xl):not(.no-reveal) {
     animation: cc-fade-up linear both;
     animation-timeline: view();
@@ -122,6 +121,67 @@ html { scroll-behavior: smooth; }
   :root { interpolate-size: allow-keywords; }
   details::details-content { height: 0; overflow: clip; transition: height 0.35s cubic-bezier(0.2, 0.7, 0.2, 1), content-visibility 0.35s allow-discrete; }
   details[open]::details-content { height: auto; }
+}
+
+/* ---------- Section motion ----------
+   More life per section, still CSS only. Scroll-linked effects run off the main thread; the two ambient effects
+   (background glow, panel sheen) only move compositor-friendly properties. All off for reduced-motion users. */
+@keyframes cc-pop { from { opacity: 0; scale: 0.6; } to { opacity: 1; scale: 1; } }
+@keyframes cc-spin-pop { from { opacity: 0; scale: 0.4; rotate: -35deg; } to { opacity: 1; scale: 1; rotate: 0deg; } }
+@keyframes cc-wipe-up { from { opacity: 0; translate: 0 0.6em; clip-path: inset(0 0 100% 0); } to { opacity: 1; translate: 0 0; clip-path: inset(0 0 0 0); } }
+@keyframes cc-parallax { from { translate: 0 -5%; } to { translate: 0 5%; } }
+@keyframes cc-sheen { from { translate: -120% 0; } to { translate: 120% 0; } }
+@keyframes cc-drift {
+  0% { transform: translate(-8%, -6%) scale(1); }
+  50% { transform: translate(6%, 4%) scale(1.15); }
+  100% { transform: translate(-4%, 8%) scale(1.05); }
+}
+
+/* Arrows nudge forward when their link or card is hovered. */
+.lucide-arrow-right { transition: translate 0.25s cubic-bezier(0.2, 0.7, 0.2, 1); }
+a:hover .lucide-arrow-right, .group:hover .lucide-arrow-right { translate: 4px 0; }
+
+/* Soft drifting color glow behind tinted sections. */
+main section.bg-surface-container { position: relative; isolation: isolate; overflow: clip; }
+main section.bg-surface-container::before {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  width: 60vmax; height: 60vmax; left: -15vmax; top: -20vmax; border-radius: 9999px;
+  background: radial-gradient(circle, rgba(244, 176, 42, 0.16), rgba(92, 45, 145, 0.08) 45%, transparent 70%);
+  animation: cc-drift 22s ease-in-out infinite alternate;
+}
+main section.bg-surface-container:nth-of-type(even)::before { left: auto; right: -15vmax; animation-duration: 28s; animation-direction: alternate-reverse; }
+
+@supports (animation-timeline: view()) {
+  /* Section headings: label pops, title wipes up, gold rule draws, subtitle follows. */
+  .reveal > * { animation: cc-fade-up linear both; animation-timeline: view(); animation-range: entry 0% cover 24%; }
+  .reveal > :first-child { animation-name: cc-pop; animation-range: entry 0% cover 18%; }
+  .reveal > :is(h2, h3) { animation-name: cc-wipe-up; animation-range: entry 5% cover 26%; }
+  .reveal > .cc-rule { animation-name: cc-draw; animation-range: entry 10% cover 30%; }
+  .reveal > p { animation-range: entry 15% cover 34%; }
+
+  /* Icon circles in cards spin and pop in; review quote marks swing in. */
+  main .rounded-xl :is(.w-10, .w-12, .w-16).rounded-full:not(.cc-ping) {
+    animation: cc-spin-pop linear both; animation-timeline: view(); animation-range: entry 5% cover 28%;
+  }
+  main figure .lucide-quote { animation: cc-spin-pop linear both; animation-timeline: view(); animation-range: entry 10% cover 35%; }
+
+  /* Price chips pop in one after another. */
+  main dl > div { animation: cc-pop linear both; animation-timeline: view(); animation-range: entry 0% cover 12%; }
+  main dl > div:nth-child(2) { animation-range: entry 0% cover 16%; }
+  main dl > div:nth-child(3) { animation-range: entry 0% cover 20%; }
+
+  /* Home photo grid: side photos drift as the page scrolls (scaled up a touch so edges never show). */
+  main .no-reveal img:not(.cc-settle) {
+    scale: 1.12; animation: cc-parallax linear both; animation-timeline: view(); animation-range: cover 0% cover 100%;
+  }
+
+  /* Dark purple panels: a soft light sweeps across as they pass through the screen. */
+  main .bg-secondary-dark.rounded-xl { position: relative; isolation: isolate; overflow: hidden; }
+  main .bg-secondary-dark.rounded-xl::before {
+    content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+    background: linear-gradient(105deg, transparent 35%, rgba(244, 176, 42, 0.12) 50%, transparent 65%);
+    animation: cc-sheen linear both; animation-timeline: view(); animation-range: cover 10% cover 90%;
+  }
 }
 
 /* Small finishing touches. */
