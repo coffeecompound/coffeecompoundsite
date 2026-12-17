@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { CONTAINER, FaqBlock, HoursList, Icon, PageHero, SectionHeader, VisitBand } from "@/components/ui";
 import { pageMeta, type Crumb, type Faq } from "@/lib/seo";
@@ -14,7 +13,7 @@ export const metadata = pageMeta({
   title: "Drive-Thru Coffee in Downtown Ogden | The Coffee Compound",
   description:
     "Drive-thru coffee in downtown Ogden at 2417 Grant Ave: fair trade espresso, frozen hot chocolate and hot bagel breakfast sandwiches. No parking needed.",
-  image: IMG.driveThruWindow,
+  image: IMG.storefront,
 });
 
 const FAQS: Faq[] = [
@@ -95,15 +94,7 @@ export default function DriveThruPage() {
               </ul>
             </div>
             <div className="lg:col-span-5 flex flex-col gap-space-md">
-            <figure className="rounded-xl overflow-hidden shadow-md border-2 border-secondary/20">
-              <Image
-                alt="The Coffee Compound drive-thru window on the side of the brick building"
-                className="w-full h-auto aspect-[4/3] object-cover"
-                src={IMG.driveThruWindow}
-                width={450}
-                height={450}
-              />
-            </figure>
+            {/* Drive-thru photo goes here once the new one arrives. */}
             <div className="bg-secondary-dark text-surface-container-lowest p-space-lg rounded-xl shadow-md border-2 border-secondary flex flex-col gap-space-sm">
               <div className="flex items-center gap-space-sm">
                 <Icon name="schedule" className="text-headline-md text-banner-gold" />
