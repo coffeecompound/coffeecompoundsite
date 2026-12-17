@@ -1,7 +1,18 @@
 "use client";
 
+import Script from "next/script";
 import { useState, type FormEvent } from "react";
 import { SITE } from "@/lib/site";
+
+declare global {
+  interface Window {
+    turnstile?: { reset(widget?: string | HTMLElement): void };
+  }
+}
+
+// Spam-trap field. Inline styles keep it off-screen even if the stylesheet fails to load, and aria-hidden plus
+// tabIndex -1 keep it away from screen readers and keyboard users. Bots that fill every field get caught.
+const TRAP = { position: "absolute", left: "-10000px", top: "auto", width: 1, height: 1, overflow: "hidden" } as const;
 import { Icon } from "./ui";
 
 const INPUT =
@@ -24,8 +35,10 @@ export default function ContactForm() {
       });
       if (!res.ok) throw new Error(String(res.status));
       form.reset();
+      window.turnstile?.reset();
       setStatus("ok");
     } catch {
+      window.turnstile?.reset();
       setStatus("error");
     }
   }
@@ -33,11 +46,11 @@ export default function ContactForm() {
   return (
     <>
       <form action={SITE.formEndpoint} className="flex flex-col gap-space-md" method="POST" onSubmit={onSubmit}>
-        <p className="hidden" aria-hidden="true">
+        <div style={TRAP} aria-hidden="true">
           <label>
-            Leave this empty <input name="company" tabIndex={-1} autoComplete="off" />
+            Company <input name="company" tabIndex={-1} autoComplete="off" />
           </label>
-        </p>
+        </div>
         <div>
           <label className={LABEL} htmlFor="contact-name">
             Your Name
@@ -68,6 +81,13 @@ export default function ContactForm() {
           </label>
           <textarea className={INPUT} id="contact-message" name="message" placeholder="Let us know how we can help..." required rows={4} />
         </div>
+        {SITE.turnstileSiteKey && (
+          <>
+            <Script src="https://challenges.cloudflare.com/turnstile/v0/api.js" strategy="afterInteractive" />
+            {/* Cloudflare Turnstile adds a hidden cf-turnstile-response field to this form; the Worker verifies it. */}
+            <div className="cf-turnstile" data-sitekey={SITE.turnstileSiteKey} data-theme="light" data-size="flexible" />
+          </>
+        )}
         <button
           className="w-full sm:w-auto self-start px-space-xl py-3 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg shadow-md hover:bg-[#D32F23] hover:shadow-lg transition-all duration-200 disabled:opacity-60"
           disabled={status === "sending"}

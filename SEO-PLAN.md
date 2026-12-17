@@ -48,7 +48,7 @@ Downtown Ogden has strong competition: Grounds for Coffee and Cuppa on 25th Stre
 - `Menu`, `FAQPage`, `BreadcrumbList`, and `BlogPosting` structured data where they apply.
 - A real text menu, not a PDF or image, so Google can read items like "frozen hot chocolate".
 - Name, address, and phone come from one file (`lib/site.ts`), so they match everywhere.
-- Real Google reviews, plus a "4.6 from 233 Google reviews" badge linking to the listing (update the numbers in `SITE.google`).
+- Real Google reviews in the home page Reviews section (`/#reviews`; `/reviews/` 301s there), plus a "4.6★ on Google" badge linking to the listing (update the rating in `SITE.google`). No review count, and no review schema.
 - Holiday hours: add them to `SPECIAL_HOURS` in `lib/site.ts`, and a gold banner plus Google-readable special hours appear until the date passes.
 - Local guides for gluten-free bagels, breakfast downtown, and kid-friendly drinks.
 - A static site on Cloudflare's network with self-hosted fonts and a subset icon font, which keeps it fast on phones.

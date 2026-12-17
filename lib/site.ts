@@ -6,7 +6,7 @@ export const SITE = {
   url: "https://www.thecoffeecompound.com",
   name: "The Coffee Compound",
   tagline: "When One Cup Isn't Enough!",
-  motto: "We Bring People Together Over A Cup 'A Joe",
+  motto: "We Bring People Together Over A Cup o' Joe",
   phone: "(801) 317-4880",
   phoneHref: "tel:+18013174880",
   email: "coffee@thecoffeecompound.com",
@@ -19,8 +19,8 @@ export const SITE = {
   lat: 41.2223129,
   lng: -111.9736023,
   priceRange: "$",
-  // Google rating as shown on the Business Profile. Update it by hand every month or two.
-  google: { rating: "4.6", count: 233, checked: "December 2026" },
+  // Google rating as shown on the Business Profile, displayed as "4.6★ on Google". Update it by hand every month or two.
+  google: { rating: "4.6", checked: "December 2026" },
   // Paste links here when they exist. Each button shows up on the site only once its link is filled in.
   giftCardUrl: "",
   instagram: "",
@@ -40,8 +40,12 @@ export const SITE = {
   // The profile is claimed (December 2026). Paste the "Ask for reviews" short link (g.page/r/.../review) here:
   // it opens the review form directly. thecoffeecompound.com/review/ forwards to it too (see public/_redirects).
   reviewUrl: "https://www.google.com/maps?cid=1023342798298354265",
-  // Contact form posts to the Cloudflare Pages Function in functions/api/contact.ts.
+  // Contact form posts to the Worker (worker/contact.ts).
   formEndpoint: "/api/contact",
+  // Cloudflare Turnstile site key (public). Create a widget in the Cloudflare dashboard under Turnstile, paste its
+  // site key here, and set its secret key on the Worker: npx wrangler secret put TURNSTILE_SECRET_KEY
+  // Leave empty to run the form without Turnstile (the honeypot field still catches simple bots).
+  turnstileSiteKey: "",
   social: {
     google: "https://www.google.com/maps?cid=1023342798298354265",
     facebook: "https://www.facebook.com/TheCoffeeCompound/",
@@ -78,7 +82,7 @@ export const NAV = [
   { path: "/menu/", label: "Menu" },
   { path: "/drive-thru/", label: "Drive-Thru" },
   { path: "/about/", label: "About" },
-  { path: "/reviews/", label: "Reviews" },
+  { path: "/#reviews", label: "Reviews" },
   { path: "/events/", label: "Events" },
   { path: "/blog/", label: "Blog" },
   { path: "/contact/", label: "Contact" },

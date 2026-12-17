@@ -24,7 +24,10 @@ export function Ticker() {
           <span>
             <OpenStatus />
             {SITE.hoursShort}
-            <span className="hidden sm:inline"> • Drive-Thru Open</span>
+            <Link className="hidden sm:inline hover:underline" href="/drive-thru/">
+              {" "}
+              • Drive-thru: same hours
+            </Link>
           </span>
         </div>
         <div className="hidden md:flex items-center gap-space-md font-label-sm text-label-sm uppercase tracking-widest text-[#F5E7DF]">
@@ -52,7 +55,7 @@ export function Footer() {
           <div className="flex flex-col gap-space-sm">
             <div className="flex items-center gap-2">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img alt="" width={183} height={124} loading="lazy" className="h-10 w-auto object-contain" src={IMG.logo} />
+              <img alt="The Coffee Compound logo" width={183} height={124} loading="lazy" className="h-10 w-auto object-contain" src={IMG.logo} />
               <span className="font-headline-sm text-headline-sm text-espresso-dark font-bold">The Coffee Compound</span>
             </div>
             <p className="font-body-sm text-body-sm text-on-surface-variant">
@@ -95,7 +98,7 @@ export function Footer() {
             </p>
           </div>
           <div className="flex flex-col gap-space-xs">
-            <span className="font-headline-sm text-headline-sm text-secondary font-bold mb-space-xs">Cafe Hours</span>
+            <span className="font-headline-sm text-headline-sm text-secondary font-bold mb-space-xs">Cafe &amp; Drive-Thru Hours</span>
             {SITE.hours.map((h, i) => (
               <p key={h.label} className={`font-body-sm text-body-sm text-on-surface-variant${i ? " mt-space-xs" : ""}`}>
                 {h.label}

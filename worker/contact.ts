@@ -4,11 +4,29 @@
 //   RESEND_API_KEY    Resend API key
 //   CONTACT_TO_EMAIL  inbox that receives messages, e.g. coffee@thecoffeecompound.com
 //   CONTACT_FROM_EMAIL (optional) verified sender, e.g. "Website <web@thecoffeecompound.com>"
+//   TURNSTILE_SECRET_KEY (optional) Cloudflare Turnstile secret. When set, every submission must pass Turnstile.
 
 export interface Env {
   RESEND_API_KEY?: string;
   CONTACT_TO_EMAIL?: string;
   CONTACT_FROM_EMAIL?: string;
+  TURNSTILE_SECRET_KEY?: string;
+}
+
+/** Checks a Turnstile token with Cloudflare (https://developers.cloudflare.com/turnstile/get-started/server-side-validation/). */
+async function turnstileOk(token: string, secret: string, ip: string | null): Promise<boolean> {
+  if (!token) return false;
+  const body = new FormData();
+  body.append("secret", secret);
+  body.append("response", token);
+  if (ip) body.append("remoteip", ip);
+  try {
+    const res = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", { method: "POST", body });
+    const out = (await res.json()) as { success?: boolean };
+    return out.success === true;
+  } catch {
+    return false;
+  }
 }
 
 
@@ -32,6 +50,13 @@ export async function handleContact(request: Request, env: Env): Promise<Respons
 
   // Honeypot: bots fill the hidden "company" field. Pretend success.
   if (clean(data.company, 200)) return json({ ok: true });
+
+  if (env.TURNSTILE_SECRET_KEY) {
+    const token = clean(data["cf-turnstile-response"], 2048);
+    if (!(await turnstileOk(token, env.TURNSTILE_SECRET_KEY, request.headers.get("CF-Connecting-IP")))) {
+      return json({ ok: false, error: "Please complete the spam check and try again." }, 403);
+    }
+  }
 
   const name = clean(data.name, 120);
   const email = clean(data.email, 200);

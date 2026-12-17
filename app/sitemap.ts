@@ -15,7 +15,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page("/drive-thru/", 0.9),
     page("/visit/", 0.9),
     page("/about/", 0.7),
-    page("/reviews/", 0.7),
     page("/events/", 0.6),
     page("/contact/", 0.6),
     page("/blog/", 0.6),

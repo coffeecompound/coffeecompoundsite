@@ -1,14 +1,54 @@
-// Material Symbols icons used on the site. The font is requested with only these glyphs,
-// which cuts it from several MB to a few KB. `npm run build` checks this list (scripts/check-icons.mjs).
-export const ICONS = [
-  "arrow_forward", "bakery_dining", "call", "chat", "check_circle", "close", "coffee", "coffee_maker",
-  "directions_car", "edit_note", "error", "expand_more", "explore", "favorite", "format_quote", "forum",
-  "groups", "home", "icecream", "info", "laptop_mac", "local_cafe", "local_parking", "location_on", "mail",
-  "menu", "menu_book", "military_tech", "music_note", "open_in_new", "palette", "pin_drop", "rate_review",
-  "schedule", "sentiment_very_satisfied", "share", "star", "storefront", "theater_comedy", "train",
-  "water_drop", "wb_sunny",
-] as const;
+// Icons used on the site, drawn as inline SVG by lucide-react. There is no icon font to fail, so an icon name can never
+// show up on the page as text. Keys are the names pages pass to <Icon name="…">; `npm run build` checks every name
+// used in app/, components/ and content/ is listed here (scripts/check-icons.mjs).
+import {
+  ArrowRight, Bean, BookOpen, Car, ChevronDown, CircleAlert, CircleCheck, Clock, Coffee, Croissant, CupSoda, Drama,
+  Droplet, ExternalLink, Heart, House, IceCreamCone, Info, Laptop, Mail, MapPin, MapPinned, Medal, Menu, MessageCircle,
+  MessageSquareText, MessagesSquare, Music, Navigation, NotebookPen, Palette, Phone, Quote, Share2, Smile, SquareParking,
+  Star, Store, Sun, TrainFront, Users, X, type LucideIcon,
+} from "lucide-react";
 
-export const ICON_FONT_URL =
-  "https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" +
-  `&icon_names=${[...ICONS].sort().join(",")}&display=block`;
+export const ICONS: Record<string, LucideIcon> = {
+  "arrow_forward": ArrowRight,
+  "bakery_dining": Croissant,
+  "call": Phone,
+  "chat": MessageCircle,
+  "check_circle": CircleCheck,
+  "close": X,
+  "coffee": Coffee,
+  "coffee_maker": Bean,
+  "directions_car": Car,
+  "edit_note": NotebookPen,
+  "error": CircleAlert,
+  "expand_more": ChevronDown,
+  "explore": Navigation,
+  "favorite": Heart,
+  "format_quote": Quote,
+  "forum": MessagesSquare,
+  "groups": Users,
+  "home": House,
+  "icecream": IceCreamCone,
+  "info": Info,
+  "laptop_mac": Laptop,
+  "local_cafe": CupSoda,
+  "local_parking": SquareParking,
+  "location_on": MapPin,
+  "mail": Mail,
+  "menu": Menu,
+  "menu_book": BookOpen,
+  "military_tech": Medal,
+  "music_note": Music,
+  "open_in_new": ExternalLink,
+  "palette": Palette,
+  "pin_drop": MapPinned,
+  "rate_review": MessageSquareText,
+  "schedule": Clock,
+  "sentiment_very_satisfied": Smile,
+  "share": Share2,
+  "star": Star,
+  "storefront": Store,
+  "theater_comedy": Drama,
+  "train": TrainFront,
+  "water_drop": Droplet,
+  "wb_sunny": Sun,
+};

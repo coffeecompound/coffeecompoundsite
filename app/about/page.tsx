@@ -23,7 +23,7 @@ export default function AboutPage() {
       <PageHero
         label="Locally Owned & Operated"
         h1="About The Coffee Compound"
-        tagline="“We Bring People Together Over A Cup 'A Joe”"
+        tagline="“We Bring People Together Over A Cup o' Joe”"
         sub="An independent coffee shop on Grant Avenue, run by a family that treats every guest like a regular."
         crumbs={crumbs}
         ctas={false}

@@ -12,9 +12,6 @@
 }
 ::-webkit-scrollbar { display: none; }
 
-/* Icon font fallback: hide ligature text until the font loads so words like "schedule" never flash. */
-.material-symbols-outlined { display: inline-block; line-height: 1; overflow: hidden; width: 1em; white-space: nowrap; }
-.fill-1 { font-variation-settings: 'FILL' 1; }
 
 /* Long-form copy used on blog and guide pages. */
 .prose-compound p { margin-top: 1rem; }

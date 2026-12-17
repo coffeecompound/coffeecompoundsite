@@ -1,16 +1,26 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { SITE, IMG } from "@/lib/site";
+import { ICONS } from "@/lib/icons";
 import { breadcrumbSchema, faqSchema, type Crumb, type Faq } from "@/lib/seo";
 
 export const CONTAINER = "max-w-[1240px] mx-auto px-margin lg:px-margin-lg";
 export const EXT = { rel: "noopener noreferrer", target: "_blank" } as const;
 
+/** Inline SVG icon sized to the surrounding font size (so text-* classes still size it). Unknown names render nothing. */
 export function Icon({ name, className = "", fill = false }: { name: string; className?: string; fill?: boolean }) {
+  const Svg = ICONS[name];
+  if (!Svg) return null;
   return (
-    <span aria-hidden="true" className={`material-symbols-outlined ${fill ? "fill-1 " : ""}${className}`}>
-      {name}
-    </span>
+    <Svg
+      aria-hidden="true"
+      focusable="false"
+      width="1em"
+      height="1em"
+      strokeWidth={2}
+      fill={fill ? "currentColor" : "none"}
+      className={`inline-block shrink-0 align-[-0.125em] ${className}`}
+    />
   );
 }
 
@@ -364,21 +374,20 @@ export function ReviewCard({ r }: { r: Review }) {
   );
 }
 
-/** "4.6 ★ from 233 Google reviews" link to the Business Profile. The numbers live in SITE.google. */
+/** "4.6★ on Google" link to the Business Profile. No review count, so a rating updated by hand never looks stale. */
 export function GoogleRating({ className = "" }: { className?: string }) {
   return (
     <a
       className={`inline-flex items-center gap-2 bg-surface-container-lowest border border-outline-variant/60 rounded-full pl-2 pr-space-md py-1.5 shadow-sm hover:shadow-md hover:border-secondary/40 transition-all ${className}`}
       href={SITE.googleProfile}
+      aria-label={`Rated ${SITE.google.rating} out of 5 on Google. Opens our Google Business Profile.`}
       {...EXT}
     >
-      <span className="w-7 h-7 rounded-full bg-banner-gold/30 flex items-center justify-center">
-        <Icon name="star" className="text-base text-banner-gold" />
+      <span className="pl-space-xs inline-flex items-center gap-0.5 font-title-md text-title-md font-bold text-espresso-dark">
+        {SITE.google.rating}
+        <Icon name="star" className="text-base text-banner-gold" fill />
       </span>
-      <span className="font-title-md text-title-md font-bold text-espresso-dark">{SITE.google.rating}</span>
-      <span className="font-body-sm text-body-sm text-on-surface-variant">
-        from {SITE.google.count} Google reviews
-      </span>
+      <span className="font-body-sm text-body-sm text-on-surface-variant">on Google</span>
       <Icon name="open_in_new" className="text-sm text-secondary" />
     </a>
   );

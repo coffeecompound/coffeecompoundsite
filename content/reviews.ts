@@ -6,7 +6,7 @@ const S = { accent: "border-secondary", avatar: "bg-secondary text-on-secondary"
 // Real reviews only, never invented. Google reviews are quoted word for word from the public
 // Business Profile (copied December 11, 2026), with light spelling and capitalization fixes, shortened with "…" where noted,
 // and credited by first name and last initial (or the public display name).
-// The first four are shown on the home page.
+// All of them are shown in the Reviews section of the home page (/#reviews).
 export const REVIEWS: Review[] = [
   {
     name: "Karina R.",

@@ -29,7 +29,7 @@ export default function Home() {
               Downtown Ogden Coffee Shop &amp; Drive-Thru
             </span>
             <h1 className="font-display-lg text-[40px] leading-[48px] sm:text-display-lg text-espresso-dark font-bold tracking-tight">THE COFFEE COMPOUND</h1>
-            <p className="font-headline-md text-headline-md text-primary italic mt-2">“We Bring People Together Over A Cup &apos;A Joe”</p>
+            <p className="font-headline-md text-headline-md text-primary italic mt-2">“We Bring People Together Over A Cup o&apos; Joe”</p>
             <div className="inline-flex items-center gap-2 mt-2 px-3 py-1 bg-tertiary/20 rounded-full border border-banner-gold/40">
               <span className="font-title-md text-title-md text-secondary font-bold">When One Cup Isn&apos;t Enough!</span>
             </div>
@@ -111,7 +111,7 @@ export default function Home() {
             <div className="bg-surface-container-lowest p-space-md lg:p-space-lg rounded-xl shadow-md border border-outline-variant/50 flex flex-col gap-space-sm">
               <div className="flex items-center gap-space-sm text-primary">
                 <Icon name="schedule" className="text-headline-md" />
-                <h2 className="font-title-md text-title-md font-bold text-espresso-dark">Cafe Hours</h2>
+                <h2 className="font-title-md text-title-md font-bold text-espresso-dark">Cafe &amp; Drive-Thru Hours</h2>
               </div>
               <HoursList />
             </div>
@@ -310,8 +310,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Customer Reviews Section */}
-      <section className="w-full bg-cream-bg py-space-xl">
+      {/* Customer Reviews Section. /reviews/ 301s here (public/_redirects). No review schema: Google ignores reviews a business shows about itself. */}
+      <section className="w-full bg-cream-bg py-space-xl scroll-mt-24" id="reviews">
         <div className="max-w-[1240px] mx-auto px-margin lg:px-margin-lg">
           <div className="flex flex-col items-center text-center max-w-2xl mx-auto mb-space-lg">
             <span className="font-label-sm text-label-sm uppercase tracking-widest text-secondary bg-banner-gold/25 border border-banner-gold/50 px-space-md py-1 rounded-full shadow-sm mb-space-xs font-bold">
@@ -321,8 +321,8 @@ export default function Home() {
             <p className="font-body-md text-body-md text-on-surface-variant mt-1">Honest words from our Ogden regulars and wanderers.</p>
             <GoogleRating className="mt-space-md" />
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg max-w-4xl mx-auto">
-            {REVIEWS.slice(0, 4).map((r) => (
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg max-w-4xl mx-auto md:[&>*:last-child:nth-child(odd)]:col-span-2">
+            {REVIEWS.map((r) => (
               <ReviewCard key={r.name} r={r} />
             ))}
           </div>
@@ -335,14 +335,27 @@ export default function Home() {
               <Icon name="rate_review" className="text-lg" />
               Leave a Google Review
             </a>
-            <Link
+            <a
               className="inline-flex items-center gap-2 px-space-lg py-3 rounded-lg bg-surface-container-lowest text-secondary border border-secondary/30 font-label-lg text-label-lg shadow-sm hover:bg-secondary/5 hover:border-secondary transition-all duration-200"
-              href="/reviews/"
+              href={SITE.social.yelp}
+              {...EXT}
             >
-              <Icon name="forum" className="text-primary text-lg" />
-              Read More Reviews
-            </Link>
+              <Icon name="open_in_new" className="text-primary text-lg" />
+              Review on Yelp
+            </a>
           </div>
+          <p className="flex flex-wrap justify-center gap-x-space-md gap-y-1 mt-space-md font-label-md text-label-md text-on-surface-variant">
+            <span>Also find us on:</span>
+            {[
+              ["Tripadvisor", SITE.social.tripadvisor],
+              ["Facebook", SITE.social.facebook],
+              ["Visit Ogden", SITE.social.visitOgden],
+            ].map(([label, href]) => (
+              <a key={label} className="text-secondary hover:text-primary font-bold" href={href} {...EXT}>
+                {label}
+              </a>
+            ))}
+          </p>
         </div>
       </section>
 

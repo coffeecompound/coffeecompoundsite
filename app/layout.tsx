@@ -4,7 +4,6 @@ import Header from "@/components/Header";
 import { Footer, Ticker } from "@/components/Chrome";
 import { JsonLd } from "@/components/ui";
 import { businessSchema } from "@/lib/seo";
-import { ICON_FONT_URL } from "@/lib/icons";
 import { IMG, SITE } from "@/lib/site";
 import "./globals.css";
 
@@ -32,12 +31,6 @@ export const viewport: Viewport = { themeColor: "#5C2D91", width: "device-width"
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${domine.variable} ${dmSans.variable}`}>
-      <head>
-        {/* Material Symbols, subset to only the icons this site uses (see lib/icons.ts). */}
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
-        <link rel="stylesheet" href={ICON_FONT_URL} />
-      </head>
       <body className="bg-cream-bg text-on-surface font-body-md text-body-md">
         <JsonLd data={businessSchema()} />
         <Header />

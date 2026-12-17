@@ -3,3 +3,6 @@
 # Menu section renamed when frozen drinks got their own page.
 /menu/hot-chocolate/  /menu/frozen-drinks/  301
 /menu/hot-chocolate   /menu/frozen-drinks/  301
+# The Reviews page was folded into the home page.
+/reviews/  /#reviews  301
+/reviews   /#reviews  301

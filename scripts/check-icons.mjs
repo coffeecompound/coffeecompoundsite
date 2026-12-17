@@ -1,4 +1,4 @@
-// Fails the build if a page uses a Material Symbols icon that isn't in lib/icons.ts.
+// Fails the build if a page uses an icon name that isn't mapped in lib/icons.ts.
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
 

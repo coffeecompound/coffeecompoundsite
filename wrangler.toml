@@ -9,7 +9,14 @@ directory = "./out"
 binding = "ASSETS"
 not_found_handling = "404-page"
 html_handling = "auto-trailing-slash"
-run_worker_first = ["/api/*"]
+# Every request goes through worker/index.ts first, so the workers.dev copy can be noindexed or redirected.
+run_worker_first = true
+
+[vars]
+CANONICAL_ORIGIN = "https://www.thecoffeecompound.com"
+# Flip to "true" after www.thecoffeecompound.com points at this Worker (Workers > Settings > Domains & Routes).
+# Until then the real domain still serves the old Webflow site, so redirecting there would hide the new one.
+REDIRECT_TO_CANONICAL = "false"
 
 # Contact form email. Set as secrets, not here:
 #   npx wrangler secret put RESEND_API_KEY
