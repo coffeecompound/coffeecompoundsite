@@ -325,7 +325,7 @@ export default function Home() {
           </div>
           <p className="text-center mt-space-md">
             <a className="inline-flex items-center gap-1 text-secondary hover:text-primary font-label-lg text-label-lg font-bold underline underline-offset-4" href={SITE.googleProfile} {...EXT}>
-              Read on Google
+              Read all reviews on Google
               <Icon name="open_in_new" className="text-sm" />
             </a>
           </p>

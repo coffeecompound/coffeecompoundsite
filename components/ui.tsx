@@ -345,24 +345,15 @@ export function Card({
   );
 }
 
-const STAR_ROW = (
-  <div className="flex items-center gap-1 text-banner-gold mb-space-sm" role="img" aria-label="5 out of 5 stars">
-    {[0, 1, 2, 3, 4].map((i) => (
-      <Icon key={i} name="star" className="text-base" fill />
-    ))}
-  </div>
-);
-
 export type Review = { name: string; role: string; text: string; accent: string; avatar: string };
 
 export function ReviewCard({ r }: { r: Review }) {
   return (
     <figure className={`bg-surface-container-lowest p-space-lg rounded-xl shadow-md border-t-4 ${r.accent} flex flex-col justify-between relative group hover:shadow-lg transition-all duration-300`}>
       <Icon name="format_quote" className="text-banner-gold/30 text-5xl absolute top-4 right-4 select-none" />
-      <div>
-        {STAR_ROW}
-        <blockquote className="font-headline-sm text-headline-sm text-espresso-dark italic leading-relaxed">“{r.text}”</blockquote>
-      </div>
+      <blockquote className="pr-space-lg font-body-lg text-body-lg text-espresso-dark italic leading-relaxed whitespace-pre-line" cite={SITE.googleProfile}>
+        “{r.text}”
+      </blockquote>
       <figcaption className="mt-space-md pt-space-sm flex items-center gap-space-sm border-t border-outline-variant/40">
         <div aria-hidden="true" className={`w-10 h-10 rounded-full ${r.avatar} flex items-center justify-center font-bold font-headline-sm shadow-sm`}>
           {r.name[0]}
@@ -371,6 +362,15 @@ export function ReviewCard({ r }: { r: Review }) {
           <span className="font-title-md text-title-md font-bold text-espresso-dark block">- {r.name}</span>
           <span className="font-label-sm text-label-sm text-on-surface-variant">{r.role}</span>
         </div>
+        <a
+          className="ml-auto inline-flex items-center gap-1 text-secondary hover:text-primary font-label-md text-label-md font-bold"
+          href={SITE.googleProfile}
+          aria-label={`Read ${r.name}'s review on Google`}
+          {...EXT}
+        >
+          Read on Google
+          <Icon name="open_in_new" className="text-sm" />
+        </a>
       </figcaption>
     </figure>
   );

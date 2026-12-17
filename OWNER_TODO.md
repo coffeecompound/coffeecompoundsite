@@ -34,7 +34,7 @@ Both appear on the Frozen Hot Chocolate page, the page we most want to rank, so 
 - [ ] **The "Ask for reviews" link** from the Google Business Profile (looks like `g.page/r/.../review`). Paste it into `reviewUrl` in `lib/site.ts`. The QR code in `print/` follows it automatically.
 - [ ] **Print the QR code** for the counter, a card at the drive-thru window, and receipts. No discounts for reviews (against Google's rules).
 
-- [ ] **Re-copy the 5 home-page reviews word for word** from the Google listing, with each reviewer's exact display name (`content/reviews.ts`). The current copies have small spelling fixes, three are shortened with "…", names are shortened to first name + initial, and one is credited as "Google reviewer". Only use Google reviews.
+- [x] **Home-page reviews re-copied word for word** from the Google listing with exact display names (December 17, 2026). To swap one, paste it exactly into `content/reviews.ts`, typos and all.
 
 ## Pages
 
