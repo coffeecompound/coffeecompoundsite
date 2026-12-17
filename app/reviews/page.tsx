@@ -1,4 +1,4 @@
-import { Card, CONTAINER, EXT, Icon, PageHero, PrimaryButton, ReviewCard, SectionHeader, VisitBand } from "@/components/ui";
+import { Card, CONTAINER, GoogleRating, EXT, Icon, PageHero, PrimaryButton, ReviewCard, SectionHeader, VisitBand } from "@/components/ui";
 import { REVIEWS } from "@/content/reviews";
 import { pageMeta, type Crumb } from "@/lib/seo";
 import { SITE } from "@/lib/site";
@@ -12,13 +12,16 @@ export const metadata = pageMeta({
   path: "/reviews/",
   title: "Reviews | The Coffee Compound, Downtown Ogden Coffee Shop",
   description:
-    "What guests say about The Coffee Compound in downtown Ogden: friendly service from owner Yvette, great Americanos, frozen hot chocolate, and a clean, comfortable place to work. Leave us a Google review.",
+    `What guests say about The Coffee Compound in downtown Ogden: rated ${SITE.google.rating} stars from ${SITE.google.count} Google reviews. Friendly service from owner Yvette, iced dirty chai, breakfast sandwiches and frozen hot chocolate.`,
 });
 
 export default function ReviewsPage() {
   return (
     <>
       <PageHero label="Community Voices" h1="Customer Reviews" tagline="Honest words from our Ogden regulars and wanderers" crumbs={crumbs} ctas={false} />
+      <div className="w-full bg-cream-bg flex justify-center pb-space-lg -mt-space-sm">
+        <GoogleRating />
+      </div>
       <section className="w-full bg-cream-bg pb-space-xl">
         <div className={CONTAINER}>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg max-w-4xl mx-auto">
@@ -37,10 +40,10 @@ export default function ReviewsPage() {
               icon="coffee"
               title="Great Americanos"
               accent="border-secondary"
-              body="Smooth, well-made espresso drinks, with the Americano and chai chiller named as favorites."
+              body="Smooth, well-made espresso drinks. Guests name the Americano, iced dirty chai and chai chiller as favorites."
               href="/menu/coffee-espresso/"
             />
-            <Card icon="icecream" title="Frozen Hot Chocolate" body="Homemade chocolate and scratch whipped cream win over non-coffee drinkers." href="/menu/hot-chocolate/" />
+            <Card icon="icecream" title="Frozen Hot Chocolate" body="Homemade chocolate and scratch whipped cream win over non-coffee drinkers." href="/menu/frozen-drinks/" />
             <Card
               icon="laptop_mac"
               title="Clean & Comfortable"

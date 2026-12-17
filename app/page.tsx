@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import ContactForm from "@/components/ContactForm";
-import { EXT, HoursList, Icon, MapTile, ReviewCard } from "@/components/ui";
+import { EXT, HoursList, Icon, MapTile, ReviewCard, GoogleRating } from "@/components/ui";
 import { REVIEWS } from "@/content/reviews";
 import { pageMeta } from "@/lib/seo";
 import { IMG, SITE } from "@/lib/site";
@@ -275,10 +275,10 @@ export default function Home() {
                 <span className="font-label-sm text-label-sm text-surface-container-low uppercase">In-Store Roster</span>
               </div>
               {[
-                ["Frozen Hot Chocolate", "Fan Favorite", "/menu/hot-chocolate/"],
-                ["Chai Chiller", "Blended", "/menu/coffee-espresso/"],
+                ["Frozen Hot Chocolate", "Fan Favorite", "/menu/frozen-drinks/"],
+                ["Chai Chiller", "Blended", "/menu/frozen-drinks/"],
                 ["Americano & Organic Drip", "Fair Trade", "/menu/coffee-espresso/"],
-                ["Asiago Bagel Breakfast Sandwich", "Made Hot", "/menu/food-pastries/"],
+                ["Bagel Breakfast Sandwich", "Made Hot", "/menu/food-pastries/"],
               ].map(([n, t, h], i, arr) => (
                 <Link
                   key={n}
@@ -319,9 +319,10 @@ export default function Home() {
             </span>
             <h2 className="font-headline-lg text-headline-lg text-espresso-dark font-bold">Customer Reviews</h2>
             <p className="font-body-md text-body-md text-on-surface-variant mt-1">Honest words from our Ogden regulars and wanderers.</p>
+            <GoogleRating className="mt-space-md" />
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg max-w-4xl mx-auto">
-            {REVIEWS.map((r) => (
+            {REVIEWS.slice(0, 4).map((r) => (
               <ReviewCard key={r.name} r={r} />
             ))}
           </div>

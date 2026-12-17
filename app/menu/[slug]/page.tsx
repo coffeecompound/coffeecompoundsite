@@ -38,7 +38,7 @@ export default async function MenuSectionPage({ params }: Props) {
         <div className={CONTAINER}>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
             <div className="lg:col-span-8">
-              <MenuGrid items={s.items} />
+              <MenuGrid items={s.items} narrow />
               <MenuNote />
             </div>
             <aside className="lg:col-span-4 flex flex-col gap-space-md">

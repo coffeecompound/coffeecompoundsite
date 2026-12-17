@@ -1,5 +1,11 @@
 import type { Metadata } from "next";
-import { SITE, IMG } from "./site";
+import { SITE, IMG, SPECIAL_HOURS } from "./site";
+
+/** Holiday hours that haven't passed yet, as of the build. */
+export function upcomingSpecialHours() {
+  const today = new Date().toISOString().slice(0, 10);
+  return SPECIAL_HOURS.filter((h) => h.date >= today).sort((a, b) => a.date.localeCompare(b.date));
+}
 
 export type Crumb = { path: string; label: string };
 export type Faq = { q: string; a: string };
@@ -44,7 +50,7 @@ export function businessSchema() {
     alternateName: "Coffee Compound",
     slogan: SITE.tagline,
     description:
-      "Independent, veteran- and woman-owned coffee shop with a drive-thru in downtown Ogden, Utah. Fair trade Arabica espresso from a 4th-generation Utah roaster, homemade hot chocolate and frozen hot chocolate with scratch whipped cream, bagel sandwiches and fresh-baked pastries.",
+      "Independent, veteran- and woman-owned coffee shop with a drive-thru in downtown Ogden, Utah. Fair trade Arabica espresso from a 4th-generation Utah roaster, homemade hot chocolate and frozen hot chocolate with scratch whipped cream, bagel breakfast sandwiches, bagels and fresh muffins.",
     url: `${SITE.url}/`,
     telephone: "+1-801-317-4880",
     email: SITE.email,
@@ -68,6 +74,14 @@ export function businessSchema() {
     openingHoursSpecification: SITE.hours
       .filter((h) => h.open)
       .map((h) => ({ "@type": "OpeningHoursSpecification", dayOfWeek: h.days, opens: h.open, closes: h.close })),
+    // Holiday hours. A closed day is written as opens = closes = 00:00, which is how schema.org marks closures.
+    specialOpeningHoursSpecification: upcomingSpecialHours().map((h) => ({
+      "@type": "OpeningHoursSpecification",
+      validFrom: h.date,
+      validThrough: h.date,
+      opens: h.open ?? "00:00",
+      closes: h.close ?? "00:00",
+    })),
     amenityFeature: [
       "Drive-through",
       "Free Wi-Fi",
@@ -87,7 +101,7 @@ export function businessSchema() {
       { "@type": "Person", name: "Yvette Torres" },
       { "@type": "Person", name: "Tony Torres" },
     ],
-    sameAs: Object.values(SITE.social),
+    sameAs: [...Object.values(SITE.social), ...(SITE.instagram ? [SITE.instagram] : [])],
   };
 }
 

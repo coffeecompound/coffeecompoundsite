@@ -1,15 +1,28 @@
 import Link from "next/link";
 import { IMG, SITE } from "@/lib/site";
+import { upcomingSpecialHours } from "@/lib/seo";
 import { EXT, Icon } from "./ui";
+import OpenStatus from "./OpenStatus";
 
-/** Purple top ticker from the design, shown on every page. */
+const shortDate = (d: string) => new Date(`${d}T12:00:00`).toLocaleDateString("en-US", { month: "short", day: "numeric" });
+
+/** Purple top ticker from the design, shown on every page, with a gold holiday-hours strip when any are set. */
 export function Ticker() {
+  const special = upcomingSpecialHours().slice(0, 2);
   return (
+    <>
+      {special.length > 0 && (
+        <div className="w-full bg-banner-gold text-espresso-dark py-2 px-margin text-center font-label-md text-label-md font-bold">
+          <Icon name="schedule" className="text-base align-middle mr-1" />
+          Holiday hours: {special.map((h) => `${h.label} (${shortDate(h.date)}): ${h.text}`).join(" • ")}
+        </div>
+      )}
     <div className="w-full bg-secondary text-surface-container-lowest py-2.5 px-margin overflow-hidden shadow-sm border-b border-secondary-dark">
       <div className="max-w-[1240px] mx-auto flex items-center justify-between gap-space-md font-label-md text-label-md">
         <div className="flex items-center gap-space-sm text-white">
           <Icon name="schedule" className="text-base text-banner-gold" />
           <span>
+            <OpenStatus />
             {SITE.hoursShort}
             <span className="hidden sm:inline"> • Drive-Thru Open</span>
           </span>
@@ -23,6 +36,7 @@ export function Ticker() {
         </div>
       </div>
     </div>
+    </>
   );
 }
 

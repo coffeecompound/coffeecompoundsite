@@ -19,6 +19,11 @@ export const SITE = {
   lat: 41.2223129,
   lng: -111.9736023,
   priceRange: "$",
+  // Google rating as shown on the Business Profile. Update it by hand every month or two.
+  google: { rating: "4.6", count: 233, checked: "December 2026" },
+  // Paste links here when they exist. Each button shows up on the site only once its link is filled in.
+  giftCardUrl: "",
+  instagram: "",
   // Hours as published on joe.coffee (Sept 2026). Google shows Monday 7:30–3, which matches.
   // Visit Ogden lists Mon–Sat 8–2, so confirm the full week with the owners.
   hours: [
@@ -32,8 +37,8 @@ export const SITE = {
   googleProfile: "https://www.google.com/maps?cid=1023342798298354265",
   mapsUrl: "https://www.google.com/maps?cid=1023342798298354265",
   mapEmbed: "https://www.google.com/maps?q=The+Coffee+Compound,+2417+Grant+Ave,+Ogden,+UT+84401&output=embed",
-  // Opens the Google listing, which has a "Write a review" button. After the owners claim the profile,
-  // swap in the "Ask for reviews" short link (g.page/r/.../review), which opens the review form directly.
+  // The profile is claimed (December 2026). Paste the "Ask for reviews" short link (g.page/r/.../review) here:
+  // it opens the review form directly. thecoffeecompound.com/review/ forwards to it too (see public/_redirects).
   reviewUrl: "https://www.google.com/maps?cid=1023342798298354265",
   // Contact form posts to the Cloudflare Pages Function in functions/api/contact.ts.
   formEndpoint: "/api/contact",
@@ -46,6 +51,14 @@ export const SITE = {
     joe: "https://joe.coffee/locations/ut/ogden/the-coffee-compound-ogden/",
   },
 } as const;
+
+// Holiday and special hours. Add an entry before each holiday, then rebuild the site.
+// Dates are YYYY-MM-DD. Leave open/close as null for a closed day. Past dates are ignored.
+export type SpecialHours = { date: string; label: string; open: string | null; close: string | null; text: string };
+export const SPECIAL_HOURS: SpecialHours[] = [
+  // { date: "2026-12-25", label: "Christmas Day", open: null, close: null, text: "Closed" },
+  // { date: "2026-12-24", label: "Christmas Eve", open: "07:30", close: "12:00", text: "7:30 AM – 12:00 PM" },
+];
 
 export const IMG = {
   logo: "/assets/img/logo.png",

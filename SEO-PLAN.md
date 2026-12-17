@@ -19,10 +19,27 @@ Downtown Ogden has strong competition: Grounds for Coffee and Cuppa on 25th Stre
 | Angle | Why it works | Page targeting it |
 | --- | --- | --- |
 | **Drive-thru in downtown Ogden** | Very few downtown cafes have one. Dutch Bros ranks for "drive thru coffee Ogden" but isn't downtown. | `/drive-thru/` |
-| **Frozen hot chocolate with scratch whipped cream** | A signature item with little competition. Visit Ogden already mentions it. | `/menu/hot-chocolate/` |
+| **Frozen hot chocolate with scratch whipped cream** | A signature item with little competition. Visit Ogden already mentions it. | `/menu/frozen-drinks/` |
 | **Near Historic 25th Street / Union Station** | Visitors search by landmark. | `/visit/`, `/blog/coffee-near-historic-25th-street/` |
 | **Remote work / conference room** | "Places to work downtown Ogden" is an underserved search. | `/blog/best-places-to-work-remotely-downtown-ogden/` |
 | **Veteran- and woman-owned** | Google shows these as profile badges, and people search for them. | `/about/` |
+
+## What competitors' websites do (checked December 11, 2026)
+
+| Shop | Online ordering | Menu prices on site | Gift cards / beans online | Other standouts |
+| --- | --- | --- | --- | --- |
+| Cuppa (25th St) | Yes: pickup and DoorDash buttons on the home page | Not seen | Not seen | Organic and plant-based menu, 30+ teas, Instagram and TikTok |
+| Grounds for Coffee | Yes: Square and joe.coffee per location | No | Online store | "Since 1991" story, reviews block, photo gallery |
+| Daily Rise | Yes: order site linked as "Menu" | No | Gift cards, beans, merch, subscriptions | Review badges (Google, Yelp, Tripadvisor), blog, coffee quiz |
+| Kaffe Mercantile | "Text us your order" | Not seen | Not seen | Backyard yoga, local artists, email sign-up |
+| Wasatch Roasting | Beans and baked-goods orders | Not seen | Beans and subscriptions | Coffee truck and espresso bar for events, art walls |
+
+**Takeaways for The Coffee Compound:**
+
+- **We're the only one with a full priced menu on the site.** Keep prices current. It's an advantage for searches like "latte price Ogden" and for AI answers.
+- **Everyone else has ordering.** The owners decided against order-ahead (December 2026). The drive-thru covers "grab it fast", so lead with it instead.
+- **Gift cards and an email list** are common. Add `giftCardUrl` when there's a gift card page.
+- **Both big coffee guides already list us.** My Coffee Explorer calls us an "independent Grant Avenue coffee house" with a drive-thru, and Visit Ogden calls us "the Ogden institution." Ask both to link to the menu page and mention the frozen hot chocolate.
 
 ## What the website already does
 
@@ -31,6 +48,9 @@ Downtown Ogden has strong competition: Grounds for Coffee and Cuppa on 25th Stre
 - `Menu`, `FAQPage`, `BreadcrumbList`, and `BlogPosting` structured data where they apply.
 - A real text menu, not a PDF or image, so Google can read items like "frozen hot chocolate".
 - Name, address, and phone come from one file (`lib/site.ts`), so they match everywhere.
+- Real Google reviews, plus a "4.6 from 233 Google reviews" badge linking to the listing (update the numbers in `SITE.google`).
+- Holiday hours: add them to `SPECIAL_HOURS` in `lib/site.ts`, and a gold banner plus Google-readable special hours appear until the date passes.
+- Local guides for gluten-free bagels, breakfast downtown, and kid-friendly drinks.
 - A static site on Cloudflare's network with self-hosted fonts and a subset icon font, which keeps it fast on phones.
 - An XML sitemap, robots.txt, a 404 page, and security headers.
 
@@ -42,31 +62,31 @@ What the listing showed on September 28, 2026:
 
 | Item | Status |
 | --- | --- |
-| Claimed by owner | **No.** The listing shows a "Claim this business" button. |
+| Claimed by owner | **Yes** (claimed December 2026). |
 | Primary category | Coffee shop (correct) |
-| Rating | 4.6 stars |
+| Rating | 4.6 stars from 233 reviews (December 2026). Review topics Google highlights: bagel sandwich, mocha, hot chocolate, dirty chai. |
 | Address, phone, website | Correct: 2417 Grant Ave, (801) 317-4880, thecoffeecompound.com |
-| Hours | Monday 7:30 AM–3 PM matches the site. Other days weren't visible without signing in. |
+| Hours | Mon–Fri 7:30 AM–3 PM, Sat 8 AM–2 PM, Sun closed. Matches the site. |
 | Accessibility | Wheelchair-accessible entrance, parking, restroom, and seating |
 | Also listed | "Located in: R L Courts", plus code 62CG+WH Ogden |
 
-Most of the steps below require a claimed profile, so claiming it comes first.
+The profile is claimed, so every step below can be done now. Ready-to-use posts, replies and Q&A are in `GOOGLE-PROFILE-KIT.md`.
 
-1. **Claim the profile.** Open the listing, click "Claim this business", and verify by phone, video, or postcard. Or start at business.google.com. An unclaimed profile can't post updates, add photos as the owner, reply to reviews, or get a review link, and anyone can suggest edits to it.
+1. ~~**Claim the profile.**~~ Done December 2026.
 2. **Fix the hours.** Listings currently disagree. joe.coffee says Mon–Fri 7:30–3 and Sat 8–2. Visit Ogden says Mon–Sat 8–2. Pick the true hours, then update Google, the website, Yelp, Visit Ogden, Tripadvisor, Facebook, and joe.coffee to match. Add holiday hours before every holiday.
 3. **Categories.** The primary category is already **Coffee shop**. Keep it. Add secondary categories that are true, such as **Cafe**, **Espresso bar**, and **Breakfast restaurant**.
 4. **Attributes.** The wheelchair-accessibility attributes are already set. Also turn on drive-through, Wi-Fi, dine-in, takeout, **Identifies as veteran-led**, and **Identifies as women-led**.
 5. **Links.** Change the website from `thecoffeecompound.com` to the exact canonical URL `https://www.thecoffeecompound.com/` and the menu link to `https://www.thecoffeecompound.com/menu/`.
-6. **Description.** Use a plain sentence with the key facts: "Independent, veteran- and woman-owned coffee shop with a drive-thru in downtown Ogden, one block from Historic 25th Street. Fair trade espresso, homemade frozen hot chocolate with scratch whipped cream, and hot bagel sandwiches."
+6. **Description.** Use a plain sentence with the key facts: "Independent, veteran- and woman-owned coffee shop with a drive-thru in downtown Ogden, one block from Historic 25th Street. Fair trade espresso, homemade frozen hot chocolate with scratch whipped cream, bagels and muffins."
 7. **Photos.** Upload real photos: the storefront from Grant Ave, the drive-thru window, the interior, drinks, food, and the owners. Add a few new ones every week or two. Profiles with fresh photos get more engagement.
-8. **Products.** Add the menu items as Products with photos, especially the frozen hot chocolate, chai chiller, and Asiago bagel sandwich.
+8. **Products.** Add the menu items as Products with photos, especially the frozen hot chocolate, frozen chai (chai chiller), and bagels.
 9. **Posts.** Post weekly: specials, seasonal drinks, "open before the Farmers Market", and holiday hours.
 10. **Q&A.** Seed questions people actually ask, such as "Do you have a drive-thru?" or "Is there Wi-Fi?", and answer them.
 
 ## Step 2: Reviews (the second biggest lever)
 
 - **Ask every day.** Put a QR code linking to the Google review page at the register and the drive-thru window. A small table card saying "Loved your drink? Tell Google" works.
-- **Get the short link.** After claiming the profile, use "Ask for reviews" to get the `g.page/r/.../review` link. Put it in `lib/site.ts` as `reviewUrl`. For now the site's review buttons open the Google listing, which has a "Write a review" button.
+- **Get the short link.** In the profile, use "Ask for reviews" to get the `g.page/r/.../review` link. Put it in `lib/site.ts` as `reviewUrl`. Every review button on the site, and the short address `thecoffeecompound.com/review/`, then opens the review form directly. Print the QR code for `/review/` rather than the Google link, so the printed code never needs replacing.
 - **Recency matters more than volume.** A steady few reviews a week beats a burst followed by months of silence.
 - **Reply to every review,** good and bad, within a few days. Mention the drink or detail they named naturally.
 - **Follow Google's rules.** Don't offer discounts for reviews, and don't ask only happy customers. Both can get reviews removed.

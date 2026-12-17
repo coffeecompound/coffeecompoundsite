@@ -35,11 +35,11 @@ export const POSTS: Post[] = [
 <li><strong>It's quick.</strong> Grab a drink at the window or inside, then walk to 25th Street in a couple of minutes.</li>
 <li><strong>It's local.</strong> We're an independent, veteran- and woman-owned shop, <a href="/about/">run by Yvette and Tony Torres</a>.</li>
 <li><strong>It's good coffee.</strong> Our fair trade Arabica comes from a 4th-generation Salt Lake City roaster, and our organic drip is triple certified.</li>
-<li><strong>There's something for non-coffee drinkers.</strong> Our <a href="/menu/hot-chocolate/">frozen hot chocolate with scratch whipped cream</a> is a favorite with kids and grown-ups alike.</li>
+<li><strong>There's something for non-coffee drinkers.</strong> Our <a href="/menu/frozen-drinks/">frozen hot chocolate with scratch whipped cream</a> is a favorite with kids and grown-ups alike.</li>
 </ul>
 
 <h2>What to order before exploring</h2>
-<p>If you're walking, an <a href="/menu/coffee-espresso/">Americano or latte</a> travels well. On hot summer days, the blended <strong>chai chiller</strong> is the move. Hungry? The <a href="/menu/food-pastries/">Asiago bagel breakfast sandwich</a> will hold you over until lunch on 25th.</p>
+<p>If you're walking, an <a href="/menu/coffee-espresso/">Americano or latte</a> travels well. On hot summer days, the blended <strong>chai chiller</strong> is the move. Hungry? An <a href="/menu/food-pastries/">Asiago cheese bagel</a> will hold you over until lunch on 25th.</p>
 
 <h2>A simple 25th Street coffee walk</h2>
 <ol>
@@ -82,7 +82,7 @@ export const POSTS: Post[] = [
 <ul>
 <li><strong>Free Wi-Fi</strong> for guests.</li>
 <li><strong>A conference room</strong> you can ask about for meetings or focused work sessions. <a href="/contact/">Send us a note</a> or call ${SITE.phone}.</li>
-<li><strong>Fuel for the day:</strong> <a href="/menu/coffee-espresso/">espresso drinks and organic drip</a>, plus <a href="/menu/food-pastries/">breakfast sandwiches and pastries</a>.</li>
+<li><strong>Fuel for the day:</strong> <a href="/menu/coffee-espresso/">espresso drinks and organic drip</a>, plus <a href="/menu/food-pastries/">bagels and muffins</a>.</li>
 <li><strong>Hours:</strong> ${SITE.hours.filter((h) => h.open).map((h) => `${h.label} ${h.text}`).join(", ")}. We're a morning-and-early-afternoon spot, so plan to start your day with us.</li>
 </ul>
 
@@ -98,7 +98,7 @@ export const POSTS: Post[] = [
 </ol>
 
 <h2>Plan your workday downtown</h2>
-<p>Start with coffee and a bagel sandwich at The Coffee Compound, knock out your deep work in the morning, take a lunch walk down 25th Street, and finish your afternoon at the library. Want to host a team meetup? <a href="/contact/">Ask about our conference room</a>.</p>
+<p>Start with coffee and a bagel at The Coffee Compound, knock out your deep work in the morning, take a lunch walk down 25th Street, and finish your afternoon at the library. Want to host a team meetup? <a href="/contact/">Ask about our conference room</a>.</p>
 `,
   },
   {
@@ -114,7 +114,7 @@ export const POSTS: Post[] = [
 <p>Ogden mornings are special. The Wasatch Mountains glow above town, 25th Street is quiet, and the day is full of possibility. Whether you're a local looking for a new routine or visiting for the weekend, here's how to make the most of a morning downtown.</p>
 
 <h2>1. Start with coffee on Grant Avenue</h2>
-<p>Begin at <strong>The Coffee Compound</strong>, ${SITE.streetLong}. We open at ${SITE.hours[0].text.split(" – ")[0]} on weekdays and ${SITE.hours[1].text.split(" – ")[0]} on Saturdays. Order a latte or <a href="/menu/hot-chocolate/">frozen hot chocolate</a> and a hot <a href="/menu/food-pastries/">bagel breakfast sandwich</a>. In a hurry? Use the <a href="/drive-thru/">drive-thru</a>.</p>
+<p>Begin at <strong>The Coffee Compound</strong>, ${SITE.streetLong}. We open at ${SITE.hours[0].text.split(" – ")[0]} on weekdays and ${SITE.hours[1].text.split(" – ")[0]} on Saturdays. Order a latte or <a href="/menu/frozen-drinks/">frozen hot chocolate</a> and an <a href="/menu/food-pastries/">Asiago cheese bagel</a>. In a hurry? Use the <a href="/drive-thru/">drive-thru</a>.</p>
 
 <h2>2. Stroll Historic 25th Street</h2>
 <p>Walk one block south to 25th Street, Ogden's most famous block. Early in the day it's peaceful, and you can take in the historic architecture before the shops get busy. Read more in our <a href="/blog/coffee-near-historic-25th-street/">25th Street coffee guide</a>.</p>
@@ -138,6 +138,97 @@ export const POSTS: Post[] = [
 <li><strong>9:00 AM</strong> Farmers market on summer Saturdays, or Union Station when it opens.</li>
 <li><strong>11:00 AM</strong> A walk on the Ogden River Parkway, then lunch on 25th Street.</li>
 </ul>
+`,
+  },
+  {
+    slug: "gluten-free-bagels-muffins-ogden",
+    title: "Gluten-Free Bagels and Muffins in Downtown Ogden",
+    metaTitle: "Gluten-Free Bagels & Muffins in Ogden, UT",
+    description:
+      "Where to find gluten-free bagels and muffins in downtown Ogden. The Coffee Compound on Grant Ave carries gluten-free plain and whole grain bagels and blueberry or chocolate muffins, with a drive-thru.",
+    img: IMG.pastries,
+    ic: "bakery_dining",
+    published: "2026-12-11",
+    excerpt: "Gluten-free plain and whole grain bagels, blueberry and chocolate muffins, and a drive-thru, one block from 25th Street.",
+    body: `
+<p>Eating gluten-free usually means skipping the pastry case. At The Coffee Compound, ${SITE.streetLong} in downtown Ogden, you don't have to. We keep gluten-free bagels and muffins on hand every day, right next to our regular bakes.</p>
+
+<h2>What's gluten-free on our menu</h2>
+<ul>
+<li><strong>Gluten-free plain bagel:</strong> $2.25 plus tax</li>
+<li><strong>Gluten-free whole grain bagel:</strong> $2.25 plus tax</li>
+<li><strong>Gluten-free blueberry muffin:</strong> $2.25 plus tax</li>
+<li><strong>Gluten-free chocolate muffin:</strong> $2.25 plus tax</li>
+</ul>
+<p>See them with the rest of our breakfast on the <a href="/menu/food-pastries/">bagels and muffins menu</a>.</p>
+
+<h2>Pair it with a drink</h2>
+<p>Our <a href="/menu/coffee-espresso/">coffee and espresso drinks</a>, <a href="/menu/non-coffee/">chai lattes, steamers and Italian sodas</a>, and our signature <a href="/menu/frozen-drinks/">frozen hot chocolate</a> all go great with a gluten-free bagel or muffin.</p>
+
+<h2>If you have celiac disease</h2>
+<p>Our gluten-free items share a kitchen with regular bagels and pastries. If you need to avoid cross-contact, tell us when you order and ask how we handle gluten-free items that day.</p>
+
+<h2>Grab it on the go</h2>
+<p>Everything above is available inside and at our <a href="/drive-thru/">drive-thru window</a>. We're open ${SITE.hoursShort}. Supplies can run out, so call <a href="${SITE.phoneHref}">${SITE.phone}</a> if you're coming in for something specific.</p>
+`,
+  },
+  {
+    slug: "breakfast-downtown-ogden",
+    title: "Where to Get Breakfast in Downtown Ogden",
+    metaTitle: "Breakfast in Downtown Ogden: Sandwiches, Bagels & Coffee",
+    description:
+      "A quick guide to breakfast in downtown Ogden, Utah: hot bagel breakfast sandwiches, ten bagel flavors, danishes and muffins at The Coffee Compound on Grant Ave, with a drive-thru near 25th Street.",
+    img: IMG.bagel,
+    ic: "wb_sunny",
+    published: "2026-12-11",
+    excerpt: "Hot bagel sandwiches made to order, ten bagel flavors, danishes and muffins, plus a drive-thru for busy mornings.",
+    body: `
+<p>Downtown Ogden wakes up early, and so do we. The Coffee Compound opens at ${SITE.hours[0].text.split(" – ")[0]} on weekdays and ${SITE.hours[1].text.split(" – ")[0]} on Saturdays, one block north of Historic 25th Street at ${SITE.streetLong}.</p>
+
+<h2>Hot bagel breakfast sandwiches</h2>
+<p>Our breakfast sandwiches are made to order on a toasted bagel. Regulars point out they're the real thing, not a microwaved sandwich out of a package. Pick your bagel and we'll build it hot.</p>
+
+<h2>Ten bagel flavors</h2>
+<p>Asiago cheese, blueberry, cinnamon raisin, everything, jalapeño, multi grain, onion, plain, sesame seed and super berry, plus gluten-free plain and whole grain. Read more in our <a href="/blog/gluten-free-bagels-muffins-ogden/">gluten-free guide</a>.</p>
+
+<h2>Danishes and muffins</h2>
+<p>Something sweet? Our pastry case has danishes (guests love the blueberry and the caramel) and muffins in apple crumb, banana nut, blueberry, double chocolate, chocolate chip and poppy seed, plus seasonal flavors. The full list is on our <a href="/menu/food-pastries/">breakfast menu</a>.</p>
+
+<h2>Coffee to go with it</h2>
+<p>Pair breakfast with an <a href="/menu/coffee-espresso/">Americano, latte or daily brew</a> made with fair trade beans from a 4th-generation Utah roaster, or a <a href="/menu/non-coffee/">dirty chai</a>.</p>
+
+<h2>No time to sit down?</h2>
+<p>Breakfast is available at our <a href="/drive-thru/">drive-thru</a>, the easiest way to grab a hot sandwich on the way to work downtown. If you'd rather stay, we have comfortable seating and free Wi-Fi. Planning a meeting? <a href="/contact/">Ask about our conference room</a>.</p>
+`,
+  },
+  {
+    slug: "kid-friendly-drinks-ogden",
+    title: "Kid-Friendly Drinks in Downtown Ogden",
+    metaTitle: "Kid-Friendly Drinks & Treats in Downtown Ogden",
+    description:
+      "Caffeine-free and kid-friendly drinks in downtown Ogden: frozen hot chocolate with scratch whipped cream, steamers, chocolate milk, Italian sodas and fruit smoothies at The Coffee Compound, plus nearby family stops.",
+    img: IMG.nook,
+    ic: "icecream",
+    published: "2026-12-11",
+    excerpt: "Frozen hot chocolate, steamers, Italian sodas and smoothies for the kids while the grown-ups get their coffee.",
+    body: `
+<p>A coffee run with kids goes a lot smoother when there's something on the menu for them too. At The Coffee Compound on Grant Avenue, plenty of our most popular drinks have no coffee at all.</p>
+
+<h2>Our kid favorites</h2>
+<ul>
+<li><strong>Frozen hot chocolate.</strong> Our signature: homemade chocolate blended icy and topped with whipped cream we whip from scratch.</li>
+<li><strong>Steamers.</strong> Steamed milk with a flavor of your choice and a foam top. Warm and caffeine-free.</li>
+<li><strong>Chocolate milk.</strong> Served hot or cold.</li>
+<li><strong>Italian sodas and Italian cream sodas.</strong> Sparkling water and flavored syrup over ice. The cream soda version comes with whipped cream.</li>
+<li><strong>Fruit smoothies.</strong> Blended and caffeine-free. Ask which flavors we have today.</li>
+</ul>
+<p>See them all on our <a href="/menu/non-coffee/">non-coffee menu</a> and <a href="/menu/frozen-drinks/">frozen drinks menu</a>. Add a blueberry or chocolate chip muffin from the <a href="/menu/food-pastries/">pastry case</a> for a complete treat.</p>
+
+<h2>Easy with little ones</h2>
+<p>Our <a href="/drive-thru/">drive-thru</a> means nobody has to unbuckle. If you'd like to come in, our cafe is a relaxed spot to sit down for a few minutes.</p>
+
+<h2>Family stops nearby</h2>
+<p>We're a short drive or walk from Treehouse Children's Museum at The Junction, the Ogden Amphitheater and Historic 25th Street. Check our <a href="/events/">downtown events page</a> for the Farmers Market and other family-friendly traditions.</p>
 `,
   },
 ];

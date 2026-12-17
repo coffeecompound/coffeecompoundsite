@@ -1,2 +1,5 @@
 # Old path from the previous site. Point the apex domain at www in Cloudflare (Rules > Redirect Rules).
 /home  /  301
+# Menu section renamed when frozen drinks got their own page.
+/menu/hot-chocolate/  /menu/frozen-drinks/  301
+/menu/hot-chocolate   /menu/frozen-drinks/  301

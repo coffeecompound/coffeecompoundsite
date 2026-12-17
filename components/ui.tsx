@@ -363,3 +363,23 @@ export function ReviewCard({ r }: { r: Review }) {
     </figure>
   );
 }
+
+/** "4.6 ★ from 233 Google reviews" link to the Business Profile. The numbers live in SITE.google. */
+export function GoogleRating({ className = "" }: { className?: string }) {
+  return (
+    <a
+      className={`inline-flex items-center gap-2 bg-surface-container-lowest border border-outline-variant/60 rounded-full pl-2 pr-space-md py-1.5 shadow-sm hover:shadow-md hover:border-secondary/40 transition-all ${className}`}
+      href={SITE.googleProfile}
+      {...EXT}
+    >
+      <span className="w-7 h-7 rounded-full bg-banner-gold/30 flex items-center justify-center">
+        <Icon name="star" className="text-base text-banner-gold" />
+      </span>
+      <span className="font-title-md text-title-md font-bold text-espresso-dark">{SITE.google.rating}</span>
+      <span className="font-body-sm text-body-sm text-on-surface-variant">
+        from {SITE.google.count} Google reviews
+      </span>
+      <Icon name="open_in_new" className="text-sm text-secondary" />
+    </a>
+  );
+}

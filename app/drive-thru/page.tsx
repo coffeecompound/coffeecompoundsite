@@ -12,7 +12,7 @@ export const metadata = pageMeta({
   path: "/drive-thru/",
   title: "Drive-Thru Coffee in Downtown Ogden | The Coffee Compound",
   description:
-    "Drive-thru coffee in downtown Ogden, Utah at 2417 Grant Ave. Fair trade espresso, frozen hot chocolate, and hot breakfast sandwiches without parking. Open Mon–Sat.",
+    "Drive-thru coffee in downtown Ogden, Utah at 2417 Grant Ave. Fair trade espresso, frozen hot chocolate and hot bagel breakfast sandwiches, no parking needed. Open Mon–Sat.",
   image: IMG.barista,
 });
 
@@ -24,7 +24,7 @@ const FAQS: Faq[] = [
   { q: "What are the drive-thru hours?", a: `The drive-thru is open during cafe hours: ${SITE.hours.map((h) => `${h.label} ${h.text}`).join(", ")}.` },
   {
     q: "Can I order the full menu at the drive-thru?",
-    a: "Yes. Espresso drinks, drip coffee, chai chillers, hot chocolate, frozen hot chocolate, breakfast sandwiches and pastries are all available at the window.",
+    a: "Yes. Espresso drinks, drip coffee, chai chillers, hot chocolate, frozen hot chocolate, bagel breakfast sandwiches, bagels and muffins are all available at the window.",
   },
   { q: "Can I call ahead?", a: `Yes. Call ${SITE.phone} and your order can be ready when you pull up.` },
   {
@@ -41,9 +41,9 @@ const STEPS = [
 
 const FAVORITES = [
   ["Americano", "Bold, smooth, and a regular favorite.", "/menu/coffee-espresso/"],
-  ["Chai Chiller", "Blended iced chai for warm Ogden afternoons.", "/menu/coffee-espresso/"],
-  ["Frozen Hot Chocolate", "Homemade, topped with scratch whipped cream.", "/menu/hot-chocolate/"],
-  ["Asiago Bagel Sandwich", "Hot breakfast you can eat on the way to work.", "/menu/food-pastries/"],
+  ["Chai Chiller", "Blended iced chai for warm Ogden afternoons.", "/menu/frozen-drinks/"],
+  ["Frozen Hot Chocolate", "Homemade, topped with scratch whipped cream.", "/menu/frozen-drinks/"],
+  ["Bagel Breakfast Sandwich", "Hot breakfast you can eat on the way to work.", "/menu/food-pastries/"],
 ];
 
 export default function DriveThruPage() {
