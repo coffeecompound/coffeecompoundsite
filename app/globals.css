@@ -196,7 +196,13 @@ main section.bg-surface-container:nth-of-type(even)::before { left: auto; right:
   .cc-progress { display: none !important; }
 }
 
-/* Menu drop-down rows: hide the default disclosure triangle (a custom chevron is shown). */
-.cc-summary::-webkit-details-marker { display: none; }
-/* Menu sections open instantly so the scroll to the first item lands exactly (a sliding height would keep moving it). */
-details[name="menu-section"]::details-content { transition: none; }
+/* Menu product rows (side-scrolling). Hide the scrollbar, fade the row's edges, and fade cards in as they slide
+   into the row. Vertical scroll effects are switched off inside rows: they'd measure against the row, not the page. */
+.cc-rail { scrollbar-width: none; overscroll-behavior-x: contain; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 16px, #000 calc(100% - 32px), transparent 100%); mask-image: linear-gradient(90deg, transparent 0, #000 16px, #000 calc(100% - 32px), transparent 100%); }
+.cc-rail::-webkit-scrollbar { display: none; }
+.cc-rail-card { transition: transform 0.25s cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 0.25s ease; }
+.cc-rail-card:hover { transform: translateY(-4px); box-shadow: 0 10px 24px rgba(92, 45, 145, 0.12); }
+@supports (animation-timeline: view()) {
+  main .cc-rail .cc-rail-card { animation: cc-fade linear both; animation-timeline: view(inline); animation-range: entry 0% cover 35%; }
+  main .cc-rail .cc-rail-card * { animation: none !important; }
+}
