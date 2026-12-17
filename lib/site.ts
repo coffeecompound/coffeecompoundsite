@@ -70,7 +70,6 @@ export const IMG = {
   // Product shots for menu items live in public/assets/menu/.
   storefront: "/assets/img/storefront.webp", // 1200x801, the only one sharp enough for a hero
   archedEntrance: "/assets/img/arched-entrance.webp", // 518x388
-  driveThruWindow: "/assets/img/drive-thru-window.webp", // 450x450
   coffeeBar: "/assets/img/coffee-bar.webp", // 924x688, faces blurred
   pastryCounter: "/assets/img/pastry-counter.webp", // 518x390, face blurred
   map: "/assets/img/map.webp", // street-level OpenStreetMap render with a pin on 2417 Grant Ave
@@ -80,7 +79,6 @@ export const IMG = {
 export const IMG_WIDTH: Record<string, number> = {
   [IMG.storefront]: 1200,
   [IMG.archedEntrance]: 518,
-  [IMG.driveThruWindow]: 450,
   [IMG.coffeeBar]: 924,
   [IMG.pastryCounter]: 518,
 };

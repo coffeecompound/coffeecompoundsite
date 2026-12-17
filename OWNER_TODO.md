@@ -64,6 +64,8 @@ These were taken off the site because nobody has confirmed them. Say yes and the
 
 ## Photos needed
 
+- [ ] **New shop photos are coming.** The home page photo grid and the Drive-Thru page photo are removed until they arrive. The drive-thru window photo was deleted.
+
 - [ ] **Where did the shop photos come from?** Several look saved from Google Maps or Yelp. Photos the owners took
   (or uploaded as the owner) are fine; customer photos need the customer's permission. Replace any you're unsure of
   after a photo shoot.
@@ -76,7 +78,6 @@ These were taken off the site because nobody has confirmed them. Say yes and the
 | `assets/img/logo.png` | The Coffee Compound logo | Real (shop logo) | Header, footer, favicon, About link preview |
 | `assets/img/storefront.webp` (1200px) | Brick storefront and pink cup sign | Real; source to confirm | Home hero (preloaded), default link preview, business schema, blog |
 | `assets/img/arched-entrance.webp` (518px) | Arched front entrance with Drive Thru lettering | Real; source to confirm | Home card, Visit & Parking page and preview |
-| `assets/img/drive-thru-window.webp` (450px) | Drive-thru window on the side of the building | Real; source to confirm | Home card, Drive-Thru page and preview |
 | `assets/img/coffee-bar.webp` (924px) | Coffee bar and seating, faces blurred | Real; source to confirm | Home card, "Sourced with Purpose" panels, link previews, blog |
 | `assets/img/pastry-counter.webp` (518px) | Counter, pastry case, chalkboard, face blurred | Real; source to confirm | Menu Food & Pastries tile and preview, blog |
 | `assets/img/map.webp` | Street-level map with a pin on 2417 Grant Ave | OpenStreetMap render (credit on the image) | Map tile on most pages |

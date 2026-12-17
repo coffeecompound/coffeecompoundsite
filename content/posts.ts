@@ -178,7 +178,7 @@ export const POSTS: Post[] = [
     metaTitle: "Breakfast in Downtown Ogden: Sandwiches, Bagels & Coffee",
     description:
       "Breakfast in downtown Ogden: bagel breakfast sandwiches, ten bagel flavors, danishes and muffins at The Coffee Compound on Grant Ave, with a drive-thru.",
-    img: IMG.driveThruWindow,
+    img: IMG.pastryCounter,
     ic: "wb_sunny",
     published: "2026-12-11",
     excerpt: "Hot bagel sandwiches made to order, ten bagel flavors, danishes and muffins, plus a drive-thru for busy mornings.",
