@@ -430,8 +430,8 @@ export const MENU: MenuSection[] = [
       { q: "Do you have gluten-free options?", a: "Yes. We carry gluten-free plain and whole grain bagels and gluten-free blueberry or chocolate muffins, each $2.25 plus tax." },
       { q: "Can I order food at the drive-thru?", a: "Yes. Bagels and muffins are available at the drive-thru while they last." },
       {
-        q: "Do you cater meetings?",
-        a: `Ask us about coffee and pastries for meetings or our conference room. <a href="/contact/">Send us a note</a> or call ${SITE.phone}.`,
+        q: "Can I bring a group for a meeting?",
+        a: `Yes. Book our <a href="/conference-room/">conference room</a> and grab drinks, bagels and muffins from the counter during your meeting. Call ${SITE.phone} to reserve it.`,
       },
     ],
   },

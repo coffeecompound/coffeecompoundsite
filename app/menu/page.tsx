@@ -1,8 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import { DrinkOptions, MenuGrid, MenuNote } from "@/components/MenuParts";
-import { CONTAINER, FaqBlock, Icon, JsonLd, PageHero, SectionHeader, VisitBand } from "@/components/ui";
-import { FEATURED, MENU, menuSchema } from "@/content/menu";
+import MenuAccordion from "@/components/MenuAccordion";
+import { CONTAINER, FaqBlock, Icon, JsonLd, PageHero, VisitBand } from "@/components/ui";
+import { FEATURED, MENU, menuSchema, type MenuItem } from "@/content/menu";
 import { pageMeta, type Crumb } from "@/lib/seo";
 import { IMG } from "@/lib/site";
 
@@ -18,6 +19,14 @@ export const metadata = pageMeta({
     "Full menu with prices: frozen hot chocolate with scratch whipped cream, the chai chiller, fair trade espresso, Italian sodas, bagels and muffins in Ogden.",
   image: IMG.pastryCounter,
 });
+
+/** Lowest price in a section, e.g. "$2.25", for the drop-down summary. */
+function fromPrice(items: MenuItem[]) {
+  const all = items.flatMap((i) => (i.sizes ? i.sizes.map((z) => z.price) : i.price ? [i.price] : []));
+  if (!all.length) return "";
+  const min = Math.min(...all.map((p) => Number(p.replace(/[^0-9.]/g, ""))));
+  return `$${min.toFixed(2)}`;
+}
 
 export default function MenuPage() {
   return (
@@ -46,44 +55,44 @@ export default function MenuPage() {
           </div>
         </div>
       </section>
-      <section className="w-full bg-cream-bg pb-space-lg">
+      <section className="w-full bg-cream-bg pb-space-xl">
         <div className={CONTAINER}>
-          <nav aria-label="Menu sections" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+          <DrinkOptions className="max-w-4xl mx-auto mb-gutter-lg" />
+          {/* Each section is a drop-down; opening one closes the others (name="menu-section"). Every item is still in
+              the HTML for search engines, and links to /menu/#section or /menu/#item open the right one. */}
+          <div className="max-w-6xl mx-auto flex flex-col gap-space-md">
             {MENU.map((s) => (
-              <a key={s.slug} className="relative group rounded-xl overflow-hidden shadow-md border-2 border-secondary/20 block" href={`#${s.slug}`}>
-                <Image alt="" className="w-full h-48 object-cover transition-transform duration-500 group-hover:scale-105" src={s.img} width={400} height={192} />
-                <span className="absolute inset-0 bg-gradient-to-t from-secondary-dark/90 via-secondary-dark/30 to-transparent flex flex-col justify-end p-space-md">
-                  <span className="text-banner-gold font-label-sm text-label-sm uppercase tracking-widest font-bold">{s.items.length} items</span>
-                  <span className="text-surface-container-lowest font-headline-sm text-headline-sm font-bold">{s.short}</span>
-                </span>
-              </a>
+              <details key={s.slug} id={s.slug} name="menu-section" className="group scroll-mt-28">
+                <summary className="cc-summary list-none cursor-pointer flex items-center gap-space-md p-space-sm sm:p-space-md bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/50 hover:border-secondary/40 hover:shadow-md transition-all">
+                  <Image alt="" className="w-16 h-16 sm:w-20 sm:h-20 rounded-lg object-cover flex-shrink-0 bg-white" src={s.img} width={160} height={160} />
+                  <span className="flex-1 min-w-0">
+                    <span className="block font-headline-sm text-headline-sm text-espresso-dark font-bold">{s.name}</span>
+                    <span className="block font-label-md text-label-md text-on-surface-variant mt-0.5">
+                      {s.items.length} items{fromPrice(s.items) && <> &middot; from {fromPrice(s.items)}</>}
+                    </span>
+                  </span>
+                  <span className="w-10 h-10 rounded-full bg-secondary/10 text-secondary flex items-center justify-center flex-shrink-0 transition-transform duration-300 group-open:rotate-180">
+                    <Icon name="expand_more" className="text-2xl" />
+                  </span>
+                </summary>
+                <div className="pt-space-md pb-space-sm">
+                  <p className="font-body-md text-body-md text-on-surface-variant max-w-3xl mb-space-md">{s.intro}</p>
+                  <MenuGrid items={s.items} anchors />
+                  {s.slug === "frozen-drinks" && (
+                    <div className="text-center mt-space-md">
+                      <Link className="inline-flex items-center gap-2 text-primary hover:text-secondary font-label-md text-label-md font-bold" href="/menu/frozen-hot-chocolate/">
+                        How we make our frozen hot chocolate
+                        <Icon name="arrow_forward" className="text-sm" />
+                      </Link>
+                    </div>
+                  )}
+                </div>
+              </details>
             ))}
-          </nav>
-          <DrinkOptions className="mt-gutter-lg max-w-4xl mx-auto" />
+          </div>
+          <MenuAccordion />
         </div>
       </section>
-      {MENU.map((s, i) => (
-        <section
-          key={s.slug}
-          id={s.slug}
-          className={`scroll-mt-20 w-full ${i % 2 === 0 ? "bg-surface-container border-y border-outline-variant/50" : "bg-cream-bg"} py-space-xl`}
-        >
-          <div className={CONTAINER}>
-            <SectionHeader label={s.short} title={s.name.toUpperCase()} sub={s.intro} />
-            <div className="max-w-6xl mx-auto">
-              <MenuGrid items={s.items} anchors />
-              {s.slug === "frozen-drinks" && (
-                <div className="text-center mt-space-md">
-                  <Link className="inline-flex items-center gap-2 text-primary hover:text-secondary font-label-md text-label-md font-bold" href="/menu/frozen-hot-chocolate/">
-                    How we make our frozen hot chocolate
-                    <Icon name="arrow_forward" className="text-sm" />
-                  </Link>
-                </div>
-              )}
-            </div>
-          </div>
-        </section>
-      ))}
       <section className="w-full bg-cream-bg pb-space-xl">
         <MenuNote />
       </section>

@@ -135,3 +135,6 @@ html { scroll-behavior: smooth; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
   .cc-progress { display: none !important; }
 }
+
+/* Menu drop-down rows: hide the default disclosure triangle (a custom chevron is shown). */
+.cc-summary::-webkit-details-marker { display: none; }
