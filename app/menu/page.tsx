@@ -41,7 +41,7 @@ export default function MenuPage() {
               </p>
             </div>
             <div className="text-on-surface">
-              <MenuGrid items={FEATURED} pair={FEATURED.length === 2} />
+              <MenuGrid items={FEATURED} pair={FEATURED.length === 2} eager />
             </div>
           </div>
         </div>

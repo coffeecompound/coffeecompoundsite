@@ -1,16 +1,31 @@
 import { SITE } from "@/lib/site";
 import { DECAF_NOTE, MILKS, type MenuItem } from "@/content/menu";
+import { MENU_PHOTOS } from "@/content/menu-photos";
 import { ProductArt } from "./ProductArt";
 import { Icon } from "./ui";
 
-export function MenuGrid({ items, narrow, pair }: { items: MenuItem[]; narrow?: boolean; pair?: boolean }) {
+export function MenuGrid({ items, narrow, pair, eager }: { items: MenuItem[]; narrow?: boolean; pair?: boolean; eager?: boolean }) {
   const wide = pair ? "max-w-3xl mx-auto" : narrow ? "xl:grid-cols-3" : "lg:grid-cols-3";
   return (
     <ul className={`grid grid-cols-1 sm:grid-cols-2 ${wide} gap-space-md`}>
       {items.map((it) => (
         <li key={it.name} className="bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/50 flex flex-col overflow-hidden">
-          <div className="bg-surface-container-low border-b border-outline-variant/40">
-            <ProductArt art={it.art} name={it.name} className="w-full h-auto aspect-[5/4]" />
+          <div className="bg-white border-b border-outline-variant/40">
+            {MENU_PHOTOS[it.name] ? (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img
+                src={`/assets/menu/${MENU_PHOTOS[it.name].file}`}
+                alt={MENU_PHOTOS[it.name].alt}
+                title={`${it.name} | The Coffee Compound`}
+                width={640}
+                height={640}
+                loading={eager ? "eager" : "lazy"}
+                decoding="async"
+                className="w-full h-auto aspect-[5/4] object-contain"
+              />
+            ) : (
+              <ProductArt art={it.art} name={it.name} className="w-full h-auto aspect-[5/4]" />
+            )}
           </div>
           <div className="p-space-md flex flex-col gap-2 flex-1">
             <div className="flex items-start justify-between gap-space-sm">

@@ -10,3 +10,6 @@
 
 /assets/img/*
   Cache-Control: public, max-age=2592000
+
+/assets/menu/*
+  Cache-Control: public, max-age=2592000

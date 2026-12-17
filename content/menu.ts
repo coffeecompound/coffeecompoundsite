@@ -1,4 +1,5 @@
 import { IMG, SITE } from "@/lib/site";
+import { MENU_PHOTOS } from "./menu-photos";
 import type { Faq } from "@/lib/seo";
 import type { Art, Bits, DrinkArt } from "@/components/ProductArt";
 
@@ -487,7 +488,14 @@ export function menuSchema(sections: MenuSection[], path: string) {
           : i.price
             ? [{ "@type": "Offer", price: num(i.price), priceCurrency: "USD" }]
             : undefined;
-        return { "@type": "MenuItem", name: i.name, description: i.desc, ...(offers && { offers }) };
+        const photo = MENU_PHOTOS[i.name];
+        return {
+          "@type": "MenuItem",
+          name: i.name,
+          description: i.desc,
+          ...(photo && { image: `${SITE.url}/assets/menu/${photo.file}` }),
+          ...(offers && { offers }),
+        };
       }),
     })),
   };
