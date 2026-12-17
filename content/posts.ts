@@ -107,7 +107,7 @@ export const POSTS: Post[] = [
     metaTitle: "Things to Do in Downtown Ogden in the Morning",
     description:
       "A morning itinerary for downtown Ogden, Utah: coffee on Grant Ave, Historic 25th Street, Union Station museums, the Saturday farmers market, and nearby trails.",
-    img: IMG.archedEntrance,
+    img: IMG.storefront,
     ic: "wb_sunny",
     excerpt: "Coffee, historic streets, museums, a Saturday market, and mountain views. How to spend a great morning in Ogden.",
     body: `

@@ -13,7 +13,7 @@ export const metadata = pageMeta({
   title: "Hours, Parking & Directions | The Coffee Compound, Downtown Ogden",
   description:
     "Visit The Coffee Compound at 2417 Grant Ave, Ogden, near Historic 25th Street and Union Station: hours, parking tips, map, drive-thru and free Wi-Fi.",
-  image: IMG.archedEntrance,
+  image: IMG.storefront,
 });
 
 const FAQS: Faq[] = [
@@ -52,9 +52,9 @@ export default function VisitPage() {
                 <Image
                   alt="Front entrance of The Coffee Compound with Drive Thru lettering on the glass, beside the pink cup sign"
                   className="w-full h-auto aspect-[4/3] object-cover"
-                  src={IMG.archedEntrance}
-                  width={900}
-                  height={900}
+                  src={IMG.storefront}
+                  width={1000}
+                  height={1000}
                 />
                 <figcaption className="px-space-md py-2 font-label-md text-label-md text-on-surface-variant">Look for the arched entrance and the pink cup sign.</figcaption>
               </figure>

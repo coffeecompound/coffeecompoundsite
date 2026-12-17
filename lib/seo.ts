@@ -54,7 +54,7 @@ export function businessSchema() {
     url: `${SITE.url}/`,
     telephone: "+1-801-317-4880",
     email: SITE.email,
-    image: [IMG.storefront, IMG.archedEntrance, IMG.coffeeBar, IMG.driveThru, IMG.pastryCounter].map((p) => `${SITE.url}${p}`),
+    image: [IMG.storefront, IMG.coffeeBar, IMG.driveThru, IMG.pastryCounter].map((p) => `${SITE.url}${p}`),
     logo: `${SITE.url}${IMG.logo}`,
     priceRange: SITE.priceRange,
     servesCuisine: ["Coffee", "Espresso", "Hot Chocolate", "Breakfast", "Bakery"],

@@ -76,8 +76,7 @@ These were taken off the site because nobody has confirmed them. Say yes and the
 | File (in `public/`) | What it shows | Source | Used on |
 | --- | --- | --- | --- |
 | `assets/img/logo.png` | The Coffee Compound logo | Real (shop logo) | Header, footer, favicon, About link preview |
-| `assets/img/storefront.webp` (1000px) | Arched entrance and pink cup pole sign | AI-enhanced from a real photo | Home hero (preloaded), default link preview, business schema, blog |
-| `assets/img/arched-entrance.webp` (900px) | Front entrance with Drive Thru lettering and the pole sign | AI-enhanced from a real photo | Home card, Visit & Parking page and preview, blog |
+| `assets/img/storefront.webp` (1000px) | Arched entrance and pink cup pole sign | AI-enhanced from a real photo | Home hero (preloaded), Visit & Parking page, default link preview, business schema, blog |
 | `assets/img/coffee-bar.webp` (1200px) | Coffee bar and seating, no people | AI-enhanced from a real photo | Home card, link previews, blog |
 | `assets/img/drive-thru-window.webp` (800px) | Drive-thru window, square crop | AI-enhanced from a real photo | Home card |
 | `assets/img/drive-thru.webp` (1000px) | Drive-thru window and both wall signs | AI-enhanced from a real photo | Drive-Thru page and preview, business schema |

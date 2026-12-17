@@ -70,7 +70,6 @@ export const IMG = {
   // real photos (see OWNER_TODO.md); the pastry counter is an original, small photo: keep it at card size.
   // Product shots for menu items live in public/assets/menu/.
   storefront: "/assets/img/storefront.webp", // 1000x1000
-  archedEntrance: "/assets/img/arched-entrance.webp", // 900x900
   coffeeBar: "/assets/img/coffee-bar.webp", // 1200x600
   driveThruWindow: "/assets/img/drive-thru-window.webp", // 800x800
   driveThru: "/assets/img/drive-thru.webp", // 1000x750
@@ -81,7 +80,6 @@ export const IMG = {
 /** Natural widths, so full-width layouts can avoid stretching small photos. */
 export const IMG_WIDTH: Record<string, number> = {
   [IMG.storefront]: 1000,
-  [IMG.archedEntrance]: 900,
   [IMG.coffeeBar]: 1200,
   [IMG.driveThruWindow]: 800,
   [IMG.driveThru]: 1000,
