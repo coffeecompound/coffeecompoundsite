@@ -50,7 +50,7 @@ export function businessSchema() {
     alternateName: "Coffee Compound",
     slogan: SITE.tagline,
     description:
-      "Independent, veteran- and woman-owned coffee shop with a drive-thru in downtown Ogden, Utah. Fair trade Arabica espresso from a 4th-generation Utah roaster, homemade hot chocolate and frozen hot chocolate with scratch whipped cream, bagel breakfast sandwiches, bagels and fresh muffins.",
+      "Independent, veteran- and woman-owned coffee shop with a drive-thru in downtown Ogden, Utah. Fair trade Arabica espresso from Star Mountain Roasters, a 4th-generation Salt Lake City roaster, homemade hot chocolate and frozen hot chocolate with scratch whipped cream, bagel breakfast sandwiches, bagels and fresh muffins.",
     url: `${SITE.url}/`,
     telephone: "+1-801-317-4880",
     email: SITE.email,

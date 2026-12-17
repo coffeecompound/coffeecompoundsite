@@ -34,7 +34,7 @@ export const POSTS: Post[] = [
 <ul>
 <li><strong>It's quick.</strong> Grab a drink at the window or inside, then walk to 25th Street in a couple of minutes.</li>
 <li><strong>It's local.</strong> We're an independent, veteran- and woman-owned shop, <a href="/about/">run by Yvette and Tony Torres</a>.</li>
-<li><strong>It's good coffee.</strong> Our fair trade Arabica comes from a 4th-generation Salt Lake City roaster, and our organic drip is triple-certified.</li>
+<li><strong>It's good coffee.</strong> Our fair trade Arabica comes from Star Mountain Roasters, a 4th-generation Salt Lake City roaster, and our organic drip is triple-certified.</li>
 <li><strong>There's something for non-coffee drinkers.</strong> Our <a href="/menu/frozen-hot-chocolate/">frozen hot chocolate with scratch whipped cream</a> is a favorite with kids and grown-ups alike.</li>
 </ul>
 
@@ -195,7 +195,7 @@ export const POSTS: Post[] = [
 <p>Something sweet? Our pastry case has danishes (guests love the blueberry and the caramel) and muffins in apple crumb, banana nut, blueberry, double chocolate, chocolate chip and poppy seed, plus seasonal flavors. The full list is on our <a href="/menu/#food-pastries">breakfast menu</a>.</p>
 
 <h2>Coffee to go with it</h2>
-<p>Pair breakfast with an <a href="/menu/#coffee-espresso">Americano, latte or daily brew</a> made with fair trade beans from a 4th-generation Utah roaster, or a <a href="/menu/#dirty-chai">dirty chai</a>.</p>
+<p>Pair breakfast with an <a href="/menu/#coffee-espresso">Americano, latte or daily brew</a> made with fair trade beans from Star Mountain Roasters in Salt Lake City, or a <a href="/menu/#dirty-chai">dirty chai</a>.</p>
 
 <h2>No time to sit down?</h2>
 <p>Breakfast is available at our <a href="/drive-thru/">drive-thru</a>, the easiest way to grab a hot sandwich on the way to work downtown. If you'd rather stay, we have comfortable seating and free Wi-Fi. Planning a meeting? <a href="/contact/">Ask about our conference room</a>.</p>

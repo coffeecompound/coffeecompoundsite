@@ -58,7 +58,7 @@ These were taken off the site because nobody has confirmed them. Say yes and the
 
 - [ ] **Conference room details.** How many people fit, the cost (if any), what's in the room (TV, whiteboard), and how far ahead to book. (`app/conference-room/page.tsx`)
 - [ ] **Events.** The Events page was removed because it only listed other organizers' events. If the shop runs anything recurring (a Farmers Market Saturday special, an Art Stroll night), tell us and it can come back.
-- [ ] **Roaster name.** The site says "a 4th-generation Salt Lake City roaster". Can we name them?
+- [x] **Roaster name:** Star Mountain Roasters (Salt Lake City). Named on the home, About and menu pages.
 - [ ] **Owners photo.** The generated "owners" image was removed; the About the Owners sections have no photo until Yvette and Tony send a real one.
 - [ ] **The polygamy joke** about the name (home page and About page). It may not land with people new to the shop. Keep it or cut it? Your call.
 

@@ -164,17 +164,17 @@ export default function Home() {
             <div className="lg:col-span-7 bg-surface-container-lowest p-space-lg rounded-xl shadow-md border border-outline-variant/50 flex flex-col gap-space-md">
               <div className="flex items-center gap-space-sm text-primary">
                 <Icon name="coffee_maker" className="text-headline-md" />
-                <span className="font-title-md text-title-md font-bold text-espresso-dark">4th-Generation Roaster</span>
+                <span className="font-title-md text-title-md font-bold text-espresso-dark">Star Mountain Roasters</span>
               </div>
               <p className="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
-                We get our coffee and espresso beans from a 4th-generation Salt Lake City roaster, one of the best in the state of Utah. They source
+                We get our coffee and espresso beans from Star Mountain Roasters, a 4th-generation Salt Lake City roaster and one of the best in the state of Utah. They source
                 green beans from all over the world and their buyers contract with growers in selected regions that they visit yearly to ensure the
                 highest quality coffee. The coffee they provide is Arabica Fair Trade beans, and their organic coffee is triple-certified. The beans are air
                 cooled and the decaffeinated coffee is water decaffeinated.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-space-sm pt-space-xs">
                 {[
-                  ["Roaster", "Salt Lake City", "4th-generation"],
+                  ["Roaster", "Star Mountain", "Salt Lake City, 4th-generation"],
                   ["Beans", "Fair Trade", "Arabica, triple-certified organic"],
                   ["Decaf", "Water Process", "Beans are air cooled"],
                 ].map(([k, v, s]) => (
