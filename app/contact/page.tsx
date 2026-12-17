@@ -13,7 +13,7 @@ export const metadata = pageMeta({
   path: "/contact/",
   title: "Contact The Coffee Compound | Ogden Coffee Shop & Conference Room",
   description:
-    "Contact The Coffee Compound in downtown Ogden. Call (801) 317-4880, email, or send a message about our conference room or a private gathering.",
+    "Contact The Coffee Compound in downtown Ogden. Call (801) 317-4880, email, or send a message about our conference room or anything else.",
 });
 
 const ROW_ICON = "w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-secondary flex-shrink-0";
@@ -24,9 +24,9 @@ export default function ContactPage() {
   return (
     <>
       <PageHero
-        label="Reach Out & Say Hello"
+        label="Contact"
         h1="Contact Us"
-        sub="Questions about the conference room or a private gathering? We'd love to hear from you."
+        sub="Questions about the conference room or anything else? Send us a note."
         crumbs={crumbs}
         ctas={false}
       />

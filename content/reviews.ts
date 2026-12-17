@@ -28,12 +28,6 @@ export const REVIEWS: Review[] = [
     ...P,
   },
   {
-    name: "Reviewer",
-    role: "Local Guide",
-    text: "Was visiting the city and walked past this great coffee shop! They have a drive thru and inside dinning that feels like your at home. The owner is a doll with terrific energy! Coffee treats and eats ❤️",
-    ...S,
-  },
-  {
     name: "Adam Roberts",
     role: "Local Guide",
     text: "If you are looking for a cozy place to relax, drink coffee, and read a book or maybe get some things done on the laptop; then The Coffee Compound is the place to go. The staff are friendly and the coffee is awesome. A really nice thing that makes this place stand out from other coffee shops in the area, is it has a drive-thru if you're in a hurry and want a pick me up. It is my number one choice of places to go when I need a really good latte. I will continue to keep coming back time and time again because the service is wonderful! I will definitely be highly recommending this place to everyone and letting them know that they should stop by for a cup of coffee. Remember, coffee is like good friends, you can always use more!",

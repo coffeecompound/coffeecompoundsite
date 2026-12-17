@@ -53,7 +53,6 @@ export const SITE = {
     yelp: "https://www.yelp.com/biz/coffee-compound-ogden",
     tripadvisor: "https://www.tripadvisor.com/Restaurant_Review-g57090-d9756278-Reviews-The_Coffee_Compound-Ogden_Utah.html",
     visitOgden: "https://www.visitogden.com/directory/coffee-compound/",
-    joe: "https://joe.coffee/locations/ut/ogden/the-coffee-compound-ogden/",
   },
 } as const;
 
@@ -74,7 +73,7 @@ export const IMG = {
   driveThruWindow: "/assets/img/drive-thru-window.webp", // 450x450
   coffeeBar: "/assets/img/coffee-bar.webp", // 924x688, faces blurred
   pastryCounter: "/assets/img/pastry-counter.webp", // 518x390, face blurred
-  map: "/assets/img/map.png",
+  map: "/assets/img/map.webp", // street-level OpenStreetMap render with a pin on 2417 Grant Ave
 } as const;
 
 /** Natural widths, so full-width layouts can avoid stretching small photos. */

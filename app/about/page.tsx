@@ -11,7 +11,7 @@ const crumbs: Crumb[] = [
 
 export const metadata = pageMeta({
   path: "/about/",
-  title: "Veteran-Owned Coffee Shop in Ogden | Meet Yvette & Tony Torres | The Coffee Compound",
+  title: "About Yvette & Tony | Veteran-Owned Coffee in Ogden",
   description:
     "Veteran- and woman-owned coffee shop in downtown Ogden, run by Yvette Torres and her husband Tony, an Air Force Academy grad and former helicopter pilot.",
   image: IMG.logo,
@@ -73,12 +73,12 @@ export default function AboutPage() {
       </section>
       <section className="w-full bg-cream-bg py-space-xl">
         <div className={CONTAINER}>
-          <SectionHeader label="Artisanal Craft & Ethos" title="OUR ROASTER" />
+          <SectionHeader label="Our Coffee" title="OUR ROASTER" />
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
             <div className="lg:col-span-7 bg-surface-container-lowest p-space-lg rounded-xl shadow-md border border-outline-variant/50 flex flex-col gap-space-md">
               <div className="flex items-center gap-space-sm text-primary">
                 <Icon name="coffee_maker" className="text-headline-md" />
-                <span className="font-title-md text-title-md font-bold text-espresso-dark">4th Generation Heritage</span>
+                <span className="font-title-md text-title-md font-bold text-espresso-dark">4th-Generation Roaster</span>
               </div>
               <p className="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
                 We get our coffee and espresso beans from a 4th-generation Salt Lake City roaster, one of the best in the state of Utah. They source
@@ -86,19 +86,18 @@ export default function AboutPage() {
                 highest quality coffee.
               </p>
               <p className="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
-                The coffee is Arabica Fair Trade, and the organic is triple certified. The beans are air cooled, and the decaf is water decaffeinated.
+                The coffee is Arabica Fair Trade, and their organic coffee is triple-certified. The beans are air cooled, and the decaf is water decaffeinated.
               </p>
               <Link className="self-start inline-flex items-center gap-2 text-primary hover:text-secondary font-label-md text-label-md font-bold" href="/menu/#coffee-espresso">
                 See our coffee &amp; espresso menu
                 <Icon name="arrow_forward" className="text-sm" />
               </Link>
             </div>
-            <div className="lg:col-span-5 relative rounded-xl overflow-hidden shadow-md border-2 border-secondary/20">
-              <Image alt="Inside The Coffee Compound, looking toward the coffee bar and seating area" className="w-full h-80 object-cover object-[50%_60%]" src={IMG.coffeeBar} width={924} height={688} />
-              <div className="absolute inset-0 bg-gradient-to-t from-secondary-dark/90 via-secondary-dark/30 to-transparent flex flex-col justify-end p-space-md">
-                <span className="text-banner-gold font-label-sm text-label-sm uppercase tracking-widest font-bold">Sourced with Purpose</span>{" "}
-                <span className="text-surface-container-lowest font-headline-sm text-headline-sm font-bold">100% Arabica Fair Trade Beans</span>
-              </div>
+            <div className="lg:col-span-5 rounded-xl overflow-hidden shadow-md border-2 border-secondary/20">
+              <div className="flex flex-col justify-end min-h-[12rem] h-full p-space-md bg-gradient-to-br from-secondary to-secondary-dark">
+                  <span className="text-banner-gold font-label-sm text-label-sm uppercase tracking-widest font-bold">Sourced with Purpose</span>{" "}
+                  <span className="text-surface-container-lowest font-headline-sm text-headline-sm font-bold">100% Arabica Fair Trade Beans</span>
+                </div>
             </div>
           </div>
         </div>

@@ -24,24 +24,24 @@ export default function MenuPage() {
     <>
       <JsonLd data={menuSchema(MENU, "/menu/")} />
       <PageHero
-        label="Handcrafted Espresso & Daily Specials"
+        label="Menu & Prices"
         h1="Our Menu"
-        tagline="Coffee, Cocoa & Fresh Bakes in Downtown Ogden"
-        sub="Every item and price, served inside our Grant Avenue cafe and through the drive-thru."
+        tagline="Coffee, Frozen Drinks, Bagels & Muffins in Downtown Ogden"
+        sub="Served inside our Grant Avenue cafe and through the drive-thru."
         crumbs={crumbs}
       />
       <section className="w-full bg-cream-bg pb-space-lg" aria-labelledby="known-for">
         <div className={CONTAINER}>
           <div className="max-w-6xl mx-auto bg-secondary-dark text-surface-container-lowest rounded-xl shadow-xl border-2 border-secondary p-space-lg flex flex-col gap-space-md">
             <div className="text-center">
-              <span className="font-label-sm text-label-sm uppercase tracking-widest text-banner-gold font-bold">Start Here</span>
+              <span className="font-label-sm text-label-sm uppercase tracking-widest text-banner-gold font-bold">Signature Drinks</span>
               <h2 id="known-for" className="font-headline-lg text-headline-lg font-bold">What We&apos;re Known For</h2>
               <p className="font-body-md text-body-md text-surface-container-low mt-1 max-w-2xl mx-auto">
                 Our whipped cream is whipped from scratch in the shop, never pre-made or from a can, and it tops every drink that gets it.
               </p>
             </div>
             <div className="text-on-surface">
-              <MenuGrid items={FEATURED} pair={FEATURED.length === 2} eager />
+              <MenuGrid items={FEATURED} pair={FEATURED.length === 2} illustrated />
             </div>
           </div>
         </div>

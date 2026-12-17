@@ -1,8 +1,8 @@
 import Link from "next/link";
 import { MenuGrid } from "@/components/MenuParts";
+import { ProductArt } from "@/components/ProductArt";
 import { CONTAINER, FaqBlock, Icon, JsonLd, PageHero, PrimaryButton, SecondaryButton, SectionHeader, VisitBand } from "@/components/ui";
 import { MENU, itemUrl } from "@/content/menu";
-import { MENU_PHOTOS } from "@/content/menu-photos";
 import { pageMeta, type Crumb } from "@/lib/seo";
 import { SITE } from "@/lib/site";
 
@@ -12,7 +12,6 @@ const NAME = "Frozen Hot Chocolate";
 const FROZEN = MENU.find((s) => s.slug === "frozen-drinks")!;
 const ITEM = FROZEN.items.find((i) => i.name === NAME)!;
 const OTHERS = FROZEN.items.filter((i) => i.name !== NAME);
-const PHOTO = MENU_PHOTOS[NAME];
 
 const crumbs: Crumb[] = [
   { path: "/", label: "Home" },
@@ -25,7 +24,6 @@ export const metadata = pageMeta({
   title: "Frozen Hot Chocolate in Ogden, UT | The Coffee Compound",
   description:
     "Frozen hot chocolate made with house-made chocolate and scratch whipped cream. 16, 20 or 24 oz at 2417 Grant Ave, Ogden, inside or at the drive-thru.",
-  image: PHOTO ? `/assets/menu/${PHOTO.file}` : undefined,
 });
 
 const PAIRS = ["Double Chocolate Muffin", "Banana Nut Muffin", "Blueberry Muffin"];
@@ -39,7 +37,6 @@ export default function FrozenHotChocolatePage() {
     name: NAME,
     description: ITEM.desc,
     url: `${SITE.url}/menu/frozen-hot-chocolate/`,
-    ...(PHOTO && { image: `${SITE.url}/assets/menu/${PHOTO.file}` }),
     offers: (ITEM.sizes ?? []).map((z) => ({ "@type": "Offer", name: z.size, price: z.price.replace(/[^0-9.]/g, ""), priceCurrency: "USD" })),
   };
   return (
@@ -57,10 +54,8 @@ export default function FrozenHotChocolatePage() {
         <div className={CONTAINER}>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center max-w-6xl mx-auto">
             <div className="lg:col-span-5 bg-white rounded-xl shadow-md border border-outline-variant/50 overflow-hidden">
-              {PHOTO && (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img src={`/assets/menu/${PHOTO.file}`} alt={PHOTO.alt} width={640} height={640} className="w-full h-auto" fetchPriority="high" />
-              )}
+              {/* Drawn illustration, not a photo: real photos come after the shoot (OWNER_TODO.md). */}
+              <ProductArt art={ITEM.art} name={NAME} className="w-full h-auto aspect-square" />
             </div>
             <div className="lg:col-span-7 flex flex-col gap-space-md">
               <h2 className="font-headline-lg text-headline-lg text-secondary font-bold">How We Make It</h2>

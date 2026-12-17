@@ -152,7 +152,7 @@ export const MENU: MenuSection[] = [
     faqs: [
       {
         q: "Where does The Coffee Compound get its coffee?",
-        a: "Our coffee and espresso come from a 4th-generation Salt Lake City roaster. They buy fair trade Arabica beans from growers they visit every year, and their organic coffee is triple certified.",
+        a: "Our coffee and espresso come from a 4th-generation Salt Lake City roaster. They buy fair trade Arabica beans from growers they visit every year, and their organic coffee is triple-certified.",
       },
       { q: "What sizes do you offer?", a: "Most drinks come in 16, 20 and 24 oz. Espresso comes as a double or a quad, and our True Cappuccino is a traditional 6 oz." },
       { q: "Can I get my drink iced or decaf?", a: "Yes. Every drink can be made decaf, and almost every espresso drink can be made hot or iced. Our decaf is water decaffeinated." },

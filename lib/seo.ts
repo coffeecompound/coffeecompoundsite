@@ -87,11 +87,6 @@ export function businessSchema() {
       "Free Wi-Fi",
       "Indoor seating",
       "Conference room",
-      // Accessibility attributes listed on the Google Business Profile.
-      "Wheelchair-accessible entrance",
-      "Wheelchair-accessible parking",
-      "Wheelchair-accessible restroom",
-      "Wheelchair-accessible seating",
     ].map((name) => ({
       "@type": "LocationFeatureSpecification",
       name,

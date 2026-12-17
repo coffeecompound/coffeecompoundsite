@@ -34,7 +34,7 @@ export const POSTS: Post[] = [
 <ul>
 <li><strong>It's quick.</strong> Grab a drink at the window or inside, then walk to 25th Street in a couple of minutes.</li>
 <li><strong>It's local.</strong> We're an independent, veteran- and woman-owned shop, <a href="/about/">run by Yvette and Tony Torres</a>.</li>
-<li><strong>It's good coffee.</strong> Our fair trade Arabica comes from a 4th-generation Salt Lake City roaster, and our organic drip is triple certified.</li>
+<li><strong>It's good coffee.</strong> Our fair trade Arabica comes from a 4th-generation Salt Lake City roaster, and our organic drip is triple-certified.</li>
 <li><strong>There's something for non-coffee drinkers.</strong> Our <a href="/menu/frozen-hot-chocolate/">frozen hot chocolate with scratch whipped cream</a> is a favorite with kids and grown-ups alike.</li>
 </ul>
 
@@ -107,7 +107,7 @@ export const POSTS: Post[] = [
     metaTitle: "Things to Do in Downtown Ogden in the Morning",
     description:
       "A morning itinerary for downtown Ogden, Utah: coffee on Grant Ave, Historic 25th Street, Union Station museums, the Saturday farmers market, and nearby trails.",
-    img: IMG.storefront,
+    img: IMG.archedEntrance,
     ic: "wb_sunny",
     excerpt: "Coffee, historic streets, museums, a Saturday market, and mountain views. How to spend a great morning in Ogden.",
     body: `
@@ -178,7 +178,7 @@ export const POSTS: Post[] = [
     metaTitle: "Breakfast in Downtown Ogden: Sandwiches, Bagels & Coffee",
     description:
       "Breakfast in downtown Ogden: bagel breakfast sandwiches, ten bagel flavors, danishes and muffins at The Coffee Compound on Grant Ave, with a drive-thru.",
-    img: IMG.pastryCounter,
+    img: IMG.driveThruWindow,
     ic: "wb_sunny",
     published: "2026-12-11",
     excerpt: "Hot bagel sandwiches made to order, ten bagel flavors, danishes and muffins, plus a drive-thru for busy mornings.",
@@ -207,7 +207,7 @@ export const POSTS: Post[] = [
     metaTitle: "Kid-Friendly Drinks & Treats in Downtown Ogden",
     description:
       "Kid-friendly drinks in downtown Ogden: frozen hot chocolate, steamers, chocolate milk, Italian sodas and smoothies at The Coffee Compound on Grant Ave.",
-    img: IMG.coffeeBar,
+    img: IMG.pastryCounter,
     ic: "icecream",
     published: "2026-12-11",
     excerpt: "Frozen hot chocolate, steamers, Italian sodas and smoothies for the kids while the grown-ups get their coffee.",

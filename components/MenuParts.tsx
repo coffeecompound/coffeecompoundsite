@@ -12,12 +12,15 @@ export function MenuGrid({
   pair,
   eager,
   anchors,
+  illustrated,
 }: {
   items: MenuItem[];
   narrow?: boolean;
   pair?: boolean;
   eager?: boolean;
   anchors?: boolean;
+  /** Show the drawn illustration instead of the product photo (for spots that shouldn't use generated photos). */
+  illustrated?: boolean;
 }) {
   const wide = pair ? "max-w-3xl mx-auto" : narrow ? "xl:grid-cols-3" : "lg:grid-cols-3";
   return (
@@ -25,7 +28,7 @@ export function MenuGrid({
       {items.map((it) => (
         <li key={it.name} id={anchors ? itemId(it.name) : undefined} className="scroll-mt-28 bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/50 flex flex-col overflow-hidden">
           <div className="bg-white border-b border-outline-variant/40">
-            {MENU_PHOTOS[it.name] ? (
+            {MENU_PHOTOS[it.name] && !illustrated ? (
               // eslint-disable-next-line @next/next/no-img-element
               <img
                 src={`/assets/menu/${MENU_PHOTOS[it.name].file}`}

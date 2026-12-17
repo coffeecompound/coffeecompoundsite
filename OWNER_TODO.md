@@ -9,6 +9,19 @@ Both appear on the Frozen Hot Chocolate page, the page we most want to rank, so 
 - [ ] **The chocolate is made in house.** The page says: "It starts with chocolate we make in house." (`app/menu/frozen-hot-chocolate/page.tsx`)
 - [ ] **The whipped cream is whipped from scratch, never pre-made or from a can.** This appears on the menu, the Frozen Hot Chocolate page and in FAQs. Visit Ogden's listing says so, but confirm it's still true.
 
+## Removed until confirmed
+
+These were taken off the site because nobody has confirmed them. Say yes and they go back.
+
+- [ ] **Chalkboard specials / daily specials.** Does the shop run specials on a chalkboard or daily? (Was on the home page, the menu page label and the footer.)
+- [ ] **Private gatherings.** Can people book the shop or the room for private events? (Was a contact form topic.)
+- [ ] **House-baked pastries.** Are the muffins, danishes or bagels baked in the shop, or bought in? (Was "house-baked" / "fresh bakes" copy.)
+- [ ] **Wheelchair access.** The Google profile lists a wheelchair-accessible entrance, parking, restroom and seating. Confirm all four are true. (Was a Visit page FAQ and in the business schema.)
+
+## Drive-thru
+
+- [ ] **How cars enter the drive-thru lane.** The window is on the side of the building facing the parking lot. Which street or lot entrance do cars use, and which direction do they drive? The Drive-Thru page step will say exactly that. (`app/drive-thru/page.tsx`, the second step)
+
 ## Menu
 
 - [ ] **Plain hot chocolate.** The home page promotes "homemade hot chocolate", but the menu has no Hot Chocolate item, only Chocolate Milk and Steamers. Is it sold? Under what name? Price for 16 / 20 / 24 oz? Once added (as "Hot Chocolate" in `content/menu.ts`), it gets the anchor `/menu/#hot-chocolate`, and the Frozen Hot Chocolate page links to it automatically.
@@ -36,6 +49,11 @@ Both appear on the Frozen Hot Chocolate page, the page we most want to rank, so 
 
 - [x] **Home-page reviews re-copied word for word** from the Google listing with exact display names (December 17, 2026). To swap one, paste it exactly into `content/reviews.ts`, typos and all.
 
+## Social and contact
+
+- [ ] **Instagram.** Visit Ogden lists @coffeecompound (instagram.com/coffeecompound). Is it still active and run by the shop? Once confirmed, paste the URL into `instagram` in `lib/site.ts`; it then appears in the footer and the business schema (`sameAs`).
+- [ ] **Test the contact form** after launch: send one message and confirm it arrives in the shop's inbox.
+
 ## Pages
 
 - [ ] **Conference room details.** How many people fit, the cost (if any), what's in the room (TV, whiteboard), and how far ahead to book. (`app/conference-room/page.tsx`)
@@ -61,7 +79,7 @@ Both appear on the Frozen Hot Chocolate page, the page we most want to rank, so 
 | `assets/img/drive-thru-window.webp` (450px) | Drive-thru window on the side of the building | Real; source to confirm | Home card, Drive-Thru page and preview |
 | `assets/img/coffee-bar.webp` (924px) | Coffee bar and seating, faces blurred | Real; source to confirm | Home card, "Sourced with Purpose" panels, link previews, blog |
 | `assets/img/pastry-counter.webp` (518px) | Counter, pastry case, chalkboard, face blurred | Real; source to confirm | Menu Food & Pastries tile and preview, blog |
-| `assets/img/map.png` | Google Maps screenshot of Ogden | Screenshot (Google's map) | Map tile on most pages |
+| `assets/img/map.webp` | Street-level map with a pin on 2417 Grant Ave | OpenStreetMap render (credit on the image) | Map tile on most pages |
 | `assets/menu/*.webp` (51 files) | White-background product shots of each menu item | **Generated** | Menu cards and drink category tiles, Frozen Hot Chocolate page, menu schema |
 
 Left out on purpose: the drive-thru banner photo (low resolution, photographer's shadow in frame) and the taller

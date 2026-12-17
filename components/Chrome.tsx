@@ -60,7 +60,7 @@ export function Footer() {
             </div>
             <p className="font-body-sm text-body-sm text-on-surface-variant">
               An independent, veteran- and woman-owned coffee shop with a drive-thru in downtown Ogden. Fair trade espresso, homemade hot
-              chocolate, house-baked treats, and genuine community hospitality.
+              chocolate, bagels and muffins, and friendly service.
             </p>
             <ul className="flex flex-wrap gap-x-space-md gap-y-1 font-label-md text-label-md">
               {[
@@ -108,14 +108,16 @@ export function Footer() {
             ))}
           </div>
           <div className="flex flex-col gap-space-sm">
-            <span className="font-headline-sm text-headline-sm text-secondary font-bold">Gather With Us</span>
-            <p className="font-body-sm text-body-sm text-on-surface-variant">Follow along for daily specials, seasonal drinks, and downtown happenings.</p>
+            <span className="font-headline-sm text-headline-sm text-secondary font-bold">Follow Us</span>
+            <p className="font-body-sm text-body-sm text-on-surface-variant">Find us on Facebook, Google and Yelp.</p>
             <ul className="flex flex-wrap gap-2 font-label-md text-label-md">
               {(
                 [
                   ["Facebook", SITE.social.facebook, "share", true],
                   ["Google", SITE.googleProfile, "star", true],
                   ["Yelp", SITE.social.yelp, "rate_review", true],
+                  // Appears once SITE.instagram is filled in (see OWNER_TODO.md).
+                  ...(SITE.instagram ? ([["Instagram", SITE.instagram, "share", true]] as const) : []),
                   ["Email", `mailto:${SITE.email}`, "mail", false],
                   ["Call", SITE.phoneHref, "call", false],
                 ] as const
@@ -146,5 +148,25 @@ export function Footer() {
         </div>
       </div>
     </footer>
+  );
+}
+
+/** Call and Directions, always on screen on phones (under 768px). The body is padded so it never covers the footer. */
+export function MobileActionBar() {
+  const BTN = "flex-1 inline-flex items-center justify-center gap-2 py-3 rounded-lg font-label-lg text-label-lg font-bold shadow-sm";
+  return (
+    <nav
+      aria-label="Quick actions"
+      className="md:hidden fixed bottom-0 inset-x-0 z-50 flex gap-2 px-3 pt-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))] bg-[#FFF7F2]/95 backdrop-blur-md border-t border-outline-variant/60 shadow-[0_-2px_12px_rgba(92,45,145,0.08)]"
+    >
+      <a className={`${BTN} bg-primary text-on-primary`} href={SITE.phoneHref}>
+        <Icon name="call" />
+        Call
+      </a>
+      <a className={`${BTN} bg-secondary text-on-secondary`} href={SITE.directionsUrl} {...EXT}>
+        <Icon name="explore" />
+        Directions
+      </a>
+    </nav>
   );
 }

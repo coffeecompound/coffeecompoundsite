@@ -36,7 +36,7 @@ const FAQS: Faq[] = [
 
 const STEPS = [
   { icon: "call", title: "Call ahead (optional)", body: <>Ring us at <a className="text-primary font-bold" href={SITE.phoneHref}>{SITE.phone}</a> and we&apos;ll have it ready.</> },
-  { icon: "directions_car", title: "Pull up on Grant Ave", body: <>Head to {SITE.street}, between 24th and 25th Street, and pull up to the window.</> },
+  { icon: "directions_car", title: "Find the window", body: <>Head to {SITE.street}, between 24th and 25th Street. The drive-thru window is on the side of the building, facing the parking lot.</> },
   { icon: "local_cafe", title: "Sip & go", body: <>Espresso, cocoa, or a hot bagel sandwich, made the same way every time.</> },
 ];
 

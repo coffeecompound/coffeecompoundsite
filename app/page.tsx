@@ -105,7 +105,7 @@ export default function Home() {
               </p>
             </div>
             <div className="flex flex-col items-center md:items-end flex-shrink-0 gap-1 bg-surface-container-low px-4 py-3 rounded-lg border border-outline-variant/60">
-              <span className="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">Sanctuary On Grant</span>{" "}
+              <span className="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">Find Us</span>{" "}
               <span className="font-headline-sm text-headline-sm text-primary font-bold">2417 Grant Ave</span>
             </div>
           </div>
@@ -154,7 +154,7 @@ export default function Home() {
         <div className="max-w-[1240px] mx-auto px-margin lg:px-margin-lg">
           <div className="flex flex-col items-center text-center max-w-2xl mx-auto mb-space-lg">
             <span className="font-label-sm text-label-sm uppercase tracking-widest text-primary bg-primary/10 border border-primary/20 px-space-md py-1 rounded-full shadow-sm mb-space-xs font-bold">
-              Artisanal Craft &amp; Ethos
+              Our Coffee
             </span>
             <h2 className="font-headline-lg text-headline-lg text-secondary font-bold">ABOUT OUR COFFEE</h2>
             <div className="w-16 h-1 bg-banner-gold rounded-full mt-space-xs" />
@@ -163,19 +163,19 @@ export default function Home() {
             <div className="lg:col-span-7 bg-surface-container-lowest p-space-lg rounded-xl shadow-md border border-outline-variant/50 flex flex-col gap-space-md">
               <div className="flex items-center gap-space-sm text-primary">
                 <Icon name="coffee_maker" className="text-headline-md" />
-                <span className="font-title-md text-title-md font-bold text-espresso-dark">4th Generation Heritage</span>
+                <span className="font-title-md text-title-md font-bold text-espresso-dark">4th-Generation Roaster</span>
               </div>
               <p className="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
-                We get our coffee and espresso beans from a 4th generation Salt Lake City roaster, one of the best in the state of Utah. They source
+                We get our coffee and espresso beans from a 4th-generation Salt Lake City roaster, one of the best in the state of Utah. They source
                 green beans from all over the world and their buyers contract with growers in selected regions that they visit yearly to ensure the
-                highest quality coffee. The coffee they provide is Arabica Fair Trade beans and their organic is triple certified. The beans are air
+                highest quality coffee. The coffee they provide is Arabica Fair Trade beans, and their organic coffee is triple-certified. The beans are air
                 cooled and the decaffeinated coffee is water decaffeinated.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-space-sm pt-space-xs">
                 {[
-                  ["Origin Craft", "SLC Roaster", "4th generation heritage"],
-                  ["Ethical Grade", "Fair Trade", "Arabica & triple certified"],
-                  ["Pure Process", "Air Cooled", "Water decaffeinated"],
+                  ["Roaster", "Salt Lake City", "4th-generation"],
+                  ["Beans", "Fair Trade", "Arabica, triple-certified organic"],
+                  ["Decaf", "Water Process", "Beans are air cooled"],
                 ].map(([k, v, s]) => (
                   <div key={k} className="bg-surface-container-low p-space-sm rounded-lg flex flex-col border border-outline-variant/40">
                     <span className="font-label-sm text-label-sm text-secondary font-bold uppercase">{k}</span>
@@ -186,9 +186,8 @@ export default function Home() {
               </div>
             </div>
             <div className="lg:col-span-5 flex flex-col gap-space-md">
-              <div className="relative rounded-xl overflow-hidden shadow-md group border-2 border-secondary/20">
-                <Image className="w-full h-72 object-cover object-bottom transition-transform duration-500 group-hover:scale-105" alt="Inside The Coffee Compound, looking toward the coffee bar and seating area" src={IMG.coffeeBar} width={924} height={688} />
-                <div className="absolute inset-0 bg-gradient-to-t from-secondary-dark/90 via-secondary-dark/30 to-transparent flex flex-col justify-end p-space-md">
+              <div className="rounded-xl overflow-hidden shadow-md border-2 border-secondary/20">
+                <div className="flex flex-col justify-end min-h-[12rem] h-full p-space-md bg-gradient-to-br from-secondary to-secondary-dark">
                   <span className="text-banner-gold font-label-sm text-label-sm uppercase tracking-widest font-bold">Sourced with Purpose</span>{" "}
                   <span className="text-surface-container-lowest font-headline-sm text-headline-sm font-bold">100% Arabica Fair Trade Beans</span>
                 </div>
@@ -254,31 +253,29 @@ export default function Home() {
         <div className="max-w-[1240px] mx-auto px-margin lg:px-margin-lg">
           <div className="max-w-3xl mx-auto text-center mb-space-lg flex flex-col items-center">
             <span className="font-label-sm text-label-sm uppercase tracking-widest text-primary bg-primary/10 border border-primary/20 px-space-md py-1 rounded-full shadow-sm mb-space-xs font-bold">
-              Handcrafted Espresso &amp; Daily Specials
+              From the Menu
             </span>
             <h2 className="font-headline-lg text-headline-lg text-secondary font-bold">THE MENU</h2>
             <p className="font-body-lg text-body-lg text-on-surface-variant mt-2">
-              Espresso drinks, homemade hot chocolate, and fresh bakes, served inside or through the drive-thru.
+              Espresso drinks, frozen hot chocolate, bagels and muffins, served inside or through the drive-thru.
             </p>
           </div>
           <div className="max-w-2xl mx-auto bg-surface-container-lowest p-space-lg rounded-xl shadow-md border border-outline-variant/60 text-center flex flex-col items-center">
             <div className="w-16 h-16 rounded-full bg-secondary-container flex items-center justify-center text-secondary shadow-inner mb-space-sm">
               <Icon name="edit_note" className="text-headline-lg" />
             </div>
-            <h3 className="font-headline-sm text-headline-sm text-espresso-dark font-bold">Seasonal Chalkboard Offerings</h3>
+            <h3 className="font-headline-sm text-headline-sm text-espresso-dark font-bold">Regular Favorites</h3>
             <p className="font-body-md text-body-md text-on-surface-variant max-w-md mt-2">
-              Stop by 2417 Grant Avenue to see Yvette&apos;s chalkboard specials, house-baked pastries, and custom espresso drinks. Here are a few
-              of the drinks regulars keep coming back for.
+              A few of the drinks and bites regulars keep coming back for, inside or at the drive-thru.
             </p>
             <div className="w-full max-w-md mt-space-md p-space-md bg-secondary-dark text-surface-container-lowest rounded-lg shadow-inner text-left font-body-sm border border-secondary">
               <div className="flex items-center justify-between pb-2 border-b border-secondary">
-                <span className="font-title-md text-title-md font-bold text-banner-gold">Daily Barista Favorites</span>
-                <span className="font-label-sm text-label-sm text-surface-container-low uppercase">In-Store Roster</span>
+                <span className="font-title-md text-title-md font-bold text-banner-gold">Favorites</span>
               </div>
               {[
                 ["Frozen Hot Chocolate", "Fan Favorite", "/menu/frozen-hot-chocolate/"],
                 ["Chai Chiller", "Blended", "/menu/#chai-chiller"],
-                ["Americano & Organic Drip", "Fair Trade", "/menu/#coffee-espresso"],
+                ["Americano & Daily Brew", "Fair Trade", "/menu/#americano"],
                 ["Bagel Breakfast Sandwich", "Made Hot", "/menu/#bagel-breakfast-sandwich"],
               ].map(([n, t, h], i, arr) => (
                 <Link
@@ -316,10 +313,10 @@ export default function Home() {
         <div className="max-w-[1240px] mx-auto px-margin lg:px-margin-lg">
           <div className="flex flex-col items-center text-center max-w-2xl mx-auto mb-space-lg">
             <span className="font-label-sm text-label-sm uppercase tracking-widest text-secondary bg-banner-gold/25 border border-banner-gold/50 px-space-md py-1 rounded-full shadow-sm mb-space-xs font-bold">
-              Community Voices
+              Reviews
             </span>
             <h2 className="font-headline-lg text-headline-lg text-espresso-dark font-bold">Customer Reviews</h2>
-            <p className="font-body-md text-body-md text-on-surface-variant mt-1">Honest words from our Ogden regulars and wanderers.</p>
+            <p className="font-body-md text-body-md text-on-surface-variant mt-1">What guests say about us on Google.</p>
             <GoogleRating className="mt-space-md" />
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg max-w-4xl mx-auto md:[&>*:last-child:nth-child(odd)]:col-span-2">
@@ -371,10 +368,10 @@ export default function Home() {
         <div className="max-w-[1240px] mx-auto px-margin lg:px-margin-lg">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
             <div className="lg:col-span-7 bg-surface-container-lowest p-space-lg rounded-xl shadow-md border border-outline-variant/50">
-              <span className="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Reach Out &amp; Say Hello</span>
+              <span className="font-label-sm text-label-sm uppercase tracking-widest text-primary font-bold">Contact</span>
               <h2 className="font-headline-lg text-headline-lg text-secondary font-bold mt-1">Contact Us</h2>
               <p className="font-body-sm text-body-sm text-on-surface-variant mt-1 mb-space-md">
-                Whether inquiring about our conference room, coffee sourcing, or private gatherings, send us a note below.
+                Questions about the conference room, our coffee or anything else? Send us a note below.
               </p>
               <ContactForm />
             </div>
@@ -382,7 +379,7 @@ export default function Home() {
               <div className="bg-surface-container-lowest p-space-lg rounded-xl shadow-md border border-outline-variant/50 flex flex-col gap-space-sm">
                 <div className="flex items-center gap-space-sm text-primary">
                   <Icon name="pin_drop" className="text-headline-sm" />
-                  <span className="font-title-md text-title-md font-bold text-espresso-dark">Our Downtown Sanctuary</span>
+                  <span className="font-title-md text-title-md font-bold text-espresso-dark">Address</span>
                 </div>
                 <address className="not-italic font-body-md text-body-md text-on-surface-variant">
                   <strong className="text-espresso-dark">The Coffee Compound</strong>

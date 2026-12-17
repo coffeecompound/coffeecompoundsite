@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { DM_Sans, Domine } from "next/font/google";
 import Header from "@/components/Header";
-import { Footer, Ticker } from "@/components/Chrome";
+import { Footer, MobileActionBar, Ticker } from "@/components/Chrome";
 import { JsonLd } from "@/components/ui";
 import { businessSchema } from "@/lib/seo";
 import { IMG, SITE } from "@/lib/site";
@@ -31,7 +31,7 @@ export const viewport: Viewport = { themeColor: "#5C2D91", width: "device-width"
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${domine.variable} ${dmSans.variable}`}>
-      <body className="bg-cream-bg text-on-surface font-body-md text-body-md">
+      <body className="bg-cream-bg text-on-surface font-body-md text-body-md pb-[calc(4rem+env(safe-area-inset-bottom))] md:pb-0">
         <JsonLd data={businessSchema()} />
         <Header />
         <main className="w-full pt-20 bg-cream-bg min-h-screen" id="main">
@@ -41,6 +41,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </div>
         </main>
         <Footer />
+        <MobileActionBar />
       </body>
     </html>
   );

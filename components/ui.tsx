@@ -371,7 +371,7 @@ export function ReviewCard({ r }: { r: Review }) {
           {r.name[0]}
         </div>
         <div>
-          <span className="font-title-md text-title-md font-bold text-espresso-dark block">- {r.name}</span>
+          <span className="font-title-md text-title-md font-bold text-espresso-dark block">{r.name}</span>
           <span className="inline-flex items-center gap-1.5 font-label-sm text-label-sm text-on-surface-variant">
             <GoogleG />
             <span className="sr-only">Google review</span>
