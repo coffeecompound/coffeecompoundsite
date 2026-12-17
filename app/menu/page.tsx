@@ -41,7 +41,7 @@ export default function MenuPage() {
               </p>
             </div>
             <div className="text-on-surface">
-              <MenuGrid items={FEATURED} pair={FEATURED.length === 2} illustrated />
+              <MenuGrid items={FEATURED} pair={FEATURED.length === 2} />
             </div>
           </div>
         </div>
