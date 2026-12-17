@@ -77,7 +77,7 @@ export async function handleContact(request: Request, env: Env): Promise<Respons
       from: env.CONTACT_FROM_EMAIL || "The Coffee Compound Website <onboarding@resend.dev>",
       to: [env.CONTACT_TO_EMAIL],
       reply_to: email,
-      subject: `Website message: ${topic} — ${name}`,
+      subject: `Website message: ${topic} from ${name}`,
       html: `<p><strong>Name:</strong> ${esc(name)}<br><strong>Email:</strong> ${esc(email)}<br><strong>Topic:</strong> ${esc(topic)}</p><p>${esc(message).replace(/\n/g, "<br>")}</p>`,
       text: `Name: ${name}\nEmail: ${email}\nTopic: ${topic}\n\n${message}`,
     }),
