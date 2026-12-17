@@ -81,6 +81,7 @@ These were taken off the site because nobody has confirmed them. Say yes and the
 | `assets/img/drive-thru-window.webp` (800px) | Drive-thru window, square crop | AI-enhanced from a real photo | Home card |
 | `assets/img/drive-thru.webp` (1000px) | Drive-thru window and both wall signs | AI-enhanced from a real photo | Drive-Thru page and preview, business schema |
 | `assets/img/pastry-counter.webp` (518px) | Counter, pastry case, chalkboard, face blurred | Real; source to confirm | Menu Food & Pastries tile and preview, blog |
+| `assets/img/blog/*.webp` (6 files, 1200px) | One header photo per local guide: shop photos (coffee in hand, laptop, bagel sandwich, muffins and bagels) and two downtown Ogden street scenes | From the site owner (December 17) | Local Guides page and each guide |
 | `assets/img/map.webp` | Street-level map with a pin on 2417 Grant Ave | OpenStreetMap render (credit on the image) | Map tile on most pages |
 | `assets/menu/*.webp` (51 files) | White-background product shots of each menu item | **Generated** | Menu cards and drink category tiles, Frozen Hot Chocolate page, menu schema |
 

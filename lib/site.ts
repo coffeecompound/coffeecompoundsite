@@ -73,6 +73,13 @@ export const IMG = {
   coffeeBar: "/assets/img/coffee-bar.webp", // 1200x600
   driveThruWindow: "/assets/img/drive-thru-window.webp", // 800x800
   driveThru: "/assets/img/drive-thru.webp", // 1000x750
+  // Local guide header photos (one per post).
+  blogBreakfast: "/assets/img/blog/breakfast-downtown-ogden.webp",
+  blog25th: "/assets/img/blog/coffee-near-historic-25th-street.webp",
+  blogMorning: "/assets/img/blog/things-to-do-downtown-ogden-morning.webp",
+  blogGlutenFree: "/assets/img/blog/gluten-free-bagels-muffins-ogden.webp",
+  blogKids: "/assets/img/blog/kid-friendly-drinks-ogden.webp",
+  blogRemote: "/assets/img/blog/best-places-to-work-remotely-downtown-ogden.webp",
   pastryCounter: "/assets/img/pastry-counter.webp", // 518x390, face blurred
   map: "/assets/img/map.webp", // street-level OpenStreetMap render with a pin on 2417 Grant Ave
 } as const;
@@ -83,6 +90,12 @@ export const IMG_WIDTH: Record<string, number> = {
   [IMG.coffeeBar]: 1200,
   [IMG.driveThruWindow]: 800,
   [IMG.driveThru]: 1000,
+  [IMG.blogBreakfast]: 1200,
+  [IMG.blog25th]: 1200,
+  [IMG.blogMorning]: 1200,
+  [IMG.blogGlutenFree]: 1200,
+  [IMG.blogKids]: 1200,
+  [IMG.blogRemote]: 1200,
   [IMG.pastryCounter]: 518,
 };
 
