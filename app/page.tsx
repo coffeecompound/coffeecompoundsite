@@ -26,7 +26,7 @@ export default function Home() {
       {/* Hero & Mercantile Header Section */}
       <section className="w-full bg-cream-bg py-space-lg lg:py-space-xl">
         <div className="max-w-[1240px] mx-auto px-margin lg:px-margin-lg">
-          <div className="flex flex-col items-center text-center max-w-3xl mx-auto mb-space-lg">
+          <div className="animate-in flex flex-col items-center text-center max-w-3xl mx-auto mb-space-lg">
             <span className="font-label-sm text-label-sm uppercase tracking-widest text-secondary bg-banner-gold/25 border border-banner-gold/50 px-space-md py-1 rounded-full shadow-sm mb-space-sm font-bold">
               Downtown Ogden Coffee Shop &amp; Drive-Thru
             </span>
@@ -37,7 +37,7 @@ export default function Home() {
             </div>
             <div className="flex flex-wrap items-center justify-center gap-space-md mt-space-md">
               <a
-                className="inline-flex items-center gap-2 px-space-lg py-3 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg shadow-md hover:bg-[#D32F23] hover:shadow-lg transition-all duration-200"
+                className="inline-flex items-center gap-2 px-space-lg py-3 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg shadow-md hover:bg-[#D32F23] hover:shadow-lg cc-press"
                 href={SITE.phoneHref}
               >
                 <Icon name="call" className="text-lg" />
@@ -62,7 +62,7 @@ export default function Home() {
           </div>
 
           {/* Shop photo grid. Only the storefront is hero-sized; the rest stay at card size. */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-3 p-3 bg-surface-container rounded-xl shadow-md border border-outline-variant/60">
+          <div className="no-reveal grid grid-cols-2 md:grid-cols-4 gap-3 p-3 bg-surface-container rounded-xl shadow-md border border-outline-variant/60">
             <div className={`col-span-2 row-span-2 ${TILE}`}>
               <Image
                 className={`${IMGCLS} aspect-square`}
@@ -77,12 +77,8 @@ export default function Home() {
                 2417 Grant Ave, Downtown Ogden
               </div>
             </div>
-            <div className={`col-span-1 row-span-1 ${TILE}`}>
-              <Image className={`${IMGCLS} aspect-square object-left`} alt="Front entrance of The Coffee Compound with Drive Thru lettering on the glass, beside the pink cup sign" src={IMG.archedEntrance} width={900} height={900} />
-              <div className={TAG}>Front Entrance</div>
-            </div>
-            <div className={`col-span-1 row-span-1 ${TILE}`}>
-              <Image className={`${IMGCLS} aspect-square`} alt="The Coffee Compound drive-thru window on the side of the brick building" src={IMG.driveThruWindow} width={800} height={800} />
+            <div className={`col-span-2 row-span-1 ${TILE}`}>
+              <Image className={`${IMGCLS} aspect-[2/1] object-[50%_55%]`} alt="The Coffee Compound drive-thru window on the side of the brick building" src={IMG.driveThruWindow} width={800} height={800} />
               <div className={TAG}>Drive-Thru Window</div>
             </div>
             <div className={`col-span-2 row-span-1 ${TILE}`}>
@@ -153,7 +149,7 @@ export default function Home() {
       {/* ABOUT OUR COFFEE Feature Section */}
       <section className="w-full bg-surface-container py-space-xl border-y border-outline-variant/50">
         <div className="max-w-[1240px] mx-auto px-margin lg:px-margin-lg">
-          <div className="flex flex-col items-center text-center max-w-2xl mx-auto mb-space-lg">
+          <div className="reveal flex flex-col items-center text-center max-w-2xl mx-auto mb-space-lg">
             <span className="font-label-sm text-label-sm uppercase tracking-widest text-primary bg-primary/10 border border-primary/20 px-space-md py-1 rounded-full shadow-sm mb-space-xs font-bold">
               Our Coffee
             </span>
@@ -252,7 +248,7 @@ export default function Home() {
       {/* THE MENU Preview & Chalkboard */}
       <section className="w-full bg-surface-container py-space-xl border-y border-outline-variant/50">
         <div className="max-w-[1240px] mx-auto px-margin lg:px-margin-lg">
-          <div className="max-w-3xl mx-auto text-center mb-space-lg flex flex-col items-center">
+          <div className="reveal max-w-3xl mx-auto text-center mb-space-lg flex flex-col items-center">
             <span className="font-label-sm text-label-sm uppercase tracking-widest text-primary bg-primary/10 border border-primary/20 px-space-md py-1 rounded-full shadow-sm mb-space-xs font-bold">
               From the Menu
             </span>
@@ -312,7 +308,7 @@ export default function Home() {
       {/* Customer Reviews Section. /reviews/ 301s here (public/_redirects). No review schema: Google ignores reviews a business shows about itself. */}
       <section className="w-full bg-cream-bg py-space-xl scroll-mt-24" id="reviews">
         <div className="max-w-[1240px] mx-auto px-margin lg:px-margin-lg">
-          <div className="flex flex-col items-center text-center max-w-2xl mx-auto mb-space-lg">
+          <div className="reveal flex flex-col items-center text-center max-w-2xl mx-auto mb-space-lg">
             <span className="font-label-sm text-label-sm uppercase tracking-widest text-secondary bg-banner-gold/25 border border-banner-gold/50 px-space-md py-1 rounded-full shadow-sm mb-space-xs font-bold">
               Reviews
             </span>
@@ -333,7 +329,7 @@ export default function Home() {
           </p>
           <div className="flex flex-wrap justify-center gap-space-md mt-space-lg">
             <a
-              className="inline-flex items-center gap-2 px-space-lg py-3 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg shadow-md hover:bg-[#D32F23] hover:shadow-lg transition-all duration-200"
+              className="inline-flex items-center gap-2 px-space-lg py-3 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg shadow-md hover:bg-[#D32F23] hover:shadow-lg cc-press"
               href={SITE.reviewUrl}
               {...EXT}
             >

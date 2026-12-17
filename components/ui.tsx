@@ -69,7 +69,7 @@ export function SectionHeader({
   rule?: boolean;
 }) {
   return (
-    <div className="flex flex-col items-center text-center max-w-2xl mx-auto mb-space-lg">
+    <div className="reveal flex flex-col items-center text-center max-w-2xl mx-auto mb-space-lg">
       <Pill variant={variant} mb="mb-space-xs">
         {label}
       </Pill>
@@ -127,7 +127,7 @@ function A({ href, external, className, children }: { href: string; external?: b
 export function PrimaryButton({ href, children, icon, external, className = "" }: BtnProps) {
   return (
     <A
-      className={`inline-flex items-center gap-2 px-space-lg py-3 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg shadow-md hover:bg-[#D32F23] hover:shadow-lg transition-all duration-200 ${className}`}
+      className={`inline-flex items-center gap-2 px-space-lg py-3 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg shadow-md hover:bg-[#D32F23] hover:shadow-lg cc-press ${className}`}
       href={href}
       external={external}
     >
@@ -140,7 +140,7 @@ export function PrimaryButton({ href, children, icon, external, className = "" }
 export function SecondaryButton({ href, children, icon, external, className = "" }: BtnProps) {
   return (
     <A
-      className={`inline-flex items-center gap-2 px-space-lg py-3 rounded-lg bg-surface-container-lowest text-secondary border border-secondary/30 font-label-lg text-label-lg shadow-sm hover:bg-secondary/5 hover:border-secondary transition-all duration-200 ${className}`}
+      className={`inline-flex items-center gap-2 px-space-lg py-3 rounded-lg bg-surface-container-lowest text-secondary border border-secondary/30 font-label-lg text-label-lg shadow-sm hover:bg-secondary/5 hover:border-secondary cc-press ${className}`}
       href={href}
       external={external}
     >
@@ -169,7 +169,7 @@ export function PageHero({
     <section className="w-full bg-cream-bg py-space-lg lg:py-space-xl">
       <div className={CONTAINER}>
         <Breadcrumbs crumbs={crumbs} />
-        <div className="flex flex-col items-center text-center max-w-3xl mx-auto">
+        <div className="animate-in flex flex-col items-center text-center max-w-3xl mx-auto">
           <Pill>{label}</Pill>
           <h1 className="font-display-lg text-[34px] leading-[42px] sm:text-display-lg text-espresso-dark font-bold tracking-tight">{h1}</h1>
           {tagline && <p className="font-headline-md text-headline-md text-primary italic mt-2">{tagline}</p>}
@@ -315,7 +315,7 @@ export function Card({
   accent?: string;
 }) {
   // When linked, only the heading is the link; its ::after overlay stretches over the card so the whole card stays clickable.
-  const cls = `group relative bg-surface-container-lowest p-space-lg rounded-xl shadow-md border-t-4 ${accent} flex flex-col gap-space-sm hover:shadow-lg transition-all duration-300`;
+  const cls = `group relative bg-surface-container-lowest p-space-lg rounded-xl shadow-md border-t-4 ${accent} flex flex-col gap-space-sm hover:shadow-lg ${href ? "cc-lift" : "transition-shadow duration-300"}`;
   return (
     <div className={cls}>
       <div className="flex items-center gap-space-sm">

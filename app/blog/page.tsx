@@ -26,7 +26,7 @@ export default function BlogIndex() {
             {POSTS.map((p, i) => (
               <article
                 key={p.slug}
-                className={`group relative bg-surface-container-lowest rounded-xl shadow-md overflow-hidden border-t-4 ${i % 2 ? "border-secondary" : "border-primary"} flex flex-col hover:shadow-lg transition-all duration-300`}
+                className={`cc-lift group relative bg-surface-container-lowest rounded-xl shadow-md overflow-hidden border-t-4 ${i % 2 ? "border-secondary" : "border-primary"} flex flex-col hover:shadow-lg transition-all duration-300`}
               >
                 <div className="overflow-hidden">
                   <Image alt="" className="w-full h-52 object-cover transition-transform duration-500 group-hover:scale-105" src={p.img} width={400} height={208} />

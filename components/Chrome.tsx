@@ -153,7 +153,7 @@ export function Footer() {
 
 /** Call and Directions, always on screen on phones (under 768px). The body is padded so it never covers the footer. */
 export function MobileActionBar() {
-  const BTN = "flex-1 inline-flex items-center justify-center gap-2 py-3 rounded-lg font-label-lg text-label-lg font-bold shadow-sm";
+  const BTN = "cc-press flex-1 inline-flex items-center justify-center gap-2 py-3 rounded-lg font-label-lg text-label-lg font-bold shadow-sm";
   return (
     <nav
       aria-label="Quick actions"
