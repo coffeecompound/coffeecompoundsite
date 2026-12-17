@@ -3,10 +3,10 @@ import type { Review } from "@/components/ui";
 const P = { accent: "border-primary", avatar: "bg-primary text-on-primary" };
 const S = { accent: "border-secondary", avatar: "bg-secondary text-on-secondary" };
 
-// Real reviews only, never invented. Google reviews are quoted word for word from the public
-// Business Profile (copied December 11, 2026), with light spelling and capitalization fixes, shortened with "…" where noted,
-// and credited by first name and last initial (or the public display name).
-// All of them are shown in the Reviews section of the home page (/#reviews).
+// Google reviews only, never invented. Copied from the public Business Profile on December 11, 2026.
+// Known gaps (see OWNER_TODO.md): when copied they got light spelling fixes, three were shortened with "…", and names were
+// shortened to first name + initial ("Google reviewer" stands in for one name). Re-copy each one word for word with the
+// reviewer's exact display name. All of them are shown in the Reviews section of the home page (/#reviews).
 export const REVIEWS: Review[] = [
   {
     name: "Karina R.",
@@ -15,15 +15,15 @@ export const REVIEWS: Review[] = [
     ...P,
   },
   {
-    name: "Keepn it Fritzy",
-    role: "5★ Google review • Regular",
-    text: "This is the best coffee in town! I visit often and Yvette is always pleasant. … Breakfast sandwiches are simple and delicious not a microwave out of a package situation.",
-    ...S,
-  },
-  {
     name: "Taylor W.",
     role: "5★ Google review",
     text: "Got the opportunity to meet the owner, Yvette and let me tell you she is so sweet! She answered all my questions and made one of the best coffees i’ve had. New favorite coffee shop, they know what they’re doing!!",
+    ...S,
+  },
+  {
+    name: "Keepn it Fritzy",
+    role: "5★ Google review • Regular",
+    text: "This is the best coffee in town! I visit often and Yvette is always pleasant. … Breakfast sandwiches are simple and delicious not a microwave out of a package situation.",
     ...S,
   },
   {
@@ -38,7 +38,4 @@ export const REVIEWS: Review[] = [
     text: "Was visiting the city and walked past this great coffee shop! They have a drive thru and inside dining that feels like you're at home. The owner is a doll with terrific energy!",
     ...P,
   },
-  // Testimonials from the shop's previous website.
-  { name: "Joshua", role: "Ogden Traveler", text: "Awesome service and great atmosphere! I always try to visit this shop when I travel to ogden! Highly recommended.", ...S },
-  { name: "Nick", role: "Downtown Local", text: "Best coffee in ogden and I love the environment! The staff are great and always make me feel at home.", ...S },
 ];

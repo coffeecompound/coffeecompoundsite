@@ -12,7 +12,7 @@ export const metadata = pageMeta({
   path: "/drive-thru/",
   title: "Drive-Thru Coffee in Downtown Ogden | The Coffee Compound",
   description:
-    "Drive-thru coffee in downtown Ogden, Utah at 2417 Grant Ave. Fair trade espresso, frozen hot chocolate and hot bagel breakfast sandwiches, no parking needed. Open Mon–Sat.",
+    "Drive-thru coffee in downtown Ogden at 2417 Grant Ave: fair trade espresso, frozen hot chocolate and hot bagel breakfast sandwiches. No parking needed.",
   image: IMG.barista,
 });
 
@@ -40,10 +40,10 @@ const STEPS = [
 ];
 
 const FAVORITES = [
-  ["Americano", "Bold, smooth, and a regular favorite.", "/menu/coffee-espresso/"],
-  ["Chai Chiller", "Blended iced chai for warm Ogden afternoons.", "/menu/frozen-drinks/"],
-  ["Frozen Hot Chocolate", "Homemade, topped with scratch whipped cream.", "/menu/frozen-drinks/"],
-  ["Bagel Breakfast Sandwich", "Hot breakfast you can eat on the way to work.", "/menu/food-pastries/"],
+  ["Americano", "Bold, smooth, and a regular favorite.", "/menu/#americano"],
+  ["Chai Chiller", "Blended iced chai for warm Ogden afternoons.", "/menu/#chai-chiller"],
+  ["Frozen Hot Chocolate", "Homemade, topped with scratch whipped cream.", "/menu/frozen-hot-chocolate/"],
+  ["Bagel Breakfast Sandwich", "Hot breakfast you can eat on the way to work.", "/menu/#bagel-breakfast-sandwich"],
 ];
 
 export default function DriveThruPage() {
@@ -59,11 +59,11 @@ export default function DriveThruPage() {
       <section className="w-full bg-surface-container py-space-xl border-y border-outline-variant/50">
         <div className={CONTAINER}>
           <SectionHeader label="Fast & Friendly" title="HOW IT WORKS" />
-          <ol className="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+          <ol className="list-none grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
             {STEPS.map((s, i) => (
               <li key={s.title} className={`bg-surface-container-lowest p-space-lg rounded-xl shadow-md border-t-4 ${i === 1 ? "border-secondary" : "border-primary"} flex flex-col gap-space-sm`}>
                 <div className="flex items-center gap-space-sm">
-                  <span className="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold font-headline-sm shadow-sm">{i + 1}</span>
+                  <span aria-hidden="true" className="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold font-headline-sm shadow-sm">{i + 1}</span>
                   <Icon name={s.icon} className="text-headline-md text-secondary" />
                 </div>
                 <h3 className="font-headline-sm text-headline-sm text-espresso-dark font-bold">{s.title}</h3>

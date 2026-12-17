@@ -1,15 +1,29 @@
 import { SITE } from "@/lib/site";
-import { DECAF_NOTE, MILKS, type MenuItem } from "@/content/menu";
+import { DECAF_NOTE, ITEM_PAGES, MILKS, itemId, type MenuItem } from "@/content/menu";
+import Link from "next/link";
 import { MENU_PHOTOS } from "@/content/menu-photos";
 import { ProductArt } from "./ProductArt";
 import { Icon } from "./ui";
 
-export function MenuGrid({ items, narrow, pair, eager }: { items: MenuItem[]; narrow?: boolean; pair?: boolean; eager?: boolean }) {
+/** `anchors` gives each card an id (e.g. #cafe-mocha). Set it only on the one grid per page that lists every item. */
+export function MenuGrid({
+  items,
+  narrow,
+  pair,
+  eager,
+  anchors,
+}: {
+  items: MenuItem[];
+  narrow?: boolean;
+  pair?: boolean;
+  eager?: boolean;
+  anchors?: boolean;
+}) {
   const wide = pair ? "max-w-3xl mx-auto" : narrow ? "xl:grid-cols-3" : "lg:grid-cols-3";
   return (
     <ul className={`grid grid-cols-1 sm:grid-cols-2 ${wide} gap-space-md`}>
       {items.map((it) => (
-        <li key={it.name} className="bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/50 flex flex-col overflow-hidden">
+        <li key={it.name} id={anchors ? itemId(it.name) : undefined} className="scroll-mt-28 bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/50 flex flex-col overflow-hidden">
           <div className="bg-white border-b border-outline-variant/40">
             {MENU_PHOTOS[it.name] ? (
               // eslint-disable-next-line @next/next/no-img-element
@@ -35,7 +49,12 @@ export function MenuGrid({ items, narrow, pair, eager }: { items: MenuItem[]; na
               </span>
             </div>
             <p className="font-body-sm text-body-sm text-on-surface-variant">{it.desc}</p>
-            {(it.sizes || it.price) && (
+            {ITEM_PAGES[it.name] && (
+              <Link className="font-label-md text-label-md font-bold text-primary hover:text-secondary" href={ITEM_PAGES[it.name]}>
+                How we make it →
+              </Link>
+            )}
+            {it.sizes || it.price ? (
               <dl className="mt-auto pt-2 flex flex-wrap gap-2">
                 {(it.sizes ?? [{ size: "Each", price: it.price! }]).map((z) => (
                   <div key={z.size} className="flex items-baseline gap-1 bg-secondary-container/60 border border-secondary/15 rounded-lg px-2 py-1">
@@ -44,6 +63,8 @@ export function MenuGrid({ items, narrow, pair, eager }: { items: MenuItem[]; na
                   </div>
                 ))}
               </dl>
+            ) : (
+              <p className="mt-auto pt-2 font-label-md text-label-md text-on-surface-variant italic">Price: ask at the counter</p>
             )}
           </div>
         </li>

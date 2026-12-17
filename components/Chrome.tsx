@@ -44,7 +44,7 @@ export function Ticker() {
 }
 
 const SOC =
-  "w-9 h-9 rounded-full bg-surface-container-lowest text-secondary flex items-center justify-center hover:bg-primary hover:text-white transition-all shadow-sm";
+  "inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-lowest text-secondary hover:bg-primary hover:text-white transition-all shadow-sm";
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -66,9 +66,8 @@ export function Footer() {
               {[
                 ["/menu/", "Menu"],
                 ["/drive-thru/", "Drive-Thru"],
-                ["/visit/", "Visit"],
+                ["/visit/", "Visit & Parking"],
                 ["/conference-room/", "Conference Room"],
-                ["/events/", "Events"],
                 ["/blog/", "Local Guides"],
               ].map(([href, label]) => (
                 <li key={href}>
@@ -111,20 +110,24 @@ export function Footer() {
           <div className="flex flex-col gap-space-sm">
             <span className="font-headline-sm text-headline-sm text-secondary font-bold">Gather With Us</span>
             <p className="font-body-sm text-body-sm text-on-surface-variant">Follow along for daily specials, seasonal drinks, and downtown happenings.</p>
-            <div className="flex items-center gap-space-sm text-on-surface-variant">
-              <a aria-label="The Coffee Compound on Facebook" className={SOC} href={SITE.social.facebook} {...EXT}>
-                <Icon name="share" className="text-body-md" />
-              </a>
-              <a aria-label="Review us on Google" className={SOC} href={SITE.reviewUrl} {...EXT}>
-                <Icon name="star" className="text-body-md" />
-              </a>
-              <a aria-label="Email The Coffee Compound" className={SOC} href={`mailto:${SITE.email}`}>
-                <Icon name="mail" className="text-body-md" />
-              </a>
-              <a aria-label="Call The Coffee Compound" className={SOC} href={SITE.phoneHref}>
-                <Icon name="call" className="text-body-md" />
-              </a>
-            </div>
+            <ul className="flex flex-wrap gap-2 font-label-md text-label-md">
+              {(
+                [
+                  ["Facebook", SITE.social.facebook, "share", true],
+                  ["Google", SITE.googleProfile, "star", true],
+                  ["Yelp", SITE.social.yelp, "rate_review", true],
+                  ["Email", `mailto:${SITE.email}`, "mail", false],
+                  ["Call", SITE.phoneHref, "call", false],
+                ] as const
+              ).map(([label, href, icon, ext]) => (
+                <li key={label}>
+                  <a className={SOC} href={href} {...(ext ? EXT : {})}>
+                    <Icon name={icon} className="text-body-md" />
+                    {label}
+                  </a>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
         <div className="pt-space-md border-t border-outline-variant/60 flex flex-col sm:flex-row items-center justify-between gap-space-sm">

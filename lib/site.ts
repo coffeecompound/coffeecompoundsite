@@ -74,7 +74,6 @@ export const IMG = {
   nook: "/assets/img/nook.jpg",
   bagel: "/assets/img/bagel.jpg",
   beans: "/assets/img/beans.jpg",
-  owners: "/assets/img/owners.jpg",
   map: "/assets/img/map.png",
 } as const;
 
@@ -83,8 +82,7 @@ export const NAV = [
   { path: "/menu/", label: "Menu" },
   { path: "/drive-thru/", label: "Drive-Thru" },
   { path: "/about/", label: "About" },
-  { path: "/#reviews", label: "Reviews" },
-  { path: "/events/", label: "Events" },
-  { path: "/blog/", label: "Blog" },
+  { path: "/visit/", label: "Visit & Parking" },
+  { path: "/blog/", label: "Local Guides" },
   { path: "/contact/", label: "Contact" },
 ];

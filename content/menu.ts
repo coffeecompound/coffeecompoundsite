@@ -17,7 +17,6 @@ export type MenuSection = {
   intro: string;
   items: MenuItem[];
   faqs: Faq[];
-  seo: { title: string; description: string; h1: string; tagline: string };
 };
 
 // Milk and decaf options, from the owners (December 2026). Plant milks cost extra; the others don't.
@@ -64,14 +63,14 @@ export const MENU: MenuSection[] = [
         art: drink({ liquid: "#3D2214", steam: true }),
       },
       {
-        name: "Café Mocha",
+        name: "Cafe Mocha",
         desc: "Espresso, chocolate and steamed milk, finished with our scratch whipped cream.",
         tag: "Sweet",
         sizes: sizes("$4.50", "$5.00", "$5.50"),
         art: drink({ liquid: "#5A2E1A", whip: true, drizzle: COCOA, steam: true }),
       },
       {
-        name: "Café Au Lait",
+        name: "Cafe Au Lait",
         desc: "Fresh-brewed coffee topped with steamed milk.",
         tag: "Classic",
         sizes: STANDARD,
@@ -130,6 +129,13 @@ export const MENU: MenuSection[] = [
         art: drink({ liquid: "#4A2A18", ice: true, straw: "#E6392D" }),
       },
       {
+        name: "Iced Mocha",
+        desc: "Espresso, chocolate and cold milk over ice, finished with whipped cream.",
+        tag: "Iced",
+        sizes: STANDARD,
+        art: drink({ liquid: "#5A2E1A", ice: true, whip: true, drizzle: COCOA, straw: "#E6392D" }),
+      },
+      {
         name: "Cold Brew",
         desc: "Slow-steeped for a smooth, low-acid cup served over ice.",
         tag: "Iced",
@@ -153,13 +159,6 @@ export const MENU: MenuSection[] = [
       { q: "Do you have dairy-free milk?", a: "Yes. Swap in oat, almond or soy milk for $1.00 extra. We also have whole, skim and half and half." },
       { q: "Can I order espresso through the drive-thru?", a: 'Yes. Everything on the coffee menu is available at our <a href="/drive-thru/">drive-thru window</a> on Grant Avenue.' },
     ],
-    seo: {
-      title: "Coffee & Espresso in Downtown Ogden | The Coffee Compound",
-      description:
-        "Fair trade espresso, daily brew, Americanos, lattes, breves, cold brew and cappuccinos from a 4th-generation Utah roaster. Downtown Ogden cafe and drive-thru at 2417 Grant Ave.",
-      h1: "Coffee & Espresso in Downtown Ogden",
-      tagline: "Fair trade Arabica from a 4th-generation Utah roaster",
-    },
   },
   {
     slug: "non-coffee",
@@ -226,13 +225,6 @@ export const MENU: MenuSection[] = [
         sizes: STANDARD,
         art: drink({ liquid: "#9C4F1C", ice: true, straw: "#E6392D", fruit: "lemon" }),
       },
-      {
-        name: "Iced Mocha",
-        desc: "Espresso, chocolate and cold milk over ice, finished with whipped cream.",
-        tag: "Iced",
-        sizes: STANDARD,
-        art: drink({ liquid: "#5A2E1A", ice: true, whip: true, drizzle: COCOA, straw: "#E6392D" }),
-      },
     ],
     faqs: [
       { q: "Do you have drinks for kids or non-coffee drinkers?", a: "Yes. Steamers, chocolate milk, Italian sodas and our frozen hot chocolate are all popular with guests who skip coffee." },
@@ -240,13 +232,6 @@ export const MENU: MenuSection[] = [
       { q: "Is your chai available iced?", a: "Yes. Order it hot, iced, or blended as a frozen chai." },
       { q: "Can I get a chai latte or steamer with oat or almond milk?", a: "Yes. Oat, almond and soy milk are $1.00 extra in any drink. Whole, skim and half and half are also available." },
     ],
-    seo: {
-      title: "Chai Lattes, Italian Sodas & Tea in Ogden | The Coffee Compound",
-      description:
-        "Chai tea lattes, dirty chai, steamers, chocolate milk, Italian sodas, Italian cream sodas and iced tea at The Coffee Compound, 2417 Grant Ave in downtown Ogden.",
-      h1: "Chai, Tea & Italian Sodas in Ogden",
-      tagline: "Something for everyone who skips the coffee",
-    },
   },
   {
     slug: "frozen-drinks",
@@ -317,13 +302,6 @@ export const MENU: MenuSection[] = [
       { q: "Is your whipped cream really homemade?", a: "Yes. We whip our cream from scratch in the shop instead of using pre-made or canned cream." },
       { q: "What's a chai chiller?", a: "It's our frozen chai: spiced chai blended ice cold. Add a shot of espresso and it becomes a frozen dirty chai." },
     ],
-    seo: {
-      title: "Frozen Hot Chocolate & Frozen Drinks in Ogden, UT | The Coffee Compound",
-      description:
-        "Homemade frozen hot chocolate with scratch whipped cream, plus frozen chai, frozen mochas, smoothies and Italian sodas. The Coffee Compound, 2417 Grant Ave in downtown Ogden, inside or at the drive-thru.",
-      h1: "Frozen Hot Chocolate in Ogden",
-      tagline: "Homemade chocolate. Scratch whipped cream.",
-    },
   },
   {
     slug: "food-pastries",
@@ -370,7 +348,7 @@ export const MENU: MenuSection[] = [
         art: { kind: "bagel", dough: "#D9A25F", cheese: "#F2C14E", bits: [flakes("#3E8E41", 24), flakes("#7BBF4A", 12)] },
       },
       {
-        name: "Multi Grain Bagel",
+        name: "Multigrain Bagel",
         desc: "Hearty dough packed with grains and seeds.",
         tag: "Bagel",
         price: "$2.25",
@@ -389,14 +367,14 @@ export const MENU: MenuSection[] = [
       {
         name: "Gluten-Free Plain Bagel",
         desc: "A gluten-free take on the classic plain bagel.",
-        tag: "Gluten Free",
+        tag: "Gluten-Free",
         price: "$2.25",
         art: { kind: "bagel", dough: "#E2B474", small: true },
       },
       {
         name: "Gluten-Free Whole Grain Bagel",
         desc: "Gluten-free and full of whole grains.",
-        tag: "Gluten Free",
+        tag: "Gluten-Free",
         price: "$2.25",
         art: { kind: "bagel", dough: "#B9844C", small: true, bits: [flakes("#E8D3A6", 20), seeds("#5A3A1A", 16)] },
       },
@@ -428,14 +406,14 @@ export const MENU: MenuSection[] = [
       {
         name: "Gluten-Free Blueberry Muffin",
         desc: "A gluten-free muffin full of blueberries.",
-        tag: "Gluten Free",
+        tag: "Gluten-Free",
         price: "$2.25",
         art: { kind: "muffin", top: "#E8C07E", liner: "#3E8E41", bits: [chunks("#3B3F8C", 16)] },
       },
       {
         name: "Gluten-Free Chocolate Muffin",
         desc: "A rich gluten-free chocolate muffin.",
-        tag: "Gluten Free",
+        tag: "Gluten-Free",
         price: "$2.25",
         art: { kind: "muffin", top: "#5A2E1A", liner: "#3E8E41", bits: [chunks("#2A120A", 12)] },
       },
@@ -447,7 +425,7 @@ export const MENU: MenuSection[] = [
       },
       {
         q: "What bagels does The Coffee Compound have?",
-        a: "Asiago cheese, blueberry, cinnamon raisin, everything, jalapeño, multi grain, onion, plain, sesame seed and super berry, plus gluten-free plain and whole grain.",
+        a: "Asiago cheese, blueberry, cinnamon raisin, everything, jalapeño, multigrain, onion, plain, sesame seed and super berry, plus gluten-free plain and whole grain.",
       },
       { q: "Do you have gluten-free options?", a: "Yes. We carry gluten-free plain and whole grain bagels and gluten-free blueberry or chocolate muffins, each $2.25 plus tax." },
       { q: "Can I order food at the drive-thru?", a: "Yes. Bagels and muffins are available at the drive-thru while they last." },
@@ -456,15 +434,16 @@ export const MENU: MenuSection[] = [
         a: `Ask us about coffee and pastries for meetings or our conference room. <a href="/contact/">Send us a note</a> or call ${SITE.phone}.`,
       },
     ],
-    seo: {
-      title: "Breakfast Sandwiches, Bagels & Muffins in Downtown Ogden | The Coffee Compound",
-      description:
-        "Hot bagel breakfast sandwiches, ten bagel flavors including Asiago and jalapeño, danishes, fresh muffins and gluten-free options at The Coffee Compound in downtown Ogden. Inside or at the drive-thru.",
-      h1: "Breakfast Sandwiches, Bagels & Muffins",
-      tagline: "Ten bagel flavors, fresh muffins and gluten-free options",
-    },
   },
 ];
+
+/** Anchor id for a menu item, e.g. "Jalapeño Bagel" -> "jalapeno-bagel", so pages and posts can link to /menu/#cafe-au-lait. */
+export const itemId = (name: string) =>
+  name.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
+/** Items with their own page; everything else links to its anchor on /menu/. */
+export const ITEM_PAGES: Record<string, string> = { "Frozen Hot Chocolate": "/menu/frozen-hot-chocolate/" };
+export const itemUrl = (name: string) => ITEM_PAGES[name] ?? `/menu/#${itemId(name)}`;
 
 const num = (p: string) => p.replace(/[^0-9.]/g, "");
 
@@ -481,7 +460,7 @@ export function menuSchema(sections: MenuSection[], path: string) {
     hasMenuSection: sections.map((s) => ({
       "@type": "MenuSection",
       name: s.name,
-      url: `${SITE.url}/menu/${s.slug}/`,
+      url: `${SITE.url}/menu/#${s.slug}`,
       hasMenuItem: s.items.map((i) => {
         const offers = i.sizes
           ? i.sizes.map((z) => ({ "@type": "Offer", name: z.size, price: num(z.price), priceCurrency: "USD" }))
@@ -492,6 +471,7 @@ export function menuSchema(sections: MenuSection[], path: string) {
         return {
           "@type": "MenuItem",
           name: i.name,
+          url: `${SITE.url}${itemUrl(i.name)}`,
           description: i.desc,
           ...(photo && { image: `${SITE.url}/assets/menu/${photo.file}` }),
           ...(offers && { offers }),

@@ -1,5 +1,4 @@
 import type { MetadataRoute } from "next";
-import { MENU } from "@/content/menu";
 import { POSTS, PUBLISHED } from "@/content/posts";
 import { SITE } from "@/lib/site";
 
@@ -11,12 +10,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     page("/", 1),
     page("/menu/", 0.9),
-    ...MENU.map((s) => page(`/menu/${s.slug}/`, 0.8)),
+    page("/menu/frozen-hot-chocolate/", 0.8),
     page("/drive-thru/", 0.9),
     page("/visit/", 0.9),
     page("/conference-room/", 0.8),
     page("/about/", 0.7),
-    page("/events/", 0.6),
     page("/contact/", 0.6),
     page("/blog/", 0.6),
     ...POSTS.map((p) => page(`/blog/${p.slug}/`, 0.6, p.published ?? PUBLISHED)),

@@ -37,7 +37,7 @@ export default async function PostPage({ params }: Props) {
   const date = p.published ?? PUBLISHED;
   const crumbs: Crumb[] = [
     { path: "/", label: "Home" },
-    { path: "/blog/", label: "Blog" },
+    { path: "/blog/", label: "Local Guides" },
     { path: `/blog/${p.slug}/`, label: p.title },
   ];
   const others = POSTS.filter((o) => o.slug !== p.slug);

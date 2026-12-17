@@ -287,7 +287,7 @@ export function VisitBand({ heading = "Come See Us on Grant Avenue", bg = "bg-su
                 Get Directions
               </PrimaryButton>
               <SecondaryButton href="/visit/" icon="local_parking">
-                Parking &amp; Visit Info
+                Visit &amp; Parking
               </SecondaryButton>
             </div>
           </div>
@@ -314,32 +314,34 @@ export function Card({
   href?: string;
   accent?: string;
 }) {
-  const cls = `group bg-surface-container-lowest p-space-lg rounded-xl shadow-md border-t-4 ${accent} flex flex-col gap-space-sm hover:shadow-lg transition-all duration-300`;
-  const inner = (
-    <>
+  // When linked, only the heading is the link; its ::after overlay stretches over the card so the whole card stays clickable.
+  const cls = `group relative bg-surface-container-lowest p-space-lg rounded-xl shadow-md border-t-4 ${accent} flex flex-col gap-space-sm hover:shadow-lg transition-all duration-300`;
+  return (
+    <div className={cls}>
       <div className="flex items-center gap-space-sm">
         {icon && (
           <div className="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-secondary flex-shrink-0">
             <Icon name={icon} className="text-headline-sm" />
           </div>
         )}
-        <h3 className="font-headline-sm text-headline-sm text-espresso-dark font-bold">{title}</h3>
+        <h3 className="font-headline-sm text-headline-sm text-espresso-dark font-bold">
+          {href ? (
+            <Link className="after:absolute after:inset-0 after:rounded-xl group-hover:text-primary focus:outline-none focus-visible:underline" href={href}>
+              {title}
+            </Link>
+          ) : (
+            title
+          )}
+        </h3>
       </div>
       <p className="font-body-md text-body-md text-on-surface-variant leading-relaxed">{body}</p>
       {href && (
-        <span className="mt-auto inline-flex items-center gap-1 text-primary font-label-md text-label-md font-bold group-hover:text-secondary">
+        <span aria-hidden="true" className="mt-auto inline-flex items-center gap-1 text-primary font-label-md text-label-md font-bold group-hover:text-secondary">
           Read more
           <Icon name="arrow_forward" className="text-sm" />
         </span>
       )}
-    </>
-  );
-  return href ? (
-    <Link className={cls} href={href}>
-      {inner}
-    </Link>
-  ) : (
-    <div className={cls}>{inner}</div>
+    </div>
   );
 }
 

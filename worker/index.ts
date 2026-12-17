@@ -34,8 +34,8 @@ export default {
     }
 
     const res = await env.ASSETS.fetch(request);
-    if (!offCanonical) return res;
-    // Preview copy (workers.dev): serve it, but tell search engines not to index it.
+    if (!url.hostname.endsWith(".workers.dev")) return res;
+    // Preview copy (*.workers.dev only): serve it, but tell search engines not to index it.
     const out = new Response(res.body, res);
     out.headers.set("X-Robots-Tag", "noindex, nofollow");
     return out;

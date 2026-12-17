@@ -11,7 +11,7 @@ export const metadata = pageMeta({
   title: "The Coffee Compound | Coffee Shop & Drive-Thru in Downtown Ogden, UT",
   ogTitle: "The Coffee Compound — Downtown Ogden Coffee & Drive-Thru",
   description:
-    "Independent coffee shop and drive-thru at 2417 Grant Ave in downtown Ogden, Utah, near Historic 25th Street. Fair trade espresso, frozen hot chocolate, bagel sandwiches, free Wi-Fi.",
+    "Coffee shop and drive-thru at 2417 Grant Ave in downtown Ogden, near Historic 25th Street. Fair trade espresso, frozen hot chocolate and free Wi-Fi.",
 });
 
 const TILE = "relative group overflow-hidden rounded-lg shadow-sm bg-surface-container-high border border-outline-variant/40";
@@ -95,13 +95,13 @@ export default function Home() {
               <h2 className="font-headline-sm text-headline-sm text-espresso-dark font-bold">Welcome to Downtown Ogden</h2>
               <p className="font-body-md text-body-md text-on-surface-variant mt-2 leading-relaxed">
                 The Coffee Compound is located in downtown Ogden, UT at 2417 Grant Avenue, a block from Historic 25th Street. Whether you are meeting
-                with friends, needing a little “me time”, or searching for a conference room, come in and see Yvette at the Coffee Compound! Our
-                Baristas are family that care about making you feel comfortable and satisfied with your drinks. No matter which Barista makes your
-                drink, it will always be the same.
+                with friends, needing a little “me time”, or searching for a conference room, come in and see Yvette at the Coffee Compound! Pull up
+                a chair, use our free Wi-Fi, and stay awhile. Our baristas are family who care about making you feel comfortable and satisfied with
+                your drinks. No matter which barista makes your drink, it will always be the same.
               </p>
             </div>
             <div className="flex flex-col items-center md:items-end flex-shrink-0 gap-1 bg-surface-container-low px-4 py-3 rounded-lg border border-outline-variant/60">
-              <span className="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">Sanctuary On Grant</span>
+              <span className="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">Sanctuary On Grant</span>{" "}
               <span className="font-headline-sm text-headline-sm text-primary font-bold">2417 Grant Ave</span>
             </div>
           </div>
@@ -185,7 +185,7 @@ export default function Home() {
               <div className="relative rounded-xl overflow-hidden shadow-md group border-2 border-secondary/20">
                 <Image className="w-full h-72 object-cover transition-transform duration-500 group-hover:scale-105" alt="Fair trade Arabica coffee beans" src={IMG.beans} width={600} height={288} />
                 <div className="absolute inset-0 bg-gradient-to-t from-secondary-dark/90 via-secondary-dark/30 to-transparent flex flex-col justify-end p-space-md">
-                  <span className="text-banner-gold font-label-sm text-label-sm uppercase tracking-widest font-bold">Sourced with Purpose</span>
+                  <span className="text-banner-gold font-label-sm text-label-sm uppercase tracking-widest font-bold">Sourced with Purpose</span>{" "}
                   <span className="text-surface-container-lowest font-headline-sm text-headline-sm font-bold">100% Arabica Fair Trade Beans</span>
                 </div>
               </div>
@@ -197,7 +197,7 @@ export default function Home() {
                   <h3 className="font-headline-sm text-headline-sm text-espresso-dark font-bold text-base">Water Decaffeinated</h3>
                   <p className="font-body-sm text-body-sm text-on-surface-variant">
                     Our decaf is decaffeinated with water, so you get a full-flavored cup any time of day.{" "}
-                    <Link className="text-primary font-bold hover:text-secondary" href="/menu/coffee-espresso/">
+                    <Link className="text-primary font-bold hover:text-secondary" href="/menu/#coffee-espresso">
                       See our coffee menu
                     </Link>
                     .
@@ -209,23 +209,20 @@ export default function Home() {
         </div>
       </section>
 
-      {/* -About The Owners- Vignette Section */}
+      {/* About the Owners */}
       <section className="w-full bg-cream-bg py-space-xl">
         <div className="max-w-[1240px] mx-auto px-margin lg:px-margin-lg">
           <div className="bg-secondary-dark text-surface-container-lowest rounded-xl shadow-xl overflow-hidden border-2 border-secondary">
             <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
-              <div className="lg:col-span-5 relative min-h-[320px]">
-                <Image className="object-cover" alt="Inside The Coffee Compound on Grant Avenue in Ogden" src={IMG.owners} fill sizes="(min-width: 1024px) 40vw, 100vw" />
-                <div className="absolute inset-0 bg-gradient-to-r from-transparent to-secondary-dark/60 lg:block hidden" />
-              </div>
-              <div className="lg:col-span-7 p-space-lg lg:p-space-xl flex flex-col justify-center">
+              {/* No owners photo until Yvette and Tony send a real one (see OWNER_TODO.md). */}
+              <div className="lg:col-span-12 max-w-4xl p-space-lg lg:p-space-xl flex flex-col justify-center">
                 <span className="font-label-sm text-label-sm uppercase tracking-widest text-banner-gold font-bold">Locally Owned &amp; Operated</span>
-                <h2 className="font-headline-lg text-headline-lg text-surface-container-lowest font-bold mt-1">-About The Owners-</h2>
+                <h2 className="font-headline-lg text-headline-lg text-surface-container-lowest font-bold mt-1">About the Owners</h2>
                 <div className="w-12 h-1 bg-primary rounded-full my-space-sm" />
                 <p className="font-body-lg text-body-lg text-surface-container-low leading-relaxed mt-space-xs">
-                  The Coffee Compound is an independent coffee shop locally owned by Yvette Torres (a food service industry veteran) and her husband,
-                  Tony (a former Air Force Academy graduate and Air Force helicopter pilot). The name “The Coffee Compound” originates from a humorous
-                  tongue and cheek side of polygamy. It is well known that polygamist live in compounds. The motto “When One Cup Isn&apos;t Enough”
+                  The Coffee Compound is an independent coffee shop locally owned by Yvette Torres (a longtime food service pro) and her husband,
+                  Tony (an Air Force Academy graduate, former Air Force helicopter pilot and military veteran). The name “The Coffee Compound” originates
+                  from a humorous, tongue-in-cheek side of polygamy. It is well known that polygamists live in compounds. The motto “When One Cup Isn&apos;t Enough”
                   should be self-explanatory.
                 </p>
                 <div className="flex flex-wrap items-center gap-space-lg mt-space-md pt-space-sm border-t border-secondary">
@@ -275,10 +272,10 @@ export default function Home() {
                 <span className="font-label-sm text-label-sm text-surface-container-low uppercase">In-Store Roster</span>
               </div>
               {[
-                ["Frozen Hot Chocolate", "Fan Favorite", "/menu/frozen-drinks/"],
-                ["Chai Chiller", "Blended", "/menu/frozen-drinks/"],
-                ["Americano & Organic Drip", "Fair Trade", "/menu/coffee-espresso/"],
-                ["Bagel Breakfast Sandwich", "Made Hot", "/menu/food-pastries/"],
+                ["Frozen Hot Chocolate", "Fan Favorite", "/menu/frozen-hot-chocolate/"],
+                ["Chai Chiller", "Blended", "/menu/#chai-chiller"],
+                ["Americano & Organic Drip", "Fair Trade", "/menu/#coffee-espresso"],
+                ["Bagel Breakfast Sandwich", "Made Hot", "/menu/#bagel-breakfast-sandwich"],
               ].map(([n, t, h], i, arr) => (
                 <Link
                   key={n}
@@ -303,7 +300,7 @@ export default function Home() {
                 href="/conference-room/"
               >
                 <Icon name="chat" className="text-sm text-primary group-hover:text-white" />
-                Ask about our conference room &amp; catering
+                Ask about our conference room
               </Link>
             </div>
           </div>
@@ -326,6 +323,12 @@ export default function Home() {
               <ReviewCard key={r.name} r={r} />
             ))}
           </div>
+          <p className="text-center mt-space-md">
+            <a className="inline-flex items-center gap-1 text-secondary hover:text-primary font-label-lg text-label-lg font-bold underline underline-offset-4" href={SITE.googleProfile} {...EXT}>
+              Read on Google
+              <Icon name="open_in_new" className="text-sm" />
+            </a>
+          </p>
           <div className="flex flex-wrap justify-center gap-space-md mt-space-lg">
             <a
               className="inline-flex items-center gap-2 px-space-lg py-3 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg shadow-md hover:bg-[#D32F23] hover:shadow-lg transition-all duration-200"

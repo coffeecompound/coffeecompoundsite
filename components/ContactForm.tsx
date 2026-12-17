@@ -70,7 +70,6 @@ export default function ContactForm() {
           <select className={INPUT} id="contact-topic" name="topic" defaultValue="General question">
             <option>General question</option>
             <option>Conference room</option>
-            <option>Catering or large order</option>
             <option>Private gathering</option>
             <option>Feedback</option>
           </select>

@@ -13,8 +13,8 @@ export const metadata = pageMeta({
   path: "/about/",
   title: "Veteran-Owned Coffee Shop in Ogden | Meet Yvette & Tony Torres | The Coffee Compound",
   description:
-    "The Coffee Compound is a veteran- and woman-owned coffee shop in downtown Ogden, run by Yvette Torres and her husband Tony, an Air Force Academy graduate and former Air Force helicopter pilot.",
-  image: IMG.owners,
+    "Veteran- and woman-owned coffee shop in downtown Ogden, run by Yvette Torres and her husband Tony, an Air Force Academy grad and former helicopter pilot.",
+  image: IMG.logo,
 });
 
 export default function AboutPage() {
@@ -32,17 +32,14 @@ export default function AboutPage() {
         <div className={CONTAINER}>
           <div className="bg-secondary-dark text-surface-container-lowest rounded-xl shadow-xl overflow-hidden border-2 border-secondary">
             <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
-              <div className="lg:col-span-5 relative min-h-[320px]">
-                <Image alt="Inside The Coffee Compound on Grant Avenue in Ogden" className="object-cover" src={IMG.owners} fill sizes="(min-width: 1024px) 40vw, 100vw" priority />
-                <div className="absolute inset-0 bg-gradient-to-r from-transparent to-secondary-dark/60 lg:block hidden" />
-              </div>
-              <div className="lg:col-span-7 p-space-lg lg:p-space-xl flex flex-col justify-center">
+              {/* No owners photo until Yvette and Tony send a real one (see OWNER_TODO.md). */}
+              <div className="lg:col-span-12 max-w-4xl p-space-lg lg:p-space-xl flex flex-col justify-center">
                 <span className="font-label-sm text-label-sm uppercase tracking-widest text-banner-gold font-bold">Meet the Owners</span>
                 <h2 className="font-headline-lg text-headline-lg text-surface-container-lowest font-bold mt-1">Yvette &amp; Tony Torres</h2>
                 <div className="w-12 h-1 bg-primary rounded-full my-space-sm" />
                 <p className="font-body-lg text-body-lg text-surface-container-low leading-relaxed">
-                  The Coffee Compound is an independent coffee shop locally owned by Yvette Torres, a food service industry veteran, and her husband,
-                  Tony, a former Air Force Academy graduate and Air Force helicopter pilot.
+                  The Coffee Compound is an independent coffee shop locally owned by Yvette Torres, a longtime food service pro, and her husband,
+                  Tony, an Air Force Academy graduate, former Air Force helicopter pilot and military veteran.
                 </p>
                 <p className="font-body-lg text-body-lg text-surface-container-low leading-relaxed mt-space-sm">
                   Come in and you&apos;ll likely meet Yvette behind the counter. Guests say she remembers their order, suggests something new, and
@@ -91,7 +88,7 @@ export default function AboutPage() {
               <p className="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
                 The coffee is Arabica Fair Trade, and the organic is triple certified. The beans are air cooled, and the decaf is water decaffeinated.
               </p>
-              <Link className="self-start inline-flex items-center gap-2 text-primary hover:text-secondary font-label-md text-label-md font-bold" href="/menu/coffee-espresso/">
+              <Link className="self-start inline-flex items-center gap-2 text-primary hover:text-secondary font-label-md text-label-md font-bold" href="/menu/#coffee-espresso">
                 See our coffee &amp; espresso menu
                 <Icon name="arrow_forward" className="text-sm" />
               </Link>
@@ -99,7 +96,7 @@ export default function AboutPage() {
             <div className="lg:col-span-5 relative rounded-xl overflow-hidden shadow-md border-2 border-secondary/20">
               <Image alt="Fair trade Arabica coffee beans" className="w-full h-80 object-cover" src={IMG.beans} width={600} height={320} />
               <div className="absolute inset-0 bg-gradient-to-t from-secondary-dark/90 via-secondary-dark/30 to-transparent flex flex-col justify-end p-space-md">
-                <span className="text-banner-gold font-label-sm text-label-sm uppercase tracking-widest font-bold">Sourced with Purpose</span>
+                <span className="text-banner-gold font-label-sm text-label-sm uppercase tracking-widest font-bold">Sourced with Purpose</span>{" "}
                 <span className="text-surface-container-lowest font-headline-sm text-headline-sm font-bold">100% Arabica Fair Trade Beans</span>
               </div>
             </div>

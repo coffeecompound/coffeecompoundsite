@@ -64,12 +64,6 @@ export default function Header() {
             )}
           </nav>
           <div className="flex items-center gap-space-md flex-shrink-0">
-            <Link
-              className="hidden sm:inline-flex items-center justify-center px-space-lg py-2.5 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg shadow-[0_3px_10px_rgba(230,57,45,0.35)] hover:bg-[#D32F23] hover:shadow-[0_4px_14px_rgba(230,57,45,0.45)] transition-all duration-200"
-              href="/visit/"
-            >
-              Visit Us
-            </Link>
             <button
               aria-controls="mobile-nav"
               aria-expanded={open}
@@ -88,7 +82,7 @@ export default function Header() {
           id="mobile-nav"
         >
           <div className="max-w-[1240px] mx-auto px-margin py-space-sm flex flex-col gap-1">
-            {[...NAV, { path: "/visit/", label: "Visit & Parking" }, { path: "/conference-room/", label: "Conference Room" }].map((n) => {
+            {[...NAV, { path: "/conference-room/", label: "Conference Room" }].map((n) => {
               const active = isActive(pathname, n.path);
               return (
                 <Link

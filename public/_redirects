@@ -1,8 +1,20 @@
 # Old path from the previous site. Point the apex domain at www in Cloudflare (Rules > Redirect Rules).
 /home  /  301
-# Menu section renamed when frozen drinks got their own page.
-/menu/hot-chocolate/  /menu/frozen-drinks/  301
-/menu/hot-chocolate   /menu/frozen-drinks/  301
+# Menu sections were folded into the one menu page (each section has an anchor). The frozen drinks page
+# targeted "frozen hot chocolate", so it goes to that item's page.
+/menu/hot-chocolate/     /menu/frozen-hot-chocolate/  301
+/menu/hot-chocolate      /menu/frozen-hot-chocolate/  301
+/menu/frozen-drinks/     /menu/frozen-hot-chocolate/  301
+/menu/frozen-drinks      /menu/frozen-hot-chocolate/  301
+/menu/coffee-espresso/   /menu/#coffee-espresso  301
+/menu/coffee-espresso    /menu/#coffee-espresso  301
+/menu/non-coffee/        /menu/#non-coffee  301
+/menu/non-coffee         /menu/#non-coffee  301
+/menu/food-pastries/     /menu/#food-pastries  301
+/menu/food-pastries      /menu/#food-pastries  301
 # The Reviews page was folded into the home page.
 /reviews/  /#reviews  301
 /reviews   /#reviews  301
+# Events page removed until the shop runs its own events (the page is in git history if it comes back).
+/events/  /  301
+/events   /  301

@@ -13,7 +13,7 @@ export const metadata = pageMeta({
   path: "/conference-room/",
   title: "Conference Room & Meeting Space in Downtown Ogden | The Coffee Compound",
   description:
-    "Need a small meeting room in downtown Ogden? The Coffee Compound at 2417 Grant Ave has a conference room, free Wi-Fi, and coffee and pastries ready for your group. Call (801) 317-4880 to reserve.",
+    "Need a small meeting room in downtown Ogden? The Coffee Compound at 2417 Grant Ave has a conference room and free Wi-Fi. Call (801) 317-4880 to reserve it.",
   image: IMG.nook,
 });
 
@@ -26,8 +26,8 @@ const FAQS: Faq[] = [
   },
   { q: "How do I reserve the conference room?", a: `Call ${SITE.phone}, email ${SITE.email}, or use our <a href="/contact/">contact form</a> and pick "Conference room" as the topic.` },
   {
-    q: "Can you provide coffee and food for my meeting?",
-    a: 'Yes. We can have coffee, espresso drinks, bagels and muffins ready when your group arrives. See the <a href="/menu/">full menu with prices</a>.',
+    q: "Can we get coffee and food during the meeting?",
+    a: 'Yes. Guests can grab drinks, bagels and muffins from the counter any time during their meeting. See the <a href="/menu/">full menu with prices</a>.',
   },
   { q: "When is the conference room available?", a: `During cafe hours: ${hoursText}.` },
   { q: "Is there Wi-Fi?", a: "Yes, free Wi-Fi is available throughout the shop." },
@@ -39,21 +39,21 @@ export default function ConferenceRoomPage() {
       <PageHero
         label="Meet Downtown"
         h1="Conference Room in Downtown Ogden"
-        tagline="A room for your meeting, with coffee on hand"
-        sub="Small team meeting, client sit-down or interview? Book our conference room on Grant Avenue, a block from Historic 25th Street, and we'll have the coffee ready."
+        tagline="A room for your meeting, with coffee steps away"
+        sub="Small team meeting, client sit-down or interview? Book our conference room on Grant Avenue, a block from Historic 25th Street, and grab drinks from the counter whenever you need a refill."
         crumbs={crumbs}
         ctas={false}
       />
       <section className="w-full bg-surface-container py-space-xl border-y border-outline-variant/50">
         <div className={CONTAINER}>
-          <SectionHeader label="Why Meet Here" title="EVERYTHING YOUR MEETING NEEDS" />
+          <SectionHeader label="Why Meet Here" title="Room, Coffee & Wi-Fi" />
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
             <Card icon="groups" title="A Room of Your Own" body="A conference room for small meetings, right inside the shop." />
             <Card
               icon="coffee"
-              title="Coffee & Pastries"
+              title="Coffee at the Counter"
               accent="border-secondary"
-              body="Fair trade espresso, drip coffee, bagels and muffins, ready when your group arrives."
+              body="Step out to the counter for espresso, drip coffee, bagels and muffins whenever your group needs a break."
               href="/menu/"
             />
             <Card icon="laptop_mac" title="Free Wi-Fi" body="Bring laptops and get work done. Wi-Fi is free for guests." />
@@ -73,7 +73,7 @@ export default function ConferenceRoomPage() {
             <Icon name="edit_note" className="text-5xl text-banner-gold" />
             <h2 className="font-headline-lg text-headline-lg font-bold">Reserve the Room</h2>
             <p className="font-body-lg text-body-lg text-surface-container-low max-w-xl">
-              Tell us the day, the time and how many people are coming, and whether you&apos;d like coffee or food waiting. Yvette will confirm.
+              Tell us the day, the time and how many people are coming. Yvette will confirm.
             </p>
             <div className="flex flex-wrap justify-center gap-space-md mt-space-sm">
               <PrimaryButton href={SITE.phoneHref} icon="call">

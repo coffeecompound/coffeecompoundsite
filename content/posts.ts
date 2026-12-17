@@ -22,7 +22,7 @@ export const POSTS: Post[] = [
     title: "Coffee Near Historic 25th Street: A Local's Guide",
     metaTitle: "Coffee Near Historic 25th Street in Ogden",
     description:
-      "Looking for coffee near Historic 25th Street in Ogden? A local guide to grabbing a cup one block away on Grant Ave, plus what to see on 25th Street, Union Station and more.",
+      "Looking for coffee near Historic 25th Street in Ogden? Grab a cup one block away on Grant Ave, plus what to see on 25th Street and at Union Station.",
     img: IMG.patio,
     ic: "local_cafe",
     excerpt: "One block north of Ogden's most famous street, with a drive-thru. Here's how to fit great coffee into a 25th Street visit.",
@@ -35,11 +35,11 @@ export const POSTS: Post[] = [
 <li><strong>It's quick.</strong> Grab a drink at the window or inside, then walk to 25th Street in a couple of minutes.</li>
 <li><strong>It's local.</strong> We're an independent, veteran- and woman-owned shop, <a href="/about/">run by Yvette and Tony Torres</a>.</li>
 <li><strong>It's good coffee.</strong> Our fair trade Arabica comes from a 4th-generation Salt Lake City roaster, and our organic drip is triple certified.</li>
-<li><strong>There's something for non-coffee drinkers.</strong> Our <a href="/menu/frozen-drinks/">frozen hot chocolate with scratch whipped cream</a> is a favorite with kids and grown-ups alike.</li>
+<li><strong>There's something for non-coffee drinkers.</strong> Our <a href="/menu/frozen-hot-chocolate/">frozen hot chocolate with scratch whipped cream</a> is a favorite with kids and grown-ups alike.</li>
 </ul>
 
 <h2>What to order before exploring</h2>
-<p>If you're walking, an <a href="/menu/coffee-espresso/">Americano or latte</a> travels well. On hot summer days, the blended <strong>chai chiller</strong> is the move. Hungry? An <a href="/menu/food-pastries/">Asiago cheese bagel</a> will hold you over until lunch on 25th.</p>
+<p>If you're walking, an <a href="/menu/#coffee-espresso">Americano or latte</a> travels well. On hot summer days, the blended <strong>chai chiller</strong> is the move. Hungry? An <a href="/menu/#asiago-cheese-bagel">Asiago cheese bagel</a> will hold you over until lunch on 25th.</p>
 
 <h2>A simple 25th Street coffee walk</h2>
 <ol>
@@ -62,7 +62,7 @@ export const POSTS: Post[] = [
     title: "Best Places to Work Remotely in Downtown Ogden",
     metaTitle: "Best Places to Work Remotely in Downtown Ogden, UT",
     description:
-      "Where to work remotely in downtown Ogden: coffee shops with free Wi-Fi, a bookable conference room, and the public library. Tips for laptop-friendly etiquette and timing.",
+      "Where to work remotely in downtown Ogden: coffee shops with free Wi-Fi, a bookable conference room, the public library, and laptop etiquette tips.",
     img: IMG.nook,
     ic: "laptop_mac",
     excerpt: "Free Wi-Fi, a quiet table, and a conference room when you need one. A practical guide for laptop workers downtown.",
@@ -82,7 +82,7 @@ export const POSTS: Post[] = [
 <ul>
 <li><strong>Free Wi-Fi</strong> for guests.</li>
 <li><strong>A conference room</strong> you can ask about for meetings or focused work sessions. <a href="/contact/">Send us a note</a> or call ${SITE.phone}.</li>
-<li><strong>Fuel for the day:</strong> <a href="/menu/coffee-espresso/">espresso drinks and organic drip</a>, plus <a href="/menu/food-pastries/">bagels and muffins</a>.</li>
+<li><strong>Fuel for the day:</strong> <a href="/menu/#coffee-espresso">espresso drinks and organic drip</a>, plus <a href="/menu/#food-pastries">bagels and muffins</a>.</li>
 <li><strong>Hours:</strong> ${SITE.hours.filter((h) => h.open).map((h) => `${h.label} ${h.text}`).join(", ")}. We're a morning-and-early-afternoon spot, so plan to start your day with us.</li>
 </ul>
 
@@ -114,7 +114,7 @@ export const POSTS: Post[] = [
 <p>Ogden mornings are special. The Wasatch Mountains glow above town, 25th Street is quiet, and the day is full of possibility. Whether you're a local looking for a new routine or visiting for the weekend, here's how to make the most of a morning downtown.</p>
 
 <h2>1. Start with coffee on Grant Avenue</h2>
-<p>Begin at <strong>The Coffee Compound</strong>, ${SITE.streetLong}. We open at ${SITE.hours[0].text.split(" – ")[0]} on weekdays and ${SITE.hours[1].text.split(" – ")[0]} on Saturdays. Order a latte or <a href="/menu/frozen-drinks/">frozen hot chocolate</a> and an <a href="/menu/food-pastries/">Asiago cheese bagel</a>. In a hurry? Use the <a href="/drive-thru/">drive-thru</a>.</p>
+<p>Begin at <strong>The Coffee Compound</strong>, ${SITE.streetLong}. We open at ${SITE.hours[0].text.split(" – ")[0]} on weekdays and ${SITE.hours[1].text.split(" – ")[0]} on Saturdays. Order a latte or <a href="/menu/frozen-hot-chocolate/">frozen hot chocolate</a> and an <a href="/menu/#asiago-cheese-bagel">Asiago cheese bagel</a>. In a hurry? Use the <a href="/drive-thru/">drive-thru</a>.</p>
 
 <h2>2. Stroll Historic 25th Street</h2>
 <p>Walk one block south to 25th Street, Ogden's most famous block. Early in the day it's peaceful, and you can take in the historic architecture before the shops get busy. Read more in our <a href="/blog/coffee-near-historic-25th-street/">25th Street coffee guide</a>.</p>
@@ -129,7 +129,7 @@ export const POSTS: Post[] = [
 <p>Ogden is famous for how close the outdoors is to downtown. The Ogden River Parkway is great for an easy walk or bike ride, and trailheads along the east bench offer mountain hikes with big views. Bring your coffee in a travel mug.</p>
 
 <h2>6. Catch a show or an art walk later</h2>
-<p>If your morning turns into a full day, Peery's Egyptian Theater on Washington Boulevard hosts films and performances, and the <a href="/events/">First Friday Art Stroll</a> brings galleries to life on the first Friday evening of every month.</p>
+<p>If your morning turns into a full day, Peery's Egyptian Theater on Washington Boulevard hosts films and performances, and the <a href="https://www.visitogden.com/events/signature/first-friday-art-stroll/" rel="noopener" target="_blank">First Friday Art Stroll</a> brings galleries to life on the first Friday evening of every month.</p>
 
 <h2>A sample morning</h2>
 <ul>
@@ -145,7 +145,7 @@ export const POSTS: Post[] = [
     title: "Gluten-Free Bagels and Muffins in Downtown Ogden",
     metaTitle: "Gluten-Free Bagels & Muffins in Ogden, UT",
     description:
-      "Where to find gluten-free bagels and muffins in downtown Ogden. The Coffee Compound on Grant Ave carries gluten-free plain and whole grain bagels and blueberry or chocolate muffins, with a drive-thru.",
+      "Gluten-free bagels and muffins in downtown Ogden: plain and whole grain bagels plus blueberry or chocolate muffins at The Coffee Compound on Grant Ave.",
     img: IMG.pastries,
     ic: "bakery_dining",
     published: "2026-12-11",
@@ -160,10 +160,10 @@ export const POSTS: Post[] = [
 <li><strong>Gluten-free blueberry muffin:</strong> $2.25 plus tax</li>
 <li><strong>Gluten-free chocolate muffin:</strong> $2.25 plus tax</li>
 </ul>
-<p>See them with the rest of our breakfast on the <a href="/menu/food-pastries/">bagels and muffins menu</a>.</p>
+<p>See them with the rest of our breakfast on the <a href="/menu/#food-pastries">bagels and muffins menu</a>.</p>
 
 <h2>Pair it with a drink</h2>
-<p>Our <a href="/menu/coffee-espresso/">coffee and espresso drinks</a>, <a href="/menu/non-coffee/">chai lattes, steamers and Italian sodas</a>, and our signature <a href="/menu/frozen-drinks/">frozen hot chocolate</a> all go great with a gluten-free bagel or muffin.</p>
+<p>Our <a href="/menu/#coffee-espresso">coffee and espresso drinks</a>, <a href="/menu/#non-coffee">chai lattes, steamers and Italian sodas</a>, and our signature <a href="/menu/frozen-hot-chocolate/">frozen hot chocolate</a> all go great with a gluten-free bagel or muffin.</p>
 
 <h2>If you have celiac disease</h2>
 <p>Our gluten-free items share a kitchen with regular bagels and pastries. If you need to avoid cross-contact, tell us when you order and ask how we handle gluten-free items that day.</p>
@@ -177,7 +177,7 @@ export const POSTS: Post[] = [
     title: "Where to Get Breakfast in Downtown Ogden",
     metaTitle: "Breakfast in Downtown Ogden: Sandwiches, Bagels & Coffee",
     description:
-      "A quick guide to breakfast in downtown Ogden, Utah: hot bagel breakfast sandwiches, ten bagel flavors, danishes and muffins at The Coffee Compound on Grant Ave, with a drive-thru near 25th Street.",
+      "Breakfast in downtown Ogden: bagel breakfast sandwiches, ten bagel flavors, danishes and muffins at The Coffee Compound on Grant Ave, with a drive-thru.",
     img: IMG.bagel,
     ic: "wb_sunny",
     published: "2026-12-11",
@@ -189,13 +189,13 @@ export const POSTS: Post[] = [
 <p>Our breakfast sandwiches are made to order on a toasted bagel. Regulars point out they're the real thing, not a microwaved sandwich out of a package. Pick your bagel and we'll build it hot.</p>
 
 <h2>Ten bagel flavors</h2>
-<p>Asiago cheese, blueberry, cinnamon raisin, everything, jalapeño, multi grain, onion, plain, sesame seed and super berry, plus gluten-free plain and whole grain. Read more in our <a href="/blog/gluten-free-bagels-muffins-ogden/">gluten-free guide</a>.</p>
+<p>Asiago cheese, blueberry, cinnamon raisin, everything, jalapeño, multigrain, onion, plain, sesame seed and super berry, plus gluten-free plain and whole grain. Read more in our <a href="/blog/gluten-free-bagels-muffins-ogden/">gluten-free guide</a>.</p>
 
 <h2>Danishes and muffins</h2>
-<p>Something sweet? Our pastry case has danishes (guests love the blueberry and the caramel) and muffins in apple crumb, banana nut, blueberry, double chocolate, chocolate chip and poppy seed, plus seasonal flavors. The full list is on our <a href="/menu/food-pastries/">breakfast menu</a>.</p>
+<p>Something sweet? Our pastry case has danishes (guests love the blueberry and the caramel) and muffins in apple crumb, banana nut, blueberry, double chocolate, chocolate chip and poppy seed, plus seasonal flavors. The full list is on our <a href="/menu/#food-pastries">breakfast menu</a>.</p>
 
 <h2>Coffee to go with it</h2>
-<p>Pair breakfast with an <a href="/menu/coffee-espresso/">Americano, latte or daily brew</a> made with fair trade beans from a 4th-generation Utah roaster, or a <a href="/menu/non-coffee/">dirty chai</a>.</p>
+<p>Pair breakfast with an <a href="/menu/#coffee-espresso">Americano, latte or daily brew</a> made with fair trade beans from a 4th-generation Utah roaster, or a <a href="/menu/#dirty-chai">dirty chai</a>.</p>
 
 <h2>No time to sit down?</h2>
 <p>Breakfast is available at our <a href="/drive-thru/">drive-thru</a>, the easiest way to grab a hot sandwich on the way to work downtown. If you'd rather stay, we have comfortable seating and free Wi-Fi. Planning a meeting? <a href="/contact/">Ask about our conference room</a>.</p>
@@ -206,7 +206,7 @@ export const POSTS: Post[] = [
     title: "Kid-Friendly Drinks in Downtown Ogden",
     metaTitle: "Kid-Friendly Drinks & Treats in Downtown Ogden",
     description:
-      "Caffeine-free and kid-friendly drinks in downtown Ogden: frozen hot chocolate with scratch whipped cream, steamers, chocolate milk, Italian sodas and fruit smoothies at The Coffee Compound, plus nearby family stops.",
+      "Kid-friendly drinks in downtown Ogden: frozen hot chocolate, steamers, chocolate milk, Italian sodas and smoothies at The Coffee Compound on Grant Ave.",
     img: IMG.nook,
     ic: "icecream",
     published: "2026-12-11",
@@ -222,13 +222,13 @@ export const POSTS: Post[] = [
 <li><strong>Italian sodas and Italian cream sodas.</strong> Sparkling water and flavored syrup over ice. The cream soda version comes with whipped cream.</li>
 <li><strong>Fruit smoothies.</strong> Blended and caffeine-free. Ask which flavors we have today.</li>
 </ul>
-<p>See them all on our <a href="/menu/non-coffee/">non-coffee menu</a> and <a href="/menu/frozen-drinks/">frozen drinks menu</a>. Add a blueberry or chocolate chip muffin from the <a href="/menu/food-pastries/">pastry case</a> for a complete treat.</p>
+<p>See them all on our <a href="/menu/#non-coffee">non-coffee menu</a> and <a href="/menu/#frozen-drinks">frozen drinks menu</a>. Add a blueberry or chocolate chip muffin from the <a href="/menu/#food-pastries">pastry case</a> for a complete treat.</p>
 
 <h2>Easy with little ones</h2>
 <p>Our <a href="/drive-thru/">drive-thru</a> means nobody has to unbuckle. If you'd like to come in, our cafe is a relaxed spot to sit down for a few minutes.</p>
 
 <h2>Family stops nearby</h2>
-<p>We're a short drive or walk from Treehouse Children's Museum at The Junction, the Ogden Amphitheater and Historic 25th Street. Check our <a href="/events/">downtown events page</a> for the Farmers Market and other family-friendly traditions.</p>
+<p>We're a short drive or walk from Treehouse Children's Museum at The Junction, the Ogden Amphitheater and Historic 25th Street. Check <a href="https://www.visitogden.com/events/" rel="noopener" target="_blank">Visit Ogden's events calendar</a> for the Farmers Market and other family-friendly traditions.</p>
 `,
   },
 ];

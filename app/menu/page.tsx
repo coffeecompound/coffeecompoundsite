@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { DrinkOptions, MenuGrid, MenuNote } from "@/components/MenuParts";
-import { CONTAINER, Icon, JsonLd, PageHero, SectionHeader, VisitBand } from "@/components/ui";
+import { CONTAINER, FaqBlock, Icon, JsonLd, PageHero, SectionHeader, VisitBand } from "@/components/ui";
 import { FEATURED, MENU, menuSchema } from "@/content/menu";
 import { pageMeta, type Crumb } from "@/lib/seo";
 import { IMG } from "@/lib/site";
@@ -15,7 +15,7 @@ export const metadata = pageMeta({
   path: "/menu/",
   title: "Coffee Shop Menu & Prices in Downtown Ogden | The Coffee Compound",
   description:
-    "The full Coffee Compound menu with prices: homemade frozen hot chocolate with scratch whipped cream, the chai chiller, fair trade espresso, lattes, Italian sodas, bagels and muffins. Oat, almond and soy milk, and decaf for any drink. 2417 Grant Ave, Ogden.",
+    "Full menu with prices: frozen hot chocolate with scratch whipped cream, the chai chiller, fair trade espresso, Italian sodas, bagels and muffins in Ogden.",
   image: IMG.latte,
 });
 
@@ -66,18 +66,20 @@ export default function MenuPage() {
         <section
           key={s.slug}
           id={s.slug}
-          className={`w-full ${i % 2 === 0 ? "bg-surface-container border-y border-outline-variant/50" : "bg-cream-bg"} py-space-xl`}
+          className={`scroll-mt-20 w-full ${i % 2 === 0 ? "bg-surface-container border-y border-outline-variant/50" : "bg-cream-bg"} py-space-xl`}
         >
           <div className={CONTAINER}>
             <SectionHeader label={s.short} title={s.name.toUpperCase()} sub={s.intro} />
             <div className="max-w-6xl mx-auto">
-              <MenuGrid items={s.items} />
-              <div className="text-center mt-space-md">
-                <Link className="inline-flex items-center gap-2 text-primary hover:text-secondary font-label-md text-label-md font-bold" href={`/menu/${s.slug}/`}>
-                  More about our {s.short.toLowerCase()}
-                  <Icon name="arrow_forward" className="text-sm" />
-                </Link>
-              </div>
+              <MenuGrid items={s.items} anchors />
+              {s.slug === "frozen-drinks" && (
+                <div className="text-center mt-space-md">
+                  <Link className="inline-flex items-center gap-2 text-primary hover:text-secondary font-label-md text-label-md font-bold" href="/menu/frozen-hot-chocolate/">
+                    How we make our frozen hot chocolate
+                    <Icon name="arrow_forward" className="text-sm" />
+                  </Link>
+                </div>
+              )}
             </div>
           </div>
         </section>
@@ -85,6 +87,8 @@ export default function MenuPage() {
       <section className="w-full bg-cream-bg pb-space-xl">
         <MenuNote />
       </section>
+      {/* Frozen-drink questions live on the frozen hot chocolate page. */}
+      <FaqBlock items={MENU.filter((s) => s.slug !== "frozen-drinks").flatMap((s) => s.faqs)} label="Menu Questions" bg="bg-surface-container" />
       <VisitBand heading="Order Inside or at the Drive-Thru" />
     </>
   );
