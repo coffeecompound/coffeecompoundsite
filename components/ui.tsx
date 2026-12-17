@@ -74,7 +74,7 @@ export function SectionHeader({
         {label}
       </Pill>
       <h2 className={`font-headline-lg text-headline-lg ${color} font-bold`}>{title}</h2>
-      {rule && <div className="w-16 h-1 bg-banner-gold rounded-full mt-space-xs" />}
+      {rule && <div className="cc-rule w-16 h-1 bg-banner-gold rounded-full mt-space-xs" />}
       {sub && <p className="font-body-lg text-body-lg text-on-surface-variant mt-2">{sub}</p>}
     </div>
   );
@@ -127,7 +127,7 @@ function A({ href, external, className, children }: { href: string; external?: b
 export function PrimaryButton({ href, children, icon, external, className = "" }: BtnProps) {
   return (
     <A
-      className={`inline-flex items-center gap-2 px-space-lg py-3 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg shadow-md hover:bg-[#D32F23] hover:shadow-lg cc-press ${className}`}
+      className={`inline-flex items-center gap-2 px-space-lg py-3 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg shadow-md hover:bg-[#D32F23] hover:shadow-lg cc-press cc-shine ${className}`}
       href={href}
       external={external}
     >
@@ -320,7 +320,7 @@ export function Card({
     <div className={cls}>
       <div className="flex items-center gap-space-sm">
         {icon && (
-          <div className="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-secondary flex-shrink-0">
+          <div className="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-secondary flex-shrink-0 transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-6">
             <Icon name={icon} className="text-headline-sm" />
           </div>
         )}

@@ -37,7 +37,7 @@ export default function Home() {
             </div>
             <div className="flex flex-wrap items-center justify-center gap-space-md mt-space-md">
               <a
-                className="inline-flex items-center gap-2 px-space-lg py-3 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg shadow-md hover:bg-[#D32F23] hover:shadow-lg cc-press"
+                className="inline-flex items-center gap-2 px-space-lg py-3 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg shadow-md hover:bg-[#D32F23] hover:shadow-lg cc-press cc-shine"
                 href={SITE.phoneHref}
               >
                 <Icon name="call" className="text-lg" />
@@ -65,7 +65,7 @@ export default function Home() {
           <div className="no-reveal grid grid-cols-2 md:grid-cols-4 gap-3 p-3 bg-surface-container rounded-xl shadow-md border border-outline-variant/60">
             <div className={`col-span-2 row-span-2 ${TILE}`}>
               <Image
-                className={`${IMGCLS} aspect-square`}
+                className={`${IMGCLS} aspect-square cc-settle`}
                 alt="The Coffee Compound's arched brick entrance and pink cup sign on Grant Avenue in Ogden"
                 src={IMG.storefront}
                 width={1000}
@@ -154,7 +154,7 @@ export default function Home() {
               Our Coffee
             </span>
             <h2 className="font-headline-lg text-headline-lg text-secondary font-bold">ABOUT OUR COFFEE</h2>
-            <div className="w-16 h-1 bg-banner-gold rounded-full mt-space-xs" />
+            <div className="cc-rule w-16 h-1 bg-banner-gold rounded-full mt-space-xs" />
           </div>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
             <div className="lg:col-span-7 bg-surface-container-lowest p-space-lg rounded-xl shadow-md border border-outline-variant/50 flex flex-col gap-space-md">
@@ -329,7 +329,7 @@ export default function Home() {
           </p>
           <div className="flex flex-wrap justify-center gap-space-md mt-space-lg">
             <a
-              className="inline-flex items-center gap-2 px-space-lg py-3 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg shadow-md hover:bg-[#D32F23] hover:shadow-lg cc-press"
+              className="inline-flex items-center gap-2 px-space-lg py-3 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg shadow-md hover:bg-[#D32F23] hover:shadow-lg cc-press cc-shine"
               href={SITE.reviewUrl}
               {...EXT}
             >

@@ -157,7 +157,7 @@ export function MobileActionBar() {
   return (
     <nav
       aria-label="Quick actions"
-      className="md:hidden fixed bottom-0 inset-x-0 z-50 flex gap-2 px-3 pt-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))] bg-[#FFF7F2]/95 backdrop-blur-md border-t border-outline-variant/60 shadow-[0_-2px_12px_rgba(92,45,145,0.08)]"
+      className="cc-slide-up md:hidden fixed bottom-0 inset-x-0 z-50 flex gap-2 px-3 pt-2 pb-[calc(0.5rem+env(safe-area-inset-bottom))] bg-[#FFF7F2]/95 backdrop-blur-md border-t border-outline-variant/60 shadow-[0_-2px_12px_rgba(92,45,145,0.08)]"
     >
       <a className={`${BTN} bg-primary text-on-primary`} href={SITE.phoneHref}>
         <Icon name="call" />

@@ -21,7 +21,7 @@ export default function Header() {
       >
         Skip to content
       </a>
-      <header className="fixed top-0 left-0 right-0 w-full z-50 bg-[#FFF7F2]/95 backdrop-blur-md border-b border-outline-variant/60 shadow-[0_2px_12px_rgba(92,45,145,0.06)]">
+      <header className="cc-header fixed top-0 left-0 right-0 w-full z-50 bg-[#FFF7F2]/95 backdrop-blur-md border-b border-outline-variant/60 shadow-[0_2px_12px_rgba(92,45,145,0.06)]">
         <div className="h-20 max-w-[1240px] mx-auto px-margin lg:px-margin-lg flex items-center justify-between gap-space-sm">
           <div className="flex items-center gap-space-md min-w-0">
             <Link className="flex items-center gap-3 group focus:outline-none min-w-0" href="/">

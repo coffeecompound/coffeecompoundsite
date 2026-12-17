@@ -32,6 +32,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${domine.variable} ${dmSans.variable}`}>
       <body className="bg-cream-bg text-on-surface font-body-md text-body-md pb-[calc(4rem+env(safe-area-inset-bottom))] md:pb-0">
+        <div className="cc-progress" aria-hidden="true" />
         <JsonLd data={businessSchema()} />
         <Header />
         <main className="w-full pt-20 bg-cream-bg min-h-screen" id="main">

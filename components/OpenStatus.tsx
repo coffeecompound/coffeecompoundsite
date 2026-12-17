@@ -61,7 +61,7 @@ export default function OpenStatus() {
   if (!s) return null;
   return (
     <span className="inline-flex items-center gap-1.5 font-bold whitespace-nowrap">
-      <span aria-hidden="true" className={`w-2 h-2 rounded-full ${s.open ? "bg-[#4ADE80] shadow-[0_0_0_3px_rgba(74,222,128,0.25)]" : "bg-[#F87171]"}`} />
+      <span aria-hidden="true" className={`w-2 h-2 rounded-full ${s.open ? "cc-ping bg-[#4ADE80] shadow-[0_0_0_3px_rgba(74,222,128,0.25)]" : "bg-[#F87171]"}`} />
       {s.text}
       <span aria-hidden="true" className="text-banner-gold font-normal mx-1">•</span>
     </span>
