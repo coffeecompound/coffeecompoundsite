@@ -1,3 +1,4 @@
+import Link from "next/link";
 import ContactForm from "@/components/ContactForm";
 import { CONTAINER, EXT, HoursList, Icon, PageHero } from "@/components/ui";
 import { pageMeta, type Crumb } from "@/lib/seo";
@@ -78,6 +79,10 @@ export default function ContactPage() {
                 <p className="font-body-md text-body-md text-surface-container-low">
                   Need a spot for a small meeting downtown? Ask about our conference room. Coffee and pastries can be ready when your group arrives.
                 </p>
+                <Link className="inline-flex items-center gap-1 text-banner-gold hover:text-white font-label-md text-label-md font-bold" href="/conference-room/">
+                  Conference room details
+                  <Icon name="arrow_forward" className="text-sm" />
+                </Link>
               </div>
               <div className="bg-surface-container-lowest p-space-lg rounded-xl shadow-md border border-outline-variant/50">
                 <h2 className="font-title-md text-title-md font-bold text-espresso-dark mb-space-xs">Hours</h2>

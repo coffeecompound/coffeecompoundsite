@@ -1,11 +1,12 @@
 import { SITE } from "@/lib/site";
-import type { MenuItem } from "@/content/menu";
+import { DECAF_NOTE, MILKS, type MenuItem } from "@/content/menu";
 import { ProductArt } from "./ProductArt";
 import { Icon } from "./ui";
 
-export function MenuGrid({ items, narrow }: { items: MenuItem[]; narrow?: boolean }) {
+export function MenuGrid({ items, narrow, pair }: { items: MenuItem[]; narrow?: boolean; pair?: boolean }) {
+  const wide = pair ? "max-w-3xl mx-auto" : narrow ? "xl:grid-cols-3" : "lg:grid-cols-3";
   return (
-    <ul className={`grid grid-cols-1 sm:grid-cols-2 ${narrow ? "xl:grid-cols-3" : "lg:grid-cols-3"} gap-space-md`}>
+    <ul className={`grid grid-cols-1 sm:grid-cols-2 ${wide} gap-space-md`}>
       {items.map((it) => (
         <li key={it.name} className="bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/50 flex flex-col overflow-hidden">
           <div className="bg-surface-container-low border-b border-outline-variant/40">
@@ -46,5 +47,34 @@ export function MenuNote() {
       </a>
       .
     </p>
+  );
+}
+
+/** Milk choices and the decaf note, shown with the drink menus. Data lives in content/menu.ts (MILKS). */
+export function DrinkOptions({ className = "" }: { className?: string }) {
+  return (
+    <aside
+      aria-labelledby="drink-options-title"
+      className={`bg-surface-container-lowest rounded-xl shadow-sm border border-outline-variant/50 p-space-md flex flex-col gap-space-sm ${className}`}
+    >
+      <h2 id="drink-options-title" className="font-title-md text-title-md font-bold text-espresso-dark flex items-center gap-2">
+        <Icon name="water_drop" className="text-secondary" />
+        Milk &amp; Decaf Options
+      </h2>
+      <ul className="flex flex-wrap gap-2">
+        {MILKS.map((m) => (
+          <li
+            key={m.name}
+            className="inline-flex items-baseline gap-1 bg-secondary-container/60 border border-secondary/15 rounded-lg px-2 py-1 font-label-md text-label-md text-espresso-dark"
+          >
+            {m.name}
+            {m.extra && <span className="font-bold text-secondary">{m.extra}</span>}
+          </li>
+        ))}
+      </ul>
+      <p className="font-body-sm text-body-sm text-on-surface-variant">
+        Oat, almond and soy make any milk drink dairy-free (ask us to skip the whipped cream). {DECAF_NOTE}
+      </p>
+    </aside>
   );
 }

@@ -38,7 +38,8 @@ export const SITE = {
   mapsUrl: "https://www.google.com/maps?cid=1023342798298354265",
   mapEmbed: "https://www.google.com/maps?q=The+Coffee+Compound,+2417+Grant+Ave,+Ogden,+UT+84401&output=embed",
   // The profile is claimed (December 2026). Paste the "Ask for reviews" short link (g.page/r/.../review) here:
-  // it opens the review form directly. thecoffeecompound.com/review/ forwards to it too (see public/_redirects).
+  // it opens the review form directly. thecoffeecompound.com/review/ forwards here (worker/index.ts), so the printed
+  // QR code in print/ never has to change.
   reviewUrl: "https://www.google.com/maps?cid=1023342798298354265",
   // Contact form posts to the Worker (worker/contact.ts).
   formEndpoint: "/api/contact",

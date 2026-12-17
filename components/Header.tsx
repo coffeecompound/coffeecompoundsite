@@ -88,7 +88,7 @@ export default function Header() {
           id="mobile-nav"
         >
           <div className="max-w-[1240px] mx-auto px-margin py-space-sm flex flex-col gap-1">
-            {[...NAV, { path: "/visit/", label: "Visit & Parking" }].map((n) => {
+            {[...NAV, { path: "/visit/", label: "Visit & Parking" }, { path: "/conference-room/", label: "Conference Room" }].map((n) => {
               const active = isActive(pathname, n.path);
               return (
                 <Link

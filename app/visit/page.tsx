@@ -29,7 +29,7 @@ const FAQS: Faq[] = [
     q: "Do you have Wi-Fi?",
     a: 'Yes, we have free Wi-Fi, and the shop is a comfortable spot to work or study. See our <a href="/blog/best-places-to-work-remotely-downtown-ogden/">remote work guide</a>.',
   },
-  { q: "Do you have a conference room?", a: `Yes. Ask about reserving our conference room for a meeting. <a href="/contact/">Send us a note</a> or call ${SITE.phone}.` },
+  { q: "Do you have a conference room?", a: `Yes. See <a href="/conference-room/">our conference room page</a>, or call ${SITE.phone} to reserve it.` },
   { q: "Are you open on Sundays?", a: "No. We are closed on Sundays." },
   {
     q: "Is The Coffee Compound wheelchair accessible?",

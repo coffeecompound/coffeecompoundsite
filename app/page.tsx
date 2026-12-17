@@ -300,7 +300,7 @@ export default function Home() {
               </Link>
               <Link
                 className="group inline-flex items-center gap-2 px-space-md py-2.5 rounded-lg bg-surface-container text-secondary font-label-md text-label-md hover:bg-secondary hover:text-white transition-colors border border-secondary/20"
-                href="/contact/"
+                href="/conference-room/"
               >
                 <Icon name="chat" className="text-sm text-primary group-hover:text-white" />
                 Ask about our conference room &amp; catering

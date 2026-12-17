@@ -67,6 +67,7 @@ export function Footer() {
                 ["/menu/", "Menu"],
                 ["/drive-thru/", "Drive-Thru"],
                 ["/visit/", "Visit"],
+                ["/conference-room/", "Conference Room"],
                 ["/events/", "Events"],
                 ["/blog/", "Local Guides"],
               ].map(([href, label]) => (

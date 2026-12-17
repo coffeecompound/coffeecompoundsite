@@ -11,9 +11,9 @@ const crumbs: Crumb[] = [
 
 export const metadata = pageMeta({
   path: "/about/",
-  title: "About Yvette & Tony Torres | The Coffee Compound, Ogden",
+  title: "Veteran-Owned Coffee Shop in Ogden | Meet Yvette & Tony Torres | The Coffee Compound",
   description:
-    "Meet Yvette and Tony Torres, the veteran- and woman-owned team behind The Coffee Compound in downtown Ogden. The story behind the name and our 4th-generation Utah roaster.",
+    "The Coffee Compound is a veteran- and woman-owned coffee shop in downtown Ogden, run by Yvette Torres and her husband Tony, an Air Force Academy graduate and former Air Force helicopter pilot.",
   image: IMG.owners,
 });
 
@@ -22,7 +22,7 @@ export default function AboutPage() {
     <>
       <PageHero
         label="Locally Owned & Operated"
-        h1="About The Coffee Compound"
+        h1="A Veteran- & Woman-Owned Coffee Shop in Ogden"
         tagline="“We Bring People Together Over A Cup o' Joe”"
         sub="An independent coffee shop on Grant Avenue, run by a family that treats every guest like a regular."
         crumbs={crumbs}

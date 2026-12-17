@@ -5,7 +5,8 @@ import type { Art, Bits, DrinkArt } from "@/components/ProductArt";
 // Menu content, taken from the in-store menu board, the register's price list and the bakery sign.
 // Prices are before tax. Items without a price on the register are shown without one.
 export type Size = { size: string; price: string };
-export type MenuItem = { name: string; desc: string; tag: string; price?: string; sizes?: Size[]; art: Art };
+// `featured` items lead the /menu/ page under "What We're Known For".
+export type MenuItem = { name: string; desc: string; tag: string; price?: string; sizes?: Size[]; art: Art; featured?: boolean };
 export type MenuSection = {
   slug: "coffee-espresso" | "non-coffee" | "frozen-drinks" | "food-pastries";
   name: string;
@@ -17,6 +18,17 @@ export type MenuSection = {
   faqs: Faq[];
   seo: { title: string; description: string; h1: string; tagline: string };
 };
+
+// Milk and decaf options, from the owners (December 2026). Plant milks cost extra; the others don't.
+export const MILKS: { name: string; extra?: string }[] = [
+  { name: "Whole" },
+  { name: "Skim" },
+  { name: "Half & half (breve)" },
+  { name: "Oat", extra: "+$1.00" },
+  { name: "Almond", extra: "+$1.00" },
+  { name: "Soy", extra: "+$1.00" },
+];
+export const DECAF_NOTE = "Every drink can be made decaf at no extra charge.";
 
 const sizes = (s16: string, s20: string, s24: string): Size[] => [
   { size: "16 oz", price: s16 },
@@ -136,7 +148,8 @@ export const MENU: MenuSection[] = [
         a: "Our coffee and espresso come from a 4th-generation Salt Lake City roaster. They buy fair trade Arabica beans from growers they visit every year, and their organic coffee is triple certified.",
       },
       { q: "What sizes do you offer?", a: "Most drinks come in 16, 20 and 24 oz. Espresso comes as a double or a quad, and our True Cappuccino is a traditional 6 oz." },
-      { q: "Can I get my drink iced or decaf?", a: "Yes. Almost every espresso drink can be made hot, iced, or decaf. Our decaf is water decaffeinated." },
+      { q: "Can I get my drink iced or decaf?", a: "Yes. Every drink can be made decaf, and almost every espresso drink can be made hot or iced. Our decaf is water decaffeinated." },
+      { q: "Do you have dairy-free milk?", a: "Yes. Swap in oat, almond or soy milk for $1.00 extra. We also have whole, skim and half and half." },
       { q: "Can I order espresso through the drive-thru?", a: 'Yes. Everything on the coffee menu is available at our <a href="/drive-thru/">drive-thru window</a> on Grant Avenue.' },
     ],
     seo: {
@@ -224,6 +237,7 @@ export const MENU: MenuSection[] = [
       { q: "Do you have drinks for kids or non-coffee drinkers?", a: "Yes. Steamers, chocolate milk, Italian sodas and our frozen hot chocolate are all popular with guests who skip coffee." },
       { q: "What is a dirty chai?", a: "A chai tea latte with a shot of espresso added. You can also get it blended as a frozen drink." },
       { q: "Is your chai available iced?", a: "Yes. Order it hot, iced, or blended as a frozen chai." },
+      { q: "Can I get a chai latte or steamer with oat or almond milk?", a: "Yes. Oat, almond and soy milk are $1.00 extra in any drink. Whole, skim and half and half are also available." },
     ],
     seo: {
       title: "Chai Lattes, Italian Sodas & Tea in Ogden | The Coffee Compound",
@@ -244,15 +258,17 @@ export const MENU: MenuSection[] = [
     items: [
       {
         name: "Frozen Hot Chocolate",
-        desc: "Our signature. Rich homemade chocolate blended icy and smooth, crowned with scratch whipped cream.",
+        desc: "Our signature. Rich homemade chocolate blended icy and smooth, crowned with whipped cream we whip from scratch, never from a can.",
         tag: "Signature",
+        featured: true,
         sizes: STANDARD,
         art: drink({ liquid: "#7A4426", frozen: "#7A4426", whip: true, drizzle: COCOA, straw: "#E6392D" }),
       },
       {
-        name: "Frozen Chai",
-        desc: "Our chai chiller: spiced chai blended ice cold. A summer favorite that regulars order year-round.",
-        tag: "Blended",
+        name: "Chai Chiller",
+        desc: "Our frozen chai: spiced chai blended ice cold. A summer favorite that regulars order year-round.",
+        tag: "Signature",
+        featured: true,
         sizes: STANDARD,
         art: drink({ liquid: "#D4A272", frozen: "#D4A272", whip: true, dust: CINNAMON, straw: "#5C2D91" }),
       },
@@ -450,6 +466,9 @@ export const MENU: MenuSection[] = [
 ];
 
 const num = (p: string) => p.replace(/[^0-9.]/g, "");
+
+/** The drinks the shop is known for, in menu order. */
+export const FEATURED = MENU.flatMap((s) => s.items.filter((i) => i.featured));
 
 export function menuSchema(sections: MenuSection[], path: string) {
   return {

@@ -1,8 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
-import { MenuGrid, MenuNote } from "@/components/MenuParts";
+import { DrinkOptions, MenuGrid, MenuNote } from "@/components/MenuParts";
 import { CONTAINER, Icon, JsonLd, PageHero, SectionHeader, VisitBand } from "@/components/ui";
-import { MENU, menuSchema } from "@/content/menu";
+import { FEATURED, MENU, menuSchema } from "@/content/menu";
 import { pageMeta, type Crumb } from "@/lib/seo";
 import { IMG } from "@/lib/site";
 
@@ -13,9 +13,9 @@ const crumbs: Crumb[] = [
 
 export const metadata = pageMeta({
   path: "/menu/",
-  title: "Menu | The Coffee Compound, Downtown Ogden Coffee Shop",
+  title: "Coffee Shop Menu & Prices in Downtown Ogden | The Coffee Compound",
   description:
-    "The Coffee Compound menu: fair trade espresso, Americanos, lattes, chai, Italian sodas, homemade frozen hot chocolate with scratch whipped cream, bagels and muffins, with prices. 2417 Grant Ave, Ogden.",
+    "The full Coffee Compound menu with prices: homemade frozen hot chocolate with scratch whipped cream, the chai chiller, fair trade espresso, lattes, Italian sodas, bagels and muffins. Oat, almond and soy milk, and decaf for any drink. 2417 Grant Ave, Ogden.",
   image: IMG.latte,
 });
 
@@ -27,9 +27,25 @@ export default function MenuPage() {
         label="Handcrafted Espresso & Daily Specials"
         h1="Our Menu"
         tagline="Coffee, Cocoa & Fresh Bakes in Downtown Ogden"
-        sub="Everything below is served inside our Grant Avenue cafe and through the drive-thru."
+        sub="Every item and price, served inside our Grant Avenue cafe and through the drive-thru."
         crumbs={crumbs}
       />
+      <section className="w-full bg-cream-bg pb-space-lg" aria-labelledby="known-for">
+        <div className={CONTAINER}>
+          <div className="max-w-6xl mx-auto bg-secondary-dark text-surface-container-lowest rounded-xl shadow-xl border-2 border-secondary p-space-lg flex flex-col gap-space-md">
+            <div className="text-center">
+              <span className="font-label-sm text-label-sm uppercase tracking-widest text-banner-gold font-bold">Start Here</span>
+              <h2 id="known-for" className="font-headline-lg text-headline-lg font-bold">What We&apos;re Known For</h2>
+              <p className="font-body-md text-body-md text-surface-container-low mt-1 max-w-2xl mx-auto">
+                Our whipped cream is whipped from scratch in the shop, never pre-made or from a can, and it tops every drink that gets it.
+              </p>
+            </div>
+            <div className="text-on-surface">
+              <MenuGrid items={FEATURED} pair={FEATURED.length === 2} />
+            </div>
+          </div>
+        </div>
+      </section>
       <section className="w-full bg-cream-bg pb-space-lg">
         <div className={CONTAINER}>
           <nav aria-label="Menu sections" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
@@ -43,6 +59,7 @@ export default function MenuPage() {
               </a>
             ))}
           </nav>
+          <DrinkOptions className="mt-gutter-lg max-w-4xl mx-auto" />
         </div>
       </section>
       {MENU.map((s, i) => (

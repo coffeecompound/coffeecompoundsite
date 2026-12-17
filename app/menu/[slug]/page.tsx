@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { MenuGrid, MenuNote } from "@/components/MenuParts";
+import { DrinkOptions, MenuGrid, MenuNote } from "@/components/MenuParts";
 import { CONTAINER, FaqBlock, Icon, JsonLd, PageHero, VisitBand } from "@/components/ui";
 import { MENU, menuSchema } from "@/content/menu";
 import { pageMeta, type Crumb } from "@/lib/seo";
@@ -41,7 +41,8 @@ export default async function MenuSectionPage({ params }: Props) {
               <MenuGrid items={s.items} narrow />
               <MenuNote />
             </div>
-            <aside className="lg:col-span-4 flex flex-col gap-space-md">
+            <div className="lg:col-span-4 flex flex-col gap-space-md">
+              {s.slug !== "food-pastries" && <DrinkOptions />}
               <div className="relative rounded-xl overflow-hidden shadow-md border-2 border-secondary/20">
                 <Image alt={`${s.name} at The Coffee Compound`} className="w-full h-64 object-cover" src={s.img} width={400} height={256} />
               </div>
@@ -58,7 +59,7 @@ export default async function MenuSectionPage({ params }: Props) {
                   <Icon name="directions_car" className="text-sm text-banner-gold" />
                 </Link>
               </div>
-            </aside>
+            </div>
           </div>
         </div>
       </section>

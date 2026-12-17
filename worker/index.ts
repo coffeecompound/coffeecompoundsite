@@ -2,6 +2,7 @@
 // Every request passes through here first (run_worker_first in wrangler.toml) so the workers.dev copy of the site
 // can be kept out of Google and, once the real domain points here, sent there with a 301.
 import { handleContact, type Env as ContactEnv } from "./contact";
+import { SITE } from "../lib/site";
 
 interface Env extends ContactEnv {
   ASSETS: { fetch(request: Request): Promise<Response> };
@@ -19,6 +20,12 @@ export default {
 
     if (offCanonical && env.REDIRECT_TO_CANONICAL === "true" && (request.method === "GET" || request.method === "HEAD")) {
       return Response.redirect(`${canonical.origin}${url.pathname}${url.search}`, 301);
+    }
+
+    // Short link printed on the counter QR code, drive-thru card and receipts. A 302 (not 301) so phones never
+    // cache it: change SITE.reviewUrl and every printed code follows the next time it's scanned.
+    if (url.pathname === "/review" || url.pathname === "/review/") {
+      return new Response(null, { status: 302, headers: { Location: SITE.reviewUrl, "Cache-Control": "no-store", "X-Robots-Tag": "noindex" } });
     }
 
     if (url.pathname === "/api/contact" || url.pathname === "/api/contact/") {
