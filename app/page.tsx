@@ -1,9 +1,14 @@
+import Image from "next/image";
 import Link from "next/link";
 import ContactForm from "@/components/ContactForm";
 import { EXT, HoursList, Icon, MapTile, ReviewCard, GoogleRating } from "@/components/ui";
 import { REVIEWS } from "@/content/reviews";
 import { pageMeta } from "@/lib/seo";
 import { IMG, SITE } from "@/lib/site";
+
+const TILE = "relative group overflow-hidden rounded-lg shadow-sm bg-surface-container-high border border-outline-variant/40";
+const IMGCLS = "w-full h-full object-cover transition-transform duration-500 group-hover:scale-105";
+const TAG = "absolute bottom-2 left-2 bg-secondary/85 text-surface-container-lowest font-label-sm text-label-sm px-2 py-0.5 rounded";
 
 export const metadata = pageMeta({
   path: "/",
@@ -56,7 +61,35 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Photo grid removed until the new shop photos arrive (OWNER_TODO.md). */}
+          {/* Shop photo grid. Only the storefront is hero-sized; the rest stay at card size. */}
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-3 p-3 bg-surface-container rounded-xl shadow-md border border-outline-variant/60">
+            <div className={`col-span-2 row-span-2 ${TILE}`}>
+              <Image
+                className={`${IMGCLS} aspect-square`}
+                alt="The Coffee Compound's arched brick entrance and pink cup sign on Grant Avenue in Ogden"
+                src={IMG.storefront}
+                width={1000}
+                height={1000}
+                priority
+                fetchPriority="high"
+              />
+              <div className="absolute bottom-2 left-2 bg-secondary/85 backdrop-blur-sm text-surface-container-lowest font-label-sm text-label-sm px-2.5 py-1 rounded border-l-2 border-banner-gold">
+                2417 Grant Ave, Downtown Ogden
+              </div>
+            </div>
+            <div className={`col-span-1 row-span-1 ${TILE}`}>
+              <Image className={`${IMGCLS} aspect-square object-left`} alt="Front entrance of The Coffee Compound with Drive Thru lettering on the glass, beside the pink cup sign" src={IMG.archedEntrance} width={900} height={900} />
+              <div className={TAG}>Front Entrance</div>
+            </div>
+            <div className={`col-span-1 row-span-1 ${TILE}`}>
+              <Image className={`${IMGCLS} aspect-square`} alt="The Coffee Compound drive-thru window on the side of the brick building" src={IMG.driveThruWindow} width={800} height={800} />
+              <div className={TAG}>Drive-Thru Window</div>
+            </div>
+            <div className={`col-span-2 row-span-1 ${TILE}`}>
+              <Image className={`${IMGCLS} aspect-[2/1]`} alt="Inside The Coffee Compound, looking toward the coffee bar and seating area" src={IMG.coffeeBar} width={1200} height={600} />
+              <div className={TAG}>Inside the Shop</div>
+            </div>
+          </div>
 
           {/* Welcoming Intro Narrative Card */}
           <div className="mt-space-lg bg-surface-container-lowest p-space-md lg:p-space-lg rounded-xl shadow-md border-l-4 border-secondary flex flex-col md:flex-row items-center gap-space-lg">

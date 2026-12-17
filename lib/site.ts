@@ -66,20 +66,25 @@ export const SPECIAL_HOURS: SpecialHours[] = [
 
 export const IMG = {
   logo: "/assets/img/logo.png",
-  // Real photos of the shop (December 2026). All but the storefront are small: use them at card or half width.
+  // Shop photos (December 2026). The storefront, entrance, coffee bar and drive-thru shots are AI-enhanced versions of
+  // real photos (see OWNER_TODO.md); the pastry counter is an original, small photo: keep it at card size.
   // Product shots for menu items live in public/assets/menu/.
-  storefront: "/assets/img/storefront.webp", // 1200x801, the only one sharp enough for a hero
-  archedEntrance: "/assets/img/arched-entrance.webp", // 518x388
-  coffeeBar: "/assets/img/coffee-bar.webp", // 924x688, faces blurred
+  storefront: "/assets/img/storefront.webp", // 1000x1000
+  archedEntrance: "/assets/img/arched-entrance.webp", // 900x900
+  coffeeBar: "/assets/img/coffee-bar.webp", // 1200x600
+  driveThruWindow: "/assets/img/drive-thru-window.webp", // 800x800
+  driveThru: "/assets/img/drive-thru.webp", // 1000x750
   pastryCounter: "/assets/img/pastry-counter.webp", // 518x390, face blurred
   map: "/assets/img/map.webp", // street-level OpenStreetMap render with a pin on 2417 Grant Ave
 } as const;
 
 /** Natural widths, so full-width layouts can avoid stretching small photos. */
 export const IMG_WIDTH: Record<string, number> = {
-  [IMG.storefront]: 1200,
-  [IMG.archedEntrance]: 518,
-  [IMG.coffeeBar]: 924,
+  [IMG.storefront]: 1000,
+  [IMG.archedEntrance]: 900,
+  [IMG.coffeeBar]: 1200,
+  [IMG.driveThruWindow]: 800,
+  [IMG.driveThru]: 1000,
   [IMG.pastryCounter]: 518,
 };
 

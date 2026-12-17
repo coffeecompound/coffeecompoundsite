@@ -50,11 +50,11 @@ export default function VisitPage() {
             <div className="lg:col-span-5 flex flex-col gap-space-md">
               <figure className="rounded-xl overflow-hidden shadow-md border-2 border-secondary/20 bg-surface-container-high">
                 <Image
-                  alt="Arched front entrance of The Coffee Compound with Drive Thru lettering on the glass"
+                  alt="Front entrance of The Coffee Compound with Drive Thru lettering on the glass, beside the pink cup sign"
                   className="w-full h-auto aspect-[4/3] object-cover"
                   src={IMG.archedEntrance}
-                  width={518}
-                  height={388}
+                  width={900}
+                  height={900}
                 />
                 <figcaption className="px-space-md py-2 font-label-md text-label-md text-on-surface-variant">Look for the arched entrance and the pink cup sign.</figcaption>
               </figure>
