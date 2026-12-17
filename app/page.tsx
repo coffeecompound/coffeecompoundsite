@@ -78,7 +78,7 @@ export default function Home() {
               </div>
             </div>
             <div className={`col-span-1 row-span-1 ${TILE}`}>
-              <Image className={`${IMGCLS} aspect-square object-left`} alt="Arched front entrance of The Coffee Compound with Drive Thru lettering on the glass and the pink cup sign" src={IMG.archedEntrance} width={900} height={900} />
+              <Image className={`${IMGCLS} aspect-square object-left`} alt="Front entrance of The Coffee Compound with Drive Thru lettering on the glass, beside the pink cup sign" src={IMG.archedEntrance} width={900} height={900} />
               <div className={TAG}>Front Entrance</div>
             </div>
             <div className={`col-span-1 row-span-1 ${TILE}`}>
