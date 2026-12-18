@@ -62,12 +62,12 @@ export const POSTS: Post[] = [
     title: "Best Places to Work Remotely in Downtown Ogden",
     metaTitle: "Best Places to Work Remotely in Downtown Ogden, UT",
     description:
-      "Where to work remotely in downtown Ogden: coffee shops with free Wi-Fi, a bookable conference room, the public library, and laptop etiquette tips.",
+      "Where to work remotely in downtown Ogden: coffee shops with free Wi-Fi, a bookable conference room, and the public library.",
     img: IMG.blogRemote,
     ic: "laptop_mac",
     excerpt: "Free Wi-Fi, a quiet table, and a conference room when you need one. A practical guide for laptop workers downtown.",
     body: `
-<p>Downtown Ogden is a great place to work outside the house. It's walkable, full of independent businesses, and close to the mountains when you need a break. Here's how to pick the right spot for a productive day, and how to be the kind of laptop guest cafes love to see.</p>
+<p>Downtown Ogden is a great place to work outside the house. It's walkable, full of independent businesses, and close to the mountains when you need a break. Here's how to pick the right spot for a productive day.</p>
 
 <h2>What makes a good remote work spot</h2>
 <ul>
@@ -88,14 +88,6 @@ export const POSTS: Post[] = [
 
 <h2>The public library</h2>
 <p>The Weber County Library's main branch is downtown and offers free Wi-Fi and quiet space. It's a solid option for afternoons after we close. Check the library's website for current hours and room availability.</p>
-
-<h2>Remote work etiquette at local cafes</h2>
-<ol>
-<li><strong>Buy something every couple of hours.</strong> A refill or a pastry keeps a small business going.</li>
-<li><strong>Take calls outside or book a room.</strong> Everyone appreciates it.</li>
-<li><strong>Share the big tables</strong> during busy morning rushes.</li>
-<li><strong>Tip your barista.</strong> They're making your productive day possible.</li>
-</ol>
 
 <h2>Plan your workday downtown</h2>
 <p>Start with coffee and a bagel at The Coffee Compound, knock out your deep work in the morning, take a lunch walk down 25th Street, and finish your afternoon at the library. Want to host a team meetup? <a href="/contact/">Ask about our conference room</a>.</p>
