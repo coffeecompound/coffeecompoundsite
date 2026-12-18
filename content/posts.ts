@@ -51,7 +51,7 @@ export const POSTS: Post[] = [
 </ol>
 
 <h2>Timing your visit</h2>
-<p>We're open <strong>${SITE.hours.filter((h) => h.open).map((h) => `${h.label} ${h.text}`).join(" and ")}</strong>, and closed Sundays. That makes us an ideal first stop for a morning downtown. On summer Saturdays, <a href="/events/">Farmers Market Ogden</a> takes over 25th Street, so come early, grab a coffee, and shop the market.</p>
+<p>We're open <strong>${SITE.hours.filter((h) => h.open).map((h) => `${h.label} ${h.text}`).join(" and ")}</strong>, and closed Sundays. That makes us an ideal first stop for a morning downtown. On summer Saturdays, <a href="/blog/farmers-market-ogden-guide/">Farmers Market Ogden</a> takes over 25th Street, so come early, grab a coffee, and shop the market.</p>
 
 <h2>Parking tip</h2>
 <p>Downtown Ogden introduced managed parking in 2026, so rules vary by block. If you only need a coffee, the drive-thru means you don't have to park at all. For longer visits, see our <a href="/visit/">visit and parking page</a>.</p>
@@ -115,13 +115,13 @@ export const POSTS: Post[] = [
 <p>At the west end of 25th Street, Union Station is Ogden's grand historic rail depot. It houses several museums covering railroad history, classic cars, and more. Check current hours before you go.</p>
 
 <h2>4. Shop the Saturday farmers market (summer &amp; fall)</h2>
-<p>From Memorial Day weekend into September, Farmers Market Ogden fills Historic 25th Street on Saturday mornings with local produce, food, and artisans. A smaller fall market follows. Grab your coffee first, since we're just a block away. See our <a href="/events/">events page</a> for more downtown traditions.</p>
+<p>From Memorial Day weekend into September, Farmers Market Ogden fills Historic 25th Street on Saturday mornings with local produce, food, and artisans. A smaller fall market follows. Grab your coffee first, since we're just a block away. See our <a href="/blog/farmers-market-ogden-guide/">Farmers Market Ogden guide</a> for dates and tips.</p>
 
 <h2>5. Get outside</h2>
 <p>Ogden is famous for how close the outdoors is to downtown. The Ogden River Parkway is great for an easy walk or bike ride, and trailheads along the east bench offer mountain hikes with big views. Bring your coffee in a travel mug.</p>
 
 <h2>6. Catch a show or an art walk later</h2>
-<p>If your morning turns into a full day, Peery's Egyptian Theater on Washington Boulevard hosts films and performances, and the <a href="https://www.visitogden.com/events/signature/first-friday-art-stroll/" rel="noopener" target="_blank">First Friday Art Stroll</a> brings galleries to life on the first Friday evening of every month.</p>
+<p>If your morning turns into a full day, Peery's Egyptian Theater on Washington Boulevard hosts films and performances, and the <a href="/blog/first-friday-art-stroll-ogden/">First Friday Art Stroll</a> brings galleries to life on the first Friday evening of every month.</p>
 
 <h2>A sample morning</h2>
 <ul>
@@ -220,7 +220,91 @@ export const POSTS: Post[] = [
 <p>Our <a href="/drive-thru/">drive-thru</a> means nobody has to unbuckle. If you'd like to come in, our cafe is a relaxed spot to sit down for a few minutes.</p>
 
 <h2>Family stops nearby</h2>
-<p>We're a short drive or walk from Treehouse Children's Museum at The Junction, the Ogden Amphitheater and Historic 25th Street. Check <a href="https://www.visitogden.com/events/" rel="noopener" target="_blank">Visit Ogden's events calendar</a> for the Farmers Market and other family-friendly traditions.</p>
+<p>We're a short drive or walk from Treehouse Children's Museum at The Junction, the Ogden Amphitheater and Historic 25th Street. Check <a href="https://www.visitogden.com/events/" rel="noopener" target="_blank">Visit Ogden's events calendar</a> for other family-friendly traditions, and see our guides to <a href="/blog/farmers-market-ogden-guide/">Farmers Market Ogden</a> and the <a href="/blog/first-friday-art-stroll-ogden/">First Friday Art Stroll</a>.</p>
+`,
+  },
+  {
+    slug: "farmers-market-ogden-guide",
+    title: "Farmers Market Ogden: A Guide to Saturdays on 25th Street",
+    metaTitle: "Farmers Market Ogden on 25th Street: A Visitor's Guide",
+    description:
+      "Farmers Market Ogden fills Historic 25th Street on summer Saturdays. When it runs, what to expect, parking tips, and coffee one block away on Grant Ave.",
+    img: IMG.blogMorning,
+    ic: "storefront",
+    published: "2026-12-17",
+    excerpt: "Saturday mornings on Historic 25th Street: local produce, makers, live music, and a coffee stop one block away.",
+    body: `
+<p>On summer Saturdays, <strong>Farmers Market Ogden</strong> turns Historic 25th Street into one of the busiest, friendliest blocks in northern Utah. Local farms, bakers, food trucks and artisans line the street, and half of Ogden seems to wander through with a coffee in one hand and a bag of peaches in the other. Here's how to make the most of it.</p>
+
+<h2>When and where</h2>
+<ul>
+<li><strong>Summer market:</strong> Saturday mornings from late May into mid-September, usually 8 a.m. to 1 p.m.</li>
+<li><strong>Fall market:</strong> a smaller Saturday market follows into October, usually with later morning hours.</li>
+<li><strong>Where:</strong> Historic 25th Street, about three blocks from Wall Avenue to Washington Boulevard.</li>
+<li><strong>Cost:</strong> free to walk around.</li>
+</ul>
+<p>Dates and hours change from year to year, so check <a href="https://www.farmersmarketogden.com/" rel="noopener" target="_blank">the market's website</a> before you go.</p>
+
+<h2>What you'll find</h2>
+<ul>
+<li><strong>Produce from local farms.</strong> Late summer is peak season for Utah peaches, sweet corn and tomatoes.</li>
+<li><strong>Baked goods, honey, flowers and prepared food</strong> from local vendors.</li>
+<li><strong>Handmade goods</strong> from northern Utah artists and makers.</li>
+<li><strong>Live music and community activities.</strong> Recent seasons have opened with free morning yoga and live music near the Lincoln Avenue intersection.</li>
+</ul>
+
+<h2>Start with coffee one block north</h2>
+<p><strong>The Coffee Compound</strong> is at ${SITE.streetLong}, one block north of the market. We open at ${SITE.hours[1].text.split(" – ")[0]} on Saturdays, so you can grab a latte or an <a href="/menu/#asiago-cheese-bagel">Asiago cheese bagel</a> and walk down before the crowds build. Hot day? Try a <a href="/menu/frozen-hot-chocolate/">frozen hot chocolate</a> or an iced drink from our <a href="/menu/#frozen-drinks">frozen drinks menu</a>.</p>
+<p>Shopping with the whole family? Our <a href="/drive-thru/">drive-thru</a> lets you pick up drinks for everyone on the way in, no parking required.</p>
+
+<h2>Tips for a good market morning</h2>
+<ol>
+<li><strong>Come early.</strong> The best produce goes first, and the street is calmer before 10 a.m.</li>
+<li><strong>Bring bags</strong> and a little cash, even though many vendors take cards.</li>
+<li><strong>Plan your parking.</strong> 25th Street is closed to cars during the market, and downtown blocks have their own parking rules. See our <a href="/visit/">visit and parking page</a>.</li>
+<li><strong>Make a morning of it.</strong> Union Station sits at the west end of the market. Our <a href="/blog/things-to-do-downtown-ogden-morning/">downtown morning guide</a> has more ideas.</li>
+</ol>
+`,
+  },
+  {
+    slug: "first-friday-art-stroll-ogden",
+    title: "Ogden's First Friday Art Stroll: What to Know",
+    metaTitle: "First Friday Art Stroll in Ogden: A Local's Guide",
+    description:
+      "Ogden's First Friday Art Stroll opens galleries around Historic 25th Street from 6 to 9 p.m. Where to go, what to expect, and how to plan your night.",
+    img: IMG.blog25th,
+    ic: "palette",
+    published: "2026-12-17",
+    excerpt: "Galleries, studios and pop-ups open their doors on the first Friday evening of every month. Here's how to plan your stroll.",
+    body: `
+<p>Once a month, downtown Ogden's galleries, studios and creative spaces open their doors for an evening of art. The <strong>First Friday Art Stroll</strong> is free, runs year-round, and is one of the easiest ways to see what local artists are making.</p>
+
+<h2>When and where</h2>
+<ul>
+<li><strong>When:</strong> the first Friday of every month, usually 6 to 9 p.m.</li>
+<li><strong>Where:</strong> mostly along Historic 25th Street between Wall Avenue and Grant Avenue, with stops on nearby blocks, including the Eccles Art Center on Jefferson Avenue and the Nine Rails Creative District.</li>
+<li><strong>Cost:</strong> free.</li>
+</ul>
+<p>Participating locations change every month. Ogden City posts a current map and list of stops on its <a href="https://www.ogdencity.gov/artstroll" rel="noopener" target="_blank">art stroll page</a>, and <a href="https://www.visitogden.com/events/signature/first-friday-art-stroll/" rel="noopener" target="_blank">Visit Ogden</a> lists it on its events calendar.</p>
+
+<h2>What to expect</h2>
+<ul>
+<li><strong>Gallery openings and receptions,</strong> often with the artists on hand to talk about their work.</li>
+<li><strong>Studios and shops</strong> that join in for the evening, plus pop-up exhibits and markets.</li>
+<li><strong>Live music and performances</strong> at some stops, depending on the month.</li>
+<li><strong>A relaxed crowd.</strong> It's a walk-at-your-own-pace event, good for date nights, friends and families.</li>
+</ul>
+
+<h2>Planning your stroll</h2>
+<ol>
+<li><strong>Check the map first.</strong> Pick a few stops you don't want to miss, then wander between them.</li>
+<li><strong>Wear comfortable shoes.</strong> The stroll covers several blocks.</li>
+<li><strong>Plan your parking.</strong> Downtown parking rules vary by block. Our <a href="/visit/">visit and parking page</a> has the basics.</li>
+<li><strong>Stay for dinner.</strong> 25th Street's restaurants make it easy to turn the stroll into a night out.</li>
+</ol>
+
+<h2>Coffee before the weekend</h2>
+<p>The art stroll starts after we close, so it's not a coffee stop for the evening itself. But <strong>The Coffee Compound</strong> sits at ${SITE.streetLong}, one block north of the stroll's east end, and we're open ${SITE.hoursShort}. Grab a drink on your way through downtown that Friday, then come back Saturday morning. In summer, <a href="/blog/farmers-market-ogden-guide/">Farmers Market Ogden</a> is one block away.</p>
 `,
   },
 ];
