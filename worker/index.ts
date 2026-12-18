@@ -4,6 +4,16 @@
 import { handleContact, type Env as ContactEnv } from "./contact";
 import { SITE } from "../lib/site";
 
+// Workers runtime global (the worker folder has no @cloudflare/workers-types).
+interface HTMLElementLike {
+  getAttribute(name: string): string | null;
+  setAttribute(name: string, value: string): void;
+}
+declare class HTMLRewriter {
+  on(selector: string, handlers: { element(el: HTMLElementLike): void }): HTMLRewriter;
+  transform(res: Response): Response;
+}
+
 interface Env extends ContactEnv {
   ASSETS: { fetch(request: Request): Promise<Response> };
   /** The one address Google should index, e.g. https://www.thecoffeecompound.com */
@@ -36,8 +46,22 @@ export default {
     const res = await env.ASSETS.fetch(request);
     if (!url.hostname.endsWith(".workers.dev")) return res;
     // Preview copy (*.workers.dev only): serve it, but tell search engines not to index it.
-    const out = new Response(res.body, res);
+    let out = new Response(res.body, res);
     out.headers.set("X-Robots-Tag", "noindex, nofollow");
+    // The pages name preview images on the real domain. Until that domain serves this Worker those URLs 404,
+    // and a texted link shows only the icon, so point them at the host the link was opened on.
+    if (canonical && (out.headers.get("Content-Type") ?? "").includes("text/html")) {
+      const fix = {
+        element(el: HTMLElementLike) {
+          const v = el.getAttribute("content");
+          if (v?.startsWith(canonical.origin)) el.setAttribute("content", url.origin + v.slice(canonical.origin.length));
+        },
+      };
+      out = new HTMLRewriter()
+        .on('meta[property="og:image"]', fix)
+        .on('meta[name="twitter:image"]', fix)
+        .transform(out);
+    }
     return out;
   },
 };

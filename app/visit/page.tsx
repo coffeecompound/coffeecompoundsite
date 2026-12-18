@@ -13,7 +13,6 @@ export const metadata = pageMeta({
   title: "Hours, Parking & Directions | The Coffee Compound, Downtown Ogden",
   description:
     "Visit The Coffee Compound at 2417 Grant Ave, Ogden, near Historic 25th Street and Union Station: hours, parking tips, map, drive-thru and free Wi-Fi.",
-  image: IMG.storefront,
 });
 
 const FAQS: Faq[] = [

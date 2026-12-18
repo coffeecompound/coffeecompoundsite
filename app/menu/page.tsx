@@ -17,7 +17,6 @@ export const metadata = pageMeta({
   title: "Coffee Shop Menu & Prices in Downtown Ogden | The Coffee Compound",
   description:
     "Full menu with prices: frozen hot chocolate with scratch whipped cream, the chai chiller, fair trade espresso, Italian sodas, bagels and muffins in Ogden.",
-  image: IMG.pastryCounter,
 });
 
 /** Lowest price in a section, e.g. "$2.25", for the drop-down summary. */

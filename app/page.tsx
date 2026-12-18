@@ -16,7 +16,6 @@ export const metadata = pageMeta({
   ogTitle: "The Coffee Compound | Downtown Ogden Coffee & Drive-Thru",
   description:
     "Coffee shop and drive-thru at 2417 Grant Ave in downtown Ogden, near Historic 25th Street. Fair trade espresso, frozen hot chocolate and free Wi-Fi.",
-  image: IMG.storefront,
 });
 
 

@@ -70,6 +70,8 @@ export const IMG = {
   // real photos (see OWNER_TODO.md); the pastry counter is an original, small photo: keep it at card size.
   // Product shots for menu items live in public/assets/menu/.
   storefront: "/assets/img/storefront.webp", // 1000x1000
+  /** Link preview card for texts and social posts. 1200x630 JPG: the size and format every messaging app reads. */
+  share: "/assets/img/share.jpg",
   coffeeBar: "/assets/img/coffee-bar.webp", // 1200x600
   driveThruWindow: "/assets/img/drive-thru-window.webp", // 800x800
   driveThru: "/assets/img/drive-thru.webp", // 1000x750

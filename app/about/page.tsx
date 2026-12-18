@@ -14,7 +14,6 @@ export const metadata = pageMeta({
   title: "About Yvette & Tony | Veteran-Owned Coffee in Ogden",
   description:
     "Veteran- and woman-owned coffee shop in downtown Ogden, run by Yvette Torres and her husband Tony, an Air Force Academy grad and former helicopter pilot.",
-  image: IMG.logo,
 });
 
 export default function AboutPage() {

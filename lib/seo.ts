@@ -20,7 +20,8 @@ export function pageMeta(opts: {
   type?: "website" | "article";
   publishedTime?: string;
 }): Metadata {
-  const image = opts.image ?? IMG.storefront;
+  // Pages without their own wide photo use the 1200x630 share card, so texted links get a full-size preview.
+  const image = opts.image ?? IMG.share;
   return {
     title: { absolute: opts.title },
     description: opts.description,
@@ -32,7 +33,7 @@ export function pageMeta(opts: {
       url: opts.path,
       title: opts.ogTitle ?? opts.title,
       description: opts.description,
-      images: [{ url: image }],
+      images: [image === IMG.share ? { url: image, width: 1200, height: 630, type: "image/jpeg", alt: `${SITE.name}, 2417 Grant Ave, downtown Ogden` } : { url: image }],
       ...(opts.publishedTime ? { publishedTime: opts.publishedTime } : {}),
     },
     twitter: { card: "summary_large_image", title: opts.ogTitle ?? opts.title, description: opts.description, images: [image] },
